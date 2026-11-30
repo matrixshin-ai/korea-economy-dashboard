@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-11-30T14:33:56.722230+09:00",
+  "generated_at": "2026-11-30T14:47:30.278126+09:00",
   "date": "2026-11-30",
   "market_tape_label": "D-1 (전일 종가)",
   "stats": {
-    "total_input": 720,
-    "total_used": 694,
-    "dropped_quality": 9,
-    "dropped_negative": 17,
+    "total_input": 534,
+    "total_used": 521,
+    "dropped_quality": 2,
+    "dropped_negative": 11,
     "per_category": {
-      "기타": 372,
-      "부동산": 55,
-      "금융시장": 102,
-      "산업·과학": 53,
-      "국제경제": 29,
-      "AI와 경제": 9,
-      "거시경제·재정": 74
+      "산업·과학": 37,
+      "부동산": 44,
+      "기타": 256,
+      "금융시장": 99,
+      "국제경제": 24,
+      "거시경제·재정": 56,
+      "AI와 경제": 5
     }
   },
   "headlines": [
@@ -212,14 +212,6 @@
   "sections": {
     "거시경제·재정": [
       {
-        "title": "열달치 국세수입, 당초 연간 목표치보다 42조 더 걷혀",
-        "summary": "국세수입이 432조2000억원으로 집계돼 전년 동기 대비 101조5000억원(30.7%) 더 걷혔다고 재정경제부가 30일 밝혔다. 정부가 당초 올해 본예산을 편성하면서 예상한 1년 치 국세수입(390조2000억원)보다 42조원이 더...",
-        "link": "https://www.chosun.com/economy/economy_general/2026/11/30/7SIUJNW2P5HIRKE7YH3WMQONJY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-        "source": "조선일보",
-        "published": "2026-11-30T11:27:00+09:00",
-        "score": 94
-      },
-      {
         "title": "구글·MS가 찾는 유럽 허브로…GDP 1조弗 ‘비스와강의 기적’",
         "summary": "국제통화기금(IMF) 집계에서 1991년 폴란드의 경제성장률은 -7.6%를 기록했고 그해 말 실업률은 11.8%에 달했다. 하지만 폴란드는 시장경제 전환이라는 큰 틀을 유지했고 이듬해부터 점차 회복 국면으로 접어들었다....",
         "link": "https://www.sedaily.com/article/20120037?ref=naver",
@@ -234,14 +226,6 @@
         "source": "KBS",
         "published": "2026-11-29T17:14:00+09:00",
         "score": 86
-      },
-      {
-        "title": "[속보]국세수입 '급증'",
-        "summary": "재정경제부가 30일 발표한 '2026년 10월 국세수입 현황'에 따르면, 올해 10월까지 누적 국세수입은 전년동기 대비 101조5000억원 늘어난 432조2000억원으로 집계됐다. 최근 국세수입 증가를 이끄는 건 법인세다....",
-        "link": "https://magazine.hankyung.com/business/article/202611308783b",
-        "source": "한국경제",
-        "published": "2026-11-30T12:03:00+09:00",
-        "score": 82
       },
       {
         "title": "[주간경제일정] 美 ISM 제조업·韓 11월 수출 통계…美 11월 고용보고서...",
@@ -268,19 +252,19 @@
         "score": 76
       },
       {
+        "title": "'4% 성장률'의 착시와 '삼전닉스'의 눈물...고금리·강달러 파고 넘는 연...",
+        "summary": "한국의 국내총생산(GDP) 대비 통화량 비율은 약 154%로 미국(74%)의 두 배를 넘어선 상태다. 반면 정부는 내년... 한국의 외환보유고(약 4,800억 달러)가 GDP 대비 23%에 그쳐 싱가포르·대만보다 얇은 데다, 원화의 국제 결제...",
+        "link": "https://www.edaily.co.kr/News/Read?newsId=02099206645650968&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+        "source": "이데일리",
+        "published": "2026-11-30T11:03:00+09:00",
+        "score": 70
+      },
+      {
         "title": "[오정근의 경제포커스] 재정통화 금융정책의 엇박자",
         "summary": "이날 한은은 수정 경제전망에서 올해 국내총생산(GDP) 성장률 전망치를 8월(3.3%)보다 0.6%포인트 높아진 3.9... 25일 미국 상무부가 전날 발표한 올해 3분기 국내총생산(GDP) 증가율 잠정치는 전기 대비 4.3%로 집계됐다....",
         "link": "https://m.skyedaily.com/news_view.html?ID=315337",
         "source": "이데일리",
         "published": "2026-11-30T00:06:00+09:00",
-        "score": 70
-      },
-      {
-        "title": "10월 국세수입 47.1조원…소득세·부가가치세 영향에 전년比 6조원 ↑",
-        "summary": "증권거래세는 증권거래대금 증가, 세율 환원 등으로 3000억원(83.8%) 증가했고, 농어촌특별세는 코스피 거래대금 증가 등으로 3000억원(50.1%) 늘었다. 9월 상장주식 거래대금은 802조4000억원으로 전년 동월...",
-        "link": "https://www.fnnews.com/news/202611300939491854",
-        "source": "파이낸셜뉴스",
-        "published": "2026-11-30T11:01:00+09:00",
         "score": 70
       },
       {
@@ -292,19 +276,35 @@
         "score": 70
       },
       {
-        "title": "'연 4%' 예적금 속속 등장…기준금리 인상에 은행 예금금리도 줄인상",
-        "summary": "지난주 한국은행이 기준금리를 인상한 이후, 시중은행들이 잇따라 예금금리를 올리고 있습니다. 최고금리가 연 4%를 넘는 상품들도 늘어나고 있는데요. 이한승 기자, 예금금리가 얼마나 높아진 건가요? [기자]...",
-        "link": "https://biz.sbs.co.kr/article_hub/20000349694?division=NAVER",
-        "source": "SBS",
-        "published": "2026-11-30T11:50:00+09:00",
-        "score": 70
+        "title": "한은 \"AI 수출 호황, 메모리·대기업 쏠림\"..'고용 없는 성장'·양극화 심...",
+        "summary": "수출단가와 환율을 2023년 수준으로 고정할 경우 취업유발인원은 약 20% 증가하는 데 그쳤다. 성과 배분에서도 극심한 쏠림 현상이 확인됐다. 올해 1~3분기 상장기업 영업이익 증가분(전년 동기 대비)의 약 81%가...",
+        "link": "https://www.fnnews.com/news/202611301051190066",
+        "source": "파이낸셜뉴스",
+        "published": "2026-11-30T12:01:00+09:00",
+        "score": 60
       },
       {
-        "title": "김민석 \"초과세수 국민배당·K-보너스 활용 검토할 때\"",
-        "summary": "김 대표는 이날 자신의 사회관계망서비스(SNS)에서 \"한국은행은 올해 반도체 호황의 초과 부가가치 576조원 가운데 기업에 328조원, 정부에 177조원, 가계에 41조원이 귀속될 것으로 봤다\"며 이같이 말했다. 김 대표는 \"이제...",
-        "link": "https://view.asiae.co.kr/article/2026113011411693632",
-        "source": "아시아경제",
-        "published": "2026-11-30T11:41:00+09:00",
+        "title": "김민석 \"반도체 초과세수, 국민배당·K보너스 활용 검토할 때\"",
+        "summary": "김 대표는 \"한국은행은 올해 반도체 호황의 초과 부가가치 576조원 가운데 기업에 328조원, 정부에 177조원, 가계에 41조원이 귀속될 것으로 봤다\"며 \"이제 과제는 순환이다. 기업은 재투자하고, 정부는 민생 투자와 미래...",
+        "link": "https://www.fnnews.com/news/202611301403456816",
+        "source": "파이낸셜뉴스",
+        "published": "2026-11-30T14:05:00+09:00",
+        "score": 60
+      },
+      {
+        "title": "김민석 \"반도체 초과세수, 국민배당·K-보너스 활용 검토할 때\"",
+        "summary": "[사진=연합]  김민석 더불어민주당 대표가 반도체 호황에 따른 초과세수를 국민배당이나 'K-보너스' 형태로... 김 대표는 한국은행 분석을 인용해 올해 반도체 호황으로 발생하는 초과 부가가치 576조원 가운데 기업에...",
+        "link": "https://www.joongangenews.com/news/articleView.html?idxno=567522",
+        "source": "중앙일보",
+        "published": "2026-11-30T14:34:00+09:00",
+        "score": 60
+      },
+      {
+        "title": "김민석 “초과세수를 국민배당이나 K-보너스 같은 형식으로 활용 검토해...",
+        "summary": "김 대표는 “한국은행은 올해 반도체 호황의 초과 부가가치 576조 원 가운데 기업에 328조, 정부에 177조... 로봇·에너지·‘7대 SEED’로 반도체의 초과부가가치를 이어가야 한다”고 강조했습니다. 그러면서 김 대표는...",
+        "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8726074&ref=A",
+        "source": "KBS",
+        "published": "2026-11-30T14:35:00+09:00",
         "score": 60
       }
     ],
@@ -352,36 +352,36 @@
     ],
     "산업·과학": [
       {
+        "title": "“광물이 무기가 되는 시대”…韓 ‘자원전략국’ 도약 해법은",
+        "summary": "전기차 배터리의 핵심 원료인 리튬부터 반도체에 쓰이는 갈륨, 전기차 구동모터에 필수적인 희토류까지. 핵심광물이 글로벌 경제안보를 좌우하는 전략적 무기로 부상하고 있다. 국내 자원 전문가들이 핵심광물 공급망의...",
+        "link": "https://biz.heraldcorp.com/article/10953918?ref=naver",
+        "source": "헤럴드경제",
+        "published": "2026-11-30T13:00:00+09:00",
+        "score": 96
+      },
+      {
+        "title": "“하청·외국인 저임금 문제”… 美, 韓 조선업에 통상 칼날",
+        "summary": "30일 미국 무역대표부(USTR)의 무역법 301조 과잉생산 조사 보고서와 발표 자료를 보면 한국의 대표 업종으로 자동차·반도체·석유화학이 꼽혔다. 지난 3월 조사 개시 당시 한국의 무역흑자를 설명하며 거론했던 선박은...",
+        "link": "https://www.mk.co.kr/article/12221602",
+        "source": "매일경제",
+        "published": "2026-11-30T13:41:00+09:00",
+        "score": 88
+      },
+      {
+        "title": "'반도체용 초순수' 지앤지인텍, AI 운영 R&D로 스케일업 팁스 선정",
+        "summary": "지앤지인텍은 2001년 설립 이후 반도체, 디스플레이, 배터리용 초순수 및 폐수 재이용 설비를 설계부터 시공, 운영까지 통합 수행해 온 기업이다. 국내외 반도체 소재·부품·장비 기업을 대상으로 수처리 설비를...",
+        "link": "https://www.mt.co.kr/future/2026/11/30/2026113010313431486",
+        "source": "머니투데이",
+        "published": "2026-11-30T14:00:00+09:00",
+        "score": 86
+      },
+      {
         "title": "반도체·자동차 생산 주춤?",
         "summary": "1~10월 누계 전산업생산은 전년보다 3.2% 늘어 1~3분기 누계 국내총생산(GDP) 증가율 3.6%와 비슷한 흐름을 보였다. 재정경제부는 11월에도 수출 증가세와 설비·건설투자의 양호한 흐름이 이어져 주요 생산·지출 항목이...",
         "link": "http://www.smedaily.co.kr/news/articleView.html?idxno=366774",
         "source": "이데일리",
         "published": "2026-11-30T10:40:00+09:00",
         "score": 80
-      },
-      {
-        "title": "반도체·자동차 생산 주춤하자…10월 생산·소비·투자 ‘트리플 감소’",
-        "summary": "<img align=\"left\" hspace=\"10\" src=\"https://dimg.donga.com/wps/NEWS/IMAGE/2026/11/30/135112508.1.jpg\" vspace=\"10\" />지난달 반도체와 자동차 생산이 주춤하자 산업 생산이 1년 만에 최대 폭으로 감소했다. 소비도 신종 코로나바이러스 감염증(코로나19) 시기 이후 6년 3개월 만에 가장 큰 감소 폭을 보이면서 두 달 만에 생산·소비·투자가 한꺼번에 감소하는 ‘트리플 감소’가 나타났다.30일 국가데이터처가 발표한 산업활동 동향에 따르면 올 10월 전(全) 산업 생산지수는 한 달 전보다 2.1% 줄었다. 지난해 10월(―2.2%) 이후 감소 폭이 가장 컸다. 전 산업 생산은 올 8월 전월 대비 1.2% 줄었다가 9월 3.2% 증가한 이후 지난달 다시 감소 전환했다.광공업 생산이 한 달 전보다 3.6% 감소했다. 광업(―8.2%), 제조업(―3.7%), 전기·가스업(―1.0%) 등이 모두 줄어든 영향이다....",
-        "link": "https://www.donga.com/news/Economy/article/all/20261130/135113580/1",
-        "source": "동아일보 | 경제 뉴스",
-        "published": "2026-11-30T11:37:00+09:00",
-        "score": 80
-      },
-      {
-        "title": "반도체·자동차 ‘뒷걸음’⋯ 10월 생산 1년 만에 최대 폭 감소",
-        "summary": "&lt;center&gt; &lt;img src=&quot;https://3f3bm4nnaefgwrtq8izg16625.edge.naverncp.com/data2/content/image/2026/11/30/20261130500067.jpg&quot;&gt; &lt;/center&gt; &lt;p&gt;10월 국내 산업생산이 지난해 10월 이후 1년 만에 최대 폭으로 감소했다. 반도체와 자동차 생산이 크게 줄어든 영향이 컸다. 소비와 투자 또한 한달 만에 감소로 전환했다. ‘트리플 감소’는 8월 이후 두 달 만이다.&lt;/p&gt;\n&lt;figure class=&quot;image&quot;&gt;&lt;img storyid=&quot;0a0a3e07-a1f6-17de-81a2-29b6d5ad2a59&quot; src=&quot;/content/image/2026/11/30/20261130500067.jpg&quot;&gt;\n &lt;figcaption&gt;\n  지난 26일 경...",
-        "link": "https://www.kmib.co.kr/article/20261130500070",
-        "source": "국민일보 | 경제",
-        "published": "2026-11-29T23:53:43+00:00",
-        "score": 80
-      },
-      {
-        "title": "\"국내 기업 7곳 중 1곳 부실\"…반도체 호황에도 중소기업은 위기",
-        "summary": "국내 기업 7곳 중 1곳이 재무구조와 수익성 모두 취약한 부실기업으로 분류됐다는 조사 결과가 나왔다. 반도체 호황에도 중소·중견기업의 재무 부담은 가중되고 있으며, 석유화학을 비롯한 주요 산업에서도 부실 위험이 이어지고 있다는 분석이다. 30일 글로벌 경영컨설팅 기업 알바레즈앤마살(A&amp;M)이 발간한 '한국 기업 부실 경보(Korea Distress Alert)' 보고서에 따르면 2025년 국내 분석 대상 기업 3795곳 가운데 519곳(13.7%)이 부실기업으로 분류됐다. A&amp;M이 한국 기업을 대상으로 해당 보고서를",
-        "link": "https://view.asiae.co.kr/article/2026113010044194444",
-        "source": "아시아경제 - 증권",
-        "published": "2026-11-30T10:04:41+09:00",
-        "score": 66
       }
     ],
     "부동산": [
@@ -410,12 +410,12 @@
         "score": 116
       },
       {
-        "title": "\"분양가가 6억인데 부담금이 1억\"…미분양에 재초환까지 지방 재건축 '이중고'",
-        "summary": "재건축초과이익환수제(재초환) 부담금 부과가 현실화되면서 지방 재건축 단지들의 반발이 커지고 있다. 미분양 적체와 주택시장 침체로 사업성이 악화한 상황에서 재초환 부담까지 더해질 경우 지방 재건축 사업이 고사 상태로 내몰릴 수 있다는 우려가 나온다. 특히 지방은 원도심을 중심으로 재건축이 이뤄지고 있어, 정비사업이 위축되면 신도시로 인구가 빠져나가 도심 공동화 현상이 가속화될 수 있다는 지적이다. 28일 대구 범어우방1차아파트(현 범어아이파크) 조합원 97명은 대구 수성구 MH컨벤션에서 재초환 폐지와 제도 개선을 촉구하는 결의대회를",
-        "link": "https://view.asiae.co.kr/article/2026112619072264450",
-        "source": "아시아경제 - 부동산",
-        "published": "2026-11-28T07:00:00+09:00",
-        "score": 112
+        "title": "보유세 575만원 흑석동 아파트, 내년엔 1122만원 증가 추산",
+        "summary": "&lt;center&gt; &lt;img src=&quot;https://3f3bm4nnaefgwrtq8izg16625.edge.naverncp.com/data2/content/image/2026/11/29/20261129501549.jpg&quot;&gt; &lt;/center&gt; &lt;figure class=&quot;image&quot;&gt;&lt;img src=&quot;/content/image/2026/11/29/20261129501549.jpg&quot; storyid=&quot;0fd40839-ebe8-11f1-979e-bf7ea9074406&quot;&gt;\n&lt;/figure&gt;\n&lt;p&gt;내년 부동산 공시가격이 올해와 같은 폭으로 오르면 서울 고가 아파트의 보유세가 1.5~2배 수준으로 늘어날 수 있다는 분석이 나왔다. 최근 집값이 크게 오른 지역을 중심으로 공시가격 상승에 따른 세 부담 증가가 실거주 1주택자의 종합부동산세 기본공제 확대 효과를...",
+        "link": "https://www.kmib.co.kr/article/20261129501548",
+        "source": "국민일보 | 경제",
+        "published": "2026-11-30T11:28:55+00:00",
+        "score": 96
       }
     ],
     "국제경제": [
@@ -436,11 +436,19 @@
         "score": 70
       },
       {
-        "title": "中 반도체 수출 놓고 트럼프·공화당 강경파 충돌 조짐",
-        "summary": "반도체 수출이 확대돼 미국의 인공지능(AI) 우위가 약해질 수 있다는 비판이 공화당에서도 나오고 있다고... 대중 수출 확대를 주장해 왔다. 반면 공화당 내 대중 강경파는 중국이 고성능 반도체를 확보하면 미국의 안보가...",
-        "link": "https://biz.chosun.com/international/international_general/2026/11/30/HB3YEP3GLFBOHJBF7ZRQGA7YPY/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-        "source": "조선일보",
-        "published": "2026-11-30T11:38:00+09:00",
+        "title": "S&P500이냐 나스닥이냐 고민될 때…1만원에 배당주까지 담는 ETF ‘눈길’",
+        "summary": "S&amp;P500·나스닥100·美배당다우존스, 4:4:2 상장가 1만원 수준…연금·ISA서 소액 적립 리밸런싱은 펀드가, 세금은 최대한 뒤로 이연S&amp;P500과 나스닥100, 미국 배당주..",
+        "link": "https://www.mk.co.kr/news/stock/12221588",
+        "source": "매일경제 : 증권",
+        "published": "2026-11-30T13:31:32+09:00",
+        "score": 60
+      },
+      {
+        "title": "‘선거 참패’에도 트럼프 마이웨이…‘강성 마가’만 믿고 직진하나",
+        "summary": "그는 생활비가 선거 패배의 핵심 원인으로 지목됐음에도 무역법 301조에 근거한 새 관세 조처를 발표하며... 마가는 포퓰리즘 및 백인 국수주의 정치 운동으로, 전쟁 개입 거부, 강경한 이민 정책, 관세를 통한 보호무역 및...",
+        "link": "https://www.joongang.co.kr/article/25483172",
+        "source": "중앙일보",
+        "published": "2026-11-30T13:56:00+09:00",
         "score": 56
       },
       {
@@ -450,64 +458,40 @@
         "source": "SBS",
         "published": "2026-11-30T07:45:00+09:00",
         "score": 52
-      },
-      {
-        "title": "제프리스 \"12월 FOMC, 증시 방향 바뀌는 전환점\"",
-        "summary": "연방공개시장위원회(FOMC)가 증시 방향을 바꾸는 전환점이 될 것\"이라고 전망했습니다. 쿠마르... 열리는 FOMC 회의가 가장 중요할 것으로 보인다\"고 강조했습니다. 쿠마르 이코노미스트는 \"내 기본 시나리오는 이 회의를...",
-        "link": "https://biz.sbs.co.kr/article_hub/20000349607?division=NAVER",
-        "source": "SBS",
-        "published": "2026-11-30T07:45:00+09:00",
-        "score": 50
       }
     ],
     "AI와 경제": [
       {
-        "title": "네오리진, AI 추론·글로벌 GPU 클라우드 진출…반복매출 사업 확대",
-        "summary": "네오리진이 인공지능(AI) 추론 서비스와 글로벌 그래픽처리장치(GPU) 클라우드를 신규 성장사업으로 육성한다. 토큰 사용량과 GPU 이용시간에 따라 요금을 부과하는 사업 모델을 통해 인프라 구축 중심의 사업구조를 반복매출 기반으로 확대한다는 전략이다. 네오리진은 국내외 데이터센터 등 AI 인프라 발굴과 전문 파트너와의 협력을 바탕으로 AI 추론 서비스와 글로벌 GPU 클라우드 사업을 추진한다고 30일 밝혔다. 회사는 해외 고객의 AI 인프라 및 서비스 수요에 맞춰 국내외 컴퓨팅 자원과 추론 기술을 연계할 계획이다. 인프라 관련 수",
-        "link": "https://view.asiae.co.kr/article/2026113009365888955",
-        "source": "아시아경제 - 증권",
-        "published": "2026-11-30T09:36:59+09:00",
-        "score": 50
-      },
-      {
-        "title": "아마존의 AI 칩 트레이니엄…엔비디아와 경쟁 가능할까",
-        "summary": "(서울=연합뉴스) 황정우 기자 = &quot;트레이니엄에 대한 수요가 매우 강력해 아마존웹서비스(AWS) 외부에서도 칩을 사용할 수 있게 해달라는 고객 ...",
-        "link": "https://www.yna.co.kr/view/AKR20261130060500009",
-        "source": "연합뉴스 마켓+ 최신기사",
-        "published": "2026-11-30T10:30:52+09:00",
+        "title": "'집중형 호황' 거론한 한은…\"AI 수출 4배 늘었지만 일자리 효과 제한적...",
+        "summary": "한은은 \"수출단가와 환율을 2023년 수준으로 고정해 추정한 취업 유발인원은 약 20% 증가하는 데 그쳤다\"며 \"반도체 산업은 전체 유발 부가가치의 64.9%를 차지했으나 취업 유발인원에서 차지하는 비중은 16.6%에 불과했다...",
+        "link": "https://www.mt.co.kr/economy/2026/11/30/2026113013402937342",
+        "source": "머니투데이",
+        "published": "2026-11-30T13:57:00+09:00",
         "score": 34
       },
       {
-        "title": "AI데이터센터 건설 붐에 美방산업계 공급망 위기",
-        "summary": "미국의 인공지능(AI) 데이터센터 건설 붐으로 방산업계가 생산에 심각한 어려움을 호소하는 것으로 전해졌다. 데이터센터가 항공우주·방위산업과 인력, 원자재, 부품의 공급망을 대부분 ..",
-        "link": "https://www.mk.co.kr/news/world/12221162",
-        "source": "매일경제 : 국제",
-        "published": "2026-11-29T17:35:09+09:00",
+        "title": "네오리진, AI 추론·GPU 클라우드 사업 확대…반복매출 기반 구축",
+        "summary": "토큰 기반 AI 추론 서비스와 GPU 시간 단위 계약을 통해 인프라 관련 수입에 더해 안정적인 반복매출원을 확보한다는 전략이다. AI 추론 분야에서는 싱가포르 AI 추론 기업 노바(NOVA)에 대한 투자와 국내 합작법인 설립...",
+        "link": "https://www.edaily.co.kr/News/Read?newsId=02673206645650968&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+        "source": "이데일리",
+        "published": "2026-11-30T14:28:00+09:00",
         "score": 34
       },
       {
-        "title": "美 로펌들, 사모펀드 투자 유치 '주춤'…AI발 수익성 불확실성",
-        "summary": "인공지능(AI) 확산으로 기존 수익모델에 대한 불확실성이 커지면서 미국 로펌들이 사모펀드 투자 유치 결정을 미루고 있다.  29일(현지시간) 파이낸셜타임스(FT)에 따르면 지난 1년간 사모펀드 투자를 유치한 미국 로펌들이 늘었지만 관련 거래는 개인 상해 소송 등 일부 전문 분야에 집중됐다. 업무 시간에 비례해 수임료를 청구하는 종합 법률 서비스 로펌들의 사모펀드 투자 유치는 상대적으로 더딘 상황이다. 특히 여러 미국 대형 로펌들이 투자은행(IB)이나 잠재적 투자자들과 논의를 진행했음에도 아직 사모펀드 투자 유치를 성사시킨 곳은 없다",
-        "link": "https://view.asiae.co.kr/article/2026113009140741939",
-        "source": "아시아경제 - 국제",
-        "published": "2026-11-30T09:28:47+09:00",
-        "score": 34
+        "title": "'젠슨황, 한번 붙어보자'…아마존 자체 AI 칩 외부판매 본격화",
+        "summary": "(AI) 반도체를 외부 기업에 판매하는 사업을 본격화하며 엔비디아에 도전장을 내밀었다. 자체 클라우드 데이터센터에서 칩을 빌려주는 데 그치지 않고 다른 기업의 데이터센터에도 직접 공급해 AI 반도체 시장의 입지를...",
+        "link": "https://www.mt.co.kr/world/2026/11/30/2026113013393814476",
+        "source": "머니투데이",
+        "published": "2026-11-30T14:44:00+09:00",
+        "score": 32
       },
       {
-        "title": "타임X AI 최대주주, 도심형 AI 데이터센터 사업 확대…강남권 추가 거점 추진",
-        "summary": "타임X AI의 최대주주가 변경된 가운데 새 최대주주 측이 도심형 인공지능(AI) 데이터센터 사업을 핵심 성장동력으로 제시했다. 서울 삼성동 데이터센터를 기반으로 강남권 등 추가 거점 확보를 추진하고, GPU 서비스 사업을 확대해 1~2년 내 가시적인 성과를 내겠다는 구상이다. 타임X AI는 지난 27일 공시를 통해 최대주주가 유한회사 휴먼데이타 외 2인으로 변경됐다고 밝혔다. 휴먼데이타는 기존 주주인 관계사 유한회사 리얼리티젠 등과 함께 총 571만주를 보유하게 됐다. 지분율은 35.05%다. 휴먼데이타는 입장문을 통해 타임X A",
-        "link": "https://view.asiae.co.kr/article/2026113010015268600",
-        "source": "아시아경제 - 증권",
-        "published": "2026-11-30T10:01:52+09:00",
-        "score": 28
-      },
-      {
-        "title": "‘쉬었음’ 청년 10명 중 8명 “일해봤다”…조기퇴사 31% “여건 불만”",
-        "summary": "<img align=\"left\" hspace=\"10\" src=\"https://dimg.donga.com/wps/NEWS/IMAGE/2026/11/30/135112794.1.jpg\" vspace=\"10\" />지난해 구직활동을 하지 않고 쉬고 있는 청년 10명 중 8명은 취업 경험이 있는 것으로 나타났다. 이 중 직장을 그만둔 지 1년이 채 안 된 청년은 10명 중 3명이 퇴직 사유로 근로시간이나 보수 등 일자리 여건에 대한 불만을 꼽았다.한국고용정보원은 30일 청년 노동시장의 변화를 다룬 계간지 ‘고용이슈’ 가을호를 발간했다.이번 호는 ‘청년 노동시장의 변화와 과제’를 주제로 청년들이 어떤 일자리에서 일하다 그만뒀는지, 다시 일자리를 찾는 과정에서 어떤 어려움을 겪는지 등을 살펴본 기획연구 4편과 인공지능(AI) 확산에 따른 일자리 변화 등을 다룬 연구 3편이 실렸다.김규환 고용정보원 부연구위원 등 연구진이 경제활동인구조사를 분석한 결과, 19~34세 ‘쉬었음’ 청년은 지난 2016년...",
-        "link": "https://www.donga.com/news/Economy/article/all/20261130/135112793/1",
-        "source": "동아일보 | 경제 뉴스",
-        "published": "2026-11-30T09:11:46+09:00",
-        "score": 28
+        "title": "신한투자증권, 우수고객 초청 세미나…2027년 시장·AI 투자환경 조망",
+        "summary": "인사이트와 다양한 경험을 제공할 수 있는 프로그램을 지속적으로 마련하겠다”고 말했다. 한편, 신한투자증권은 신한금융그룹 계열 증권사로, 주식·채권 중개와 자산관리, 기업금융(IB) 등 금융투자 서비스를 제공한다.",
+        "link": "https://www.mk.co.kr/article/12221666",
+        "source": "매일경제",
+        "published": "2026-11-30T14:37:00+09:00",
+        "score": 30
       },
       {
         "title": "GS, 동해 1.2 GW ‘AI 데이터센터’ 착공",
@@ -520,43 +504,27 @@
     ],
     "기타": [
       {
+        "title": "'PLUS 200커버드콜액티브', 분배금 지급기준일 변경",
+        "summary": "(서울=연합뉴스) 고은지 기자 = 한화자산운용은 다음 달부터 &apos;PLUS 커버드콜액티브&apos; 상장지수펀드(ETF) 분배금 지급기준일을 매월 15일로 ...",
+        "link": "https://www.yna.co.kr/view/AKR20261130094100008",
+        "source": "연합뉴스 경제 최신기사",
+        "published": "2026-11-30T14:07:05+09:00",
+        "score": 24
+      },
+      {
+        "title": "'혈세 누수 막자' 익산시의회, 공공기관 출연금 정산 의무화",
+        "summary": "조례안의 주요 내용은 ▲ 회계연도 종료나 목적사업 완료 후 3개월 이내 정산보고서 제출 ▲ 시장의 정산검사와 다음 회계연도 예산 편성 반영 ▲ 부적정 사용에 대한 시정요구·감사 근거 마련 ▲ 자체수입 확대로 예산을...",
+        "link": "https://www.yna.co.kr/view/AKR20261130104100055?input=1195m",
+        "source": "연합뉴스",
+        "published": "2026-11-30T14:20:00+09:00",
+        "score": 24
+      },
+      {
         "title": "5만전자·8만닉스때 잡은 64세 초고수…“고점에 취해있었다” 반성문",
         "summary": "한국의 위대한 투자자⑨  김영민 토러스자산운용 대표바야흐로 국내 펀드 시장의 대세는 상장지수펀드(ETF)다. 펀드매니저가 유망 종목을 발굴하고 투자 비중을 높여 초과수익을 내는 액..",
         "link": "https://www.mk.co.kr/news/stock/12221245",
         "source": "매일경제 : 증권",
         "published": "2026-11-30T05:58:03+09:00",
-        "score": 24
-      },
-      {
-        "title": "PLUS 200커버드콜액티브, 월중 분배로 변경",
-        "summary": "한화자산운용은 'PLUS 200커버드콜액티브' 상장지수펀드(ETF)의 11월 주당 96원의 분배금을 지급한다고 30일 밝혔다. 분배락 전일인 지난 26일 종가 기준 11월 분배금(96원)의 분배율은 2.01%이다. 주당 과세표준액은 0원으로, 상장 이후 5개월 연속 전액 비과세로 분배금이 지급된다.  PLUS 200커버드콜액티브 ETF는 11월 약 10여개 종목에 대해 '배당회피(Dividend Avoidance)' 전략을 실행했다. 그 결과 11월 분배금도 주당 과세표준액 0원을 기록해 과세 없이 지급될 예정이다. 배당회피 전략은",
-        "link": "https://view.asiae.co.kr/article/2026113008493065883",
-        "source": "아시아경제 - 증권",
-        "published": "2026-11-30T08:49:30+09:00",
-        "score": 24
-      },
-      {
-        "title": "이스라엘 \"국제안정화군 가자지구 진입 허용\"…하마스 무장해제 본격화",
-        "summary": "이스라엘이 하마스 무장해제를 목적으로 한 국제안정화군(ISF)의 가자지구 진입을 허용한다고 밝혔다. 그동안 ISF군 배치를 거부하던 이스라엘은 미국 정부의 강력한 요구에 결국 한발 물러선 것이란 평가가 나온다. ISF군 배치로 도널드 트럼프 미국 대통령이 이끄는 가자지구 평화위원회 활동이 본격화될 것으로 예상되면서 중동 정세에 변화가 예상되고 있다.  타임스오브이스라엘(TOI)에 따르면 29일(현지시간) 이스라엘 외무부는 이날 사회관계망서비스(SNS)인 엑스(X)를 통해 \"이스라엘 내각이 ISF의 가자지구 시범 진입을 허용하기로",
-        "link": "https://view.asiae.co.kr/article/2026113010463109841",
-        "source": "아시아경제 - 국제",
-        "published": "2026-11-30T10:46:32+09:00",
-        "score": 24
-      },
-      {
-        "title": "석탄발전 줄이고 일자리는 지킨다…‘정의로운 전환’ 협의체 출범",
-        "summary": "기후부와 고용노동부, 재정경제부, 국무조정실 등 관계부처를 비롯해 석탄발전·정비 분야 공공·민간기업, 민주노총·한국노총, 산업·노동 분야 전문가 등이 참여한다. 협의체는 석탄발전소 폐지 과정에서 노동자의...",
-        "link": "https://www.edaily.co.kr/News/Read?newsId=02318966645650968&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-        "source": "이데일리",
-        "published": "2026-11-30T12:03:00+09:00",
-        "score": 24
-      },
-      {
-        "title": "美 한국차 과잉생산 통계는 잘못",
-        "summary": "중소기업신문 /AI생성편집이미지=ChatGPT 미국 무역대표부(USTR)는 한국 자동차산업을 구조적 과잉생산... 무역법 301조는 교역 상대국의 불합리하거나 차별적인 관행이 미국 상업에 부담을 줄 때 USTR이 관세 등 대응...",
-        "link": "http://www.smedaily.co.kr/news/articleView.html?idxno=366782",
-        "source": "이데일리",
-        "published": "2026-11-30T11:08:00+09:00",
         "score": 24
       },
       {
@@ -568,11 +536,11 @@
         "score": 24
       },
       {
-        "title": "금감원, '스페이스X 공모가 투자' 광고 한투운용 제재 착수",
-        "summary": "금융감독원이 미국 우주기업 스페이스X 관련 ETF를 홍보하면서 '공모가 투자'를 내세운 한국투자신탁운용에 대해 제재 절차에 들어갔습니다.금감원은 지난 6월 현장검사에 나선 지 5개월 만에 한투운용에 제재 사전통보서를 보냈고, 여기에는 기관 제재도 담긴 것으로 알려졌습니다.한투운용은 스페이스X 상장을 앞두고 \"자사 ETF는 공모가로 투자합니다\"라는 문구로 'ACE 미국우주테크액티브 ETF' 등을 알렸습니다. 하지만 대표 주관사 골드만삭스가 국내 인수단인 미래에셋증권에 물량을 배정하지 않아 계획이 무산됐고, 결국 장내에서 주식을 사들여 편입했습니다.금감원은 공모주 배정이 확정되지 않은 상황에서 공모가 투자가 정해진 것처럼 ..",
-        "link": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00003&news_seq_no=5233287",
-        "source": "MBN : 경제기사",
-        "published": "2026-11-27T14:34:00+09:00",
+        "title": "대동, 563억원 유상증자…450억원 채무 상환에 투입",
+        "summary": "대동은 북미·유럽 등 주요 수출 시장에서 수익성 중심의 판매 전략을 강화할 방침이다. 북미에서는 최종 소비자 대상 판매에 집중하고 고급형과 경제형 트랙터를 함께 공급한다. 인공지능(AI) 농기계와 로봇 사업은...",
+        "link": "https://biz.chosun.com/industry/business-venture/2026/11/30/3M3F5ZDF2RHB5DIKAPFE4DOKKM/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+        "source": "조선일보",
+        "published": "2026-11-30T14:35:00+09:00",
         "score": 24
       },
       {
@@ -584,20 +552,36 @@
         "score": 24
       },
       {
-        "title": "현대차, 전북대병원과 새만금 의료지원·피지컬 AI 협력 추진",
-        "summary": "현대자동차가 전북대학교병원과 손잡고 새만금·군산 지역의 의료지원체계를 구축한다. 현대차그룹의 로보틱스 기술과 전북대병원의 의료·임상 전문성을 결합해 병원 현장에 적용할 피지컬 인공지능(AI) 연구와 실증도 추진한다. 현대차는 30일 전북대병원과 의료지원 및 피지컬 AI 연구협력을 위한 업무협약(MOU)을 체결했다고 밝혔다. 협약식에는 신승규 현대차 RH PMO 담당 부사장과 양종철 전북대병원장, 이형훈 보건복지부 제2차관, 고정삼 전북특별자치도 피지컬 AI 경제부지사, 문성요 새만금개발청장, 김재준 군산시장 등이 참석했다. 이번 협",
-        "link": "https://view.asiae.co.kr/article/2026113010091779172",
-        "source": "아시아경제 - 산업·IT",
-        "published": "2026-11-30T10:09:18+09:00",
+        "title": "1년간 세 배 넘게 커진 메모리 시장…올해 1조 달러 육박하나",
+        "summary": "글로벌 인공지능(AI) 인프라 투자 급증에 힘입어 올해 전 세계 메모리 반도체 시장 규모가 1조 달러에 육박할 것으로 보입니다.오늘(29일) 글로벌 시장조사 업체 옴디아에 따르면 올해 메모리 시장 규모는 전년 대비 330% 증가한 약 9천700억 달러, 우리 돈 약 1천300조 원에 달할 것으로 전망됐습니다.시장 규모는 지난해 2천300억 달러에서 1년 만에 약 4배 늘어난 것으로 분석됐습니다.메모리 시장은 팬데믹 호황 이후 2023년 약 900억 달러에 그쳤다가 2024년 1천700억 달러로 회복했으며, 올해는 전례 없는 AI 투자 확대로 규모가 폭증했습니다.이는 D램과 낸드 시장 규모가 모두 올해 들어 지난해 같은 ..",
+        "link": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00003&news_seq_no=5233486",
+        "source": "MBN : 경제기사",
+        "published": "2026-11-29T09:41:00+09:00",
         "score": 22
       },
       {
-        "title": "“입국심사 간소화·청년 채용 확대”…한일 경제계, 양국 의회 첫 공동...",
-        "summary": "양국 상의는 제언문을 통해 “국제 무역질서 변화와 AI 발전 속 한일 경제연계를 강화함으로써 문제해결의 선택지를 넓힐 수 있다”며 “기업은 더 큰 시장에서 사업을 전개하고, 규모의 경제를 통해 사회적 비용을 낮출...",
-        "link": "https://www.edaily.co.kr/News/Read?newsId=02079526645650968&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-        "source": "이데일리",
-        "published": "2026-11-30T11:03:00+09:00",
+        "title": "메모리 시장 4배 컸지만⋯ 업황 희비 엇갈리는 D램·낸드",
+        "summary": "&lt;center&gt; &lt;img src=&quot;https://3f3bm4nnaefgwrtq8izg16625.edge.naverncp.com/data2/content/image/2026/11/29/20261129501543.jpg&quot;&gt; &lt;/center&gt; &lt;figure class=&quot;image&quot;&gt;&lt;img src=&quot;/content/image/2026/11/29/20261129501543.jpg&quot; storyid=&quot;c6e33dc7-ebe7-11f1-979e-1f0171ed9e90&quot;&gt;\n&lt;/figure&gt;\n&lt;p&gt;인공지능(AI) 열풍에 세계 메모리 반도체 시장이 1년 새 4배로 커질 전망이지만, 메모리의 양대 축인 D램과 낸드플래시의 업황은 엇갈리고 있다. D램은 AI 연산 수요 급증에 힘입어 호황을 이어가는 반면, 낸드는 수요 위축과 공급 확대 여파로 내년 가격 하락까...",
+        "link": "https://www.kmib.co.kr/article/20261129501542",
+        "source": "국민일보 | 경제",
+        "published": "2026-11-30T11:26:53+00:00",
         "score": 22
+      },
+      {
+        "title": "日정부·도쿄거래소, 해외 스타트업 일본 상장 지원",
+        "summary": "(도쿄=연합뉴스) 조성미 특파원 = 도쿄증권거래소와 일본 외무성이 해외 유망 스타트업의 일본 주식시장 상장 유치에 나선다고 니혼게이자이신문(닛케...",
+        "link": "https://www.yna.co.kr/view/AKR20261130105400073",
+        "source": "연합뉴스 마켓+ 최신기사",
+        "published": "2026-11-30T14:17:20+09:00",
+        "score": 20
+      },
+      {
+        "title": "[인사] SK증권",
+        "summary": "상무 ▲ 부동산금융센터장 서영수 상무 ▲ WM솔루션본부장 이관순 상무 ▲ 금융소비자보호본부장 임지정 상무 ▲ Digital금융본부장 조은아 상무 ▲ WM영업본부장 하승우 상무 ▲ 리스크관리본부장 이성준 상무보...",
+        "link": "https://www.yna.co.kr/view/AKR20261130115100008?input=1195m",
+        "source": "연합뉴스",
+        "published": "2026-11-30T14:44:00+09:00",
+        "score": 20
       }
     ]
   },
@@ -656,5 +640,42 @@
       "match_status": "OK",
       "importance_score": 5
     }
-  ]
+  ],
+  "summary_en": {
+    "date": "2026-11-30",
+    "generated_at": "2026-11-30T05:48:44.912547+00:00",
+    "briefing_hash": "b64bc6b32188d71d",
+    "key_headlines": [
+      {
+        "title": "October National Tax Revenue Hits 47.1 Trillion Won, Up 6 Trillion Won Year-over-Year",
+        "summary": "Strong stock market performance and increased imports drove October national tax revenue to 47.1 trillion won, with gains in capital gains tax, securities transaction tax, and value-added tax. Cumulative ten-month tax revenue reached 432.2 trillion won, up 101.5 trillion won from the previous year."
+      },
+      {
+        "title": "Fixed-Rate Mortgage Interest Rates Rise 0.91 Percentage Points in 10 Months",
+        "summary": "Fixed-rate mortgage interest rates increased from 4.22% to 5.13% over ten months, raising monthly repayment burdens for borrowers. A 400 million won mortgage now requires 218,000 won monthly compared to 196,000 won previously, with further increases possible due to base rate hikes."
+      },
+      {
+        "title": "October Industrial Production, Consumption, and Investment Show Triple Decline",
+        "summary": "Semiconductor and automobile production slowdowns led to the largest industrial production decline in a year, with consumer spending down 4.2% from September, marking the steepest drop in six years and three months. All three major economic indicators declined simultaneously for the first time in two months."
+      },
+      {
+        "title": "Foreign Residents Own 110,000 Households; Chinese in Bucheon, Americans in Gangnam",
+        "summary": "As of June 2026, foreigners owned 110,027 households in South Korea, a 3.4% increase from year-end 2025. Chinese, American, Canadian, and Vietnamese nationals were the top four foreign homeowners, with 72% of properties concentrated in the Seoul metropolitan area."
+      },
+      {
+        "title": "Triple Economic Decline Concerns Raise Peak-Out Fears",
+        "summary": "Semiconductor production fell 7.4% month-over-month, triggering concerns about economic peaking as all three major economic indicators declined simultaneously. Retail sales dropped 4.2% and investment fell 0.9%, marking the second triple decline since August."
+      }
+    ],
+    "sections": {
+      "Hot Economy News": "October's robust national tax revenue of 47.1 trillion won, up 6 trillion won year-over-year, reflected strong stock market activity and increased imports driving capital gains tax and value-added tax growth. However, real economic concerns emerged with October showing a triple decline in production, consumption, and investment, marking the largest industrial contraction in a year as semiconductor and automobile production slowed significantly. Consumer spending fell 4.2% from September, the steepest decline in over six years, while mortgage interest rates climbed 0.91 percentage points over ten months, adding financial pressure to households. These diverging signals suggest potential economic peaking concerns despite cumulative year-to-date performance remaining positive.",
+      "Macro & Fiscal Policy": "Despite rosy 2027 economic growth forecasts reaching the 4% range, small and medium-sized enterprises report their third consecutive month of declining business sentiment, indicating uneven economic benefits across company sizes. The Bank of Korea noted that while AI-related exports quadrupled, job creation effects remain limited, with semiconductors accounting for 64.9% of value-added gains but only 16.6% of employment. Base rate increases continue to pressure the economy, with further rate hikes possible despite recent triple declines in production, consumption, and investment signaling economic weakness.",
+      "Financial Markets": "The KOSPI index surged approximately 4% on expectations of a market stabilization fund injection, approaching the 5,100 level mark, with semiconductor stocks like SK Hynix jumping 7%. The Korean won traded around 1,337.5 against the dollar, with market focus shifting to the December FOMC meeting where a 99.2% probability of a 0.25% rate increase is priced in. Foreign investors have recorded massive net sales of 154 billion dollars, the largest in history, while semiconductor stocks led gains amid AI investment enthusiasm despite broader market volatility concerns.",
+      "Industry & Technology": "Semiconductor and automobile production showed sharp declines with semiconductor output falling 7.4% month-over-month, leading to overall manufacturing weakness and industry-wide production contraction. The United States initiated Section 301 trade investigations targeting South Korea's key industries including automobiles, semiconductors, and petrochemicals, citing concerns over subcontracting practices and foreign worker wage issues in shipbuilding. G&G Intech, a semiconductor ultra-pure water equipment provider, was selected for the TIPS program for AI-powered R&D scaling, while AI data center investments accelerated with GS Group breaking ground on a 1.2 GW facility in Donghae scheduled for 2029 operation.",
+      "Real Estate": "Rising mortgage rates and housing prices are driving demand toward smaller residential units in both apartment subscription and transaction markets, with Seoul apartment prices showing near-zero growth at 0.01% despite 94 consecutive weeks of gains. High-end Seoul apartments face significant property tax increases, with one Heungseok-dong property's holding tax potentially rising from 5.75 million won to 11.22 million won in 2027 as appraised values climb. Innovative housing products like equity-building apartments and jeonse (deposit-only lease) with land exclusion are gaining traction among price-conscious buyers navigating the restrictive lending environment.",
+      "International Economy": "The upcoming December Federal Reserve FOMC meeting is priced to include a near-certain 0.25% rate increase, with markets focusing on employment data as a gauge for future monetary policy direction and economic weakness concerns. The U.S. stock market showed strength with the S&P 500 gaining 2.3% as investors sought AI bargains following Anthropic's IPO recovery, while semiconductor stocks led the Nasdaq higher. Trump administration trade policies continue advancing with new Section 301 tariff measures targeting multiple countries, particularly impacting Korean industries, amid broader geopolitical trade tensions.",
+      "AI & Economy": "South Korea's AI exports surged fourfold, yet employment generation remains limited relative to output gains, with the semiconductor sector capturing 64.9% of value-added production but providing only 16.6% of job creation. Amazon is expanding AI chip external sales to challenge Nvidia's market dominance, moving beyond cloud infrastructure rentals to direct data center supply. GS Group initiated construction of Asia's largest AI data center complex starting with a 1.2 GW facility in Donghae as part of government megaprojects, while companies like Neoorigin are building recurring revenue models through token-based AI inference services and GPU cloud offerings.",
+      "Others": "Han Wha Asset Management adjusted the PLUS Covered Call Active ETF distribution payment benchmark date to the 15th of each month, while Iksan City Council mandated proper accounting and settlement of public institution funds to prevent fiscal waste. Iranian rial currency hit a historic low of 3 million rials per dollar after nine months of economic warfare and sanctions, while South Korean agricultural equipment maker Daedong raised 56.3 billion won through a paid-in capital increase to repay 45 billion won in debt and expand AI-integrated farm machinery exports."
+    }
+  }
 }
