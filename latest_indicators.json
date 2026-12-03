@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T05:35:48.878569",
+  "updated_at": "2026-12-03T09:29:22.890674",
   "indicators": [
     {
       "id": "sp500",
@@ -91,8 +91,8 @@
     {
       "id": "kospi",
       "name": "KOSPI",
-      "value": "5,532.55",
-      "change": 3.43,
+      "value": "5,518.27",
+      "change": 3.17,
       "category": "stock",
       "trend": [
         {
@@ -221,15 +221,15 @@
         },
         {
           "date": "2026-12-03",
-          "value": 5532.55
+          "value": 5518.27
         }
       ]
     },
     {
       "id": "kosdaq",
       "name": "KOSDAQ",
-      "value": "756.01",
-      "change": 3.25,
+      "value": "756.13",
+      "change": 3.27,
       "category": "stock",
       "trend": [
         {
@@ -358,7 +358,7 @@
         },
         {
           "date": "2026-12-03",
-          "value": 756.01
+          "value": 756.13
         }
       ]
     },
@@ -601,8 +601,8 @@
     {
       "id": "kr_3y",
       "name": "국고채 3년",
-      "value": "3.74%",
-      "change": 1.25,
+      "value": "3.77%",
+      "change": 0.72,
       "category": "rate",
       "trend": [
         {
@@ -730,16 +730,16 @@
           "value": 3.693
         },
         {
-          "date": "2026-12-02",
-          "value": 3.739
+          "date": "2026-12-03",
+          "value": 3.766
         }
       ]
     },
     {
       "id": "kr_10y",
       "name": "국고채 10년",
-      "value": "3.93%",
-      "change": 1.81,
+      "value": "3.96%",
+      "change": 0.66,
       "category": "rate",
       "trend": [
         {
@@ -867,16 +867,16 @@
           "value": 3.86
         },
         {
-          "date": "2026-12-02",
-          "value": 3.93
+          "date": "2026-12-03",
+          "value": 3.956
         }
       ]
     },
     {
       "id": "jpy_usd",
       "name": "엔/달러",
-      "value": "160.93",
-      "change": 0.14,
+      "value": "160.63",
+      "change": -0.05,
       "category": "currency",
       "trend": [
         {
@@ -897,15 +897,15 @@
         },
         {
           "date": "2026-12-03",
-          "value": 160.93
+          "value": 160.63
         }
       ]
     },
     {
       "id": "cny_usd",
       "name": "위안/달러",
-      "value": "6.66",
-      "change": -0.03,
+      "value": "6.65",
+      "change": -0.21,
       "category": "currency",
       "trend": [
         {
@@ -926,15 +926,15 @@
         },
         {
           "date": "2026-12-03",
-          "value": 6.66
+          "value": 6.65
         }
       ]
     },
     {
       "id": "dxy",
       "name": "달러 인덱스 (DXY)",
-      "value": "105.06",
-      "change": 0.21,
+      "value": "105.05",
+      "change": 0.2,
       "category": "currency",
       "trend": [
         {
@@ -951,7 +951,7 @@
         },
         {
           "date": "2026-12-03",
-          "value": 105.06
+          "value": 105.05
         }
       ]
     },
@@ -1095,8 +1095,8 @@
     {
       "id": "wti",
       "name": "WTI 원유",
-      "value": "$86.62",
-      "change": -0.43,
+      "value": "$86.58",
+      "change": -0.47,
       "category": "commodity",
       "trend": [
         {
@@ -1113,15 +1113,15 @@
         },
         {
           "date": "2026-12-03",
-          "value": 86.62
+          "value": 86.58
         }
       ]
     },
     {
       "id": "gold",
       "name": "금",
-      "value": "$3,675.80",
-      "change": -0.1,
+      "value": "$3,683.20",
+      "change": 0.1,
       "category": "commodity",
       "trend": [
         {
@@ -1138,7 +1138,7 @@
         },
         {
           "date": "2026-12-03",
-          "value": 3675.8
+          "value": 3683.2
         }
       ]
     }
