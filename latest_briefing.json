@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-04T14:36:52.432983+09:00",
+  "generated_at": "2026-12-04T19:58:46.624015+09:00",
   "date": "2026-12-04",
   "market_tape_label": "D-1 (전일 종가)",
   "stats": {
-    "total_input": 671,
-    "total_used": 645,
-    "dropped_quality": 7,
-    "dropped_negative": 19,
+    "total_input": 677,
+    "total_used": 639,
+    "dropped_quality": 15,
+    "dropped_negative": 23,
     "per_category": {
-      "기타": 321,
-      "금융시장": 81,
-      "국제경제": 38,
-      "거시경제·재정": 96,
+      "거시경제·재정": 90,
+      "기타": 311,
+      "국제경제": 25,
       "산업·과학": 40,
-      "부동산": 56,
-      "AI와 경제": 13
+      "금융시장": 103,
+      "부동산": 59,
+      "AI와 경제": 11
     }
   },
   "headlines": [
@@ -222,20 +222,36 @@
   "sections": {
     "거시경제·재정": [
       {
+        "title": "꺾이던 韓 잠재성장률 2%대로 ‘껑충’…OECD “재정 지원 점진 축소 필...",
+        "summary": "추가적인 재정 확대는 물가 상승을 부추겨 금리를 더 올려야 할 수 있다는 이유에서다. 한국은행이 내년 말까지 기준금리를 연 3.25%에서 3.5%로 인상할 것이란 전제도 깔려있다. 초과세수로 조성하는...",
+        "link": "https://www.joongang.co.kr/article/25484747",
+        "source": "중앙일보",
+        "published": "2026-12-04T19:00:00+09:00",
+        "score": 152
+      },
+      {
+        "title": "잠재성장률 2.3%로 상향…OECD “돈 더 풀면 물가·금리 부담” 경고",
+        "summary": "급격한 금리 인상이 뒤따를 수 있다고 봤기 때문이다. OECD는 4일 발표한 경제전망에서 한국의 올해 실질... 재정지출을 늘려 경기를 부양하더라도 물가가 다시 오르면 한국은행이 금리를 추가로 올려야 해 경기...",
+        "link": "https://www.sedaily.com/article/20123060?ref=naver",
+        "source": "서울경제",
+        "published": "2026-12-04T19:06:00+09:00",
+        "score": 134
+      },
+      {
+        "title": "OECD “내년에 더 돈 풀면 경기 과열, 추가 긴축 불가피”",
+        "summary": "한국은행은 이미 올해 7월 이후 세 차례 기준금리를 올렸다. 이런 상황에서 정부의 추가적인 확장 재정은 “인플레이션을 유발하고 추가 긴축을 필요로 할 수 있다”고 지적했다. 반도체발(發) 초과 세수로 빚을...",
+        "link": "https://www.chosun.com/economy/economy_general/2026/12/04/NVCI5TABWFBQLAG6J7ADUYKI3A/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+        "source": "조선일보",
+        "published": "2026-12-04T19:01:00+09:00",
+        "score": 118
+      },
+      {
         "title": "해외IB 韓 성장률 평균 3.8%로 상향…\"경상흑자, GDP의 20.7% 될 것\"",
         "summary": "반도체 수출 호조세 지속에 해외 주요 투자은행(IB)들이 우리나라 경제성장률 전망치를 잇달아 상향 조정하고 있다.  4일 국제금융센터에 따르면 11월 말 기준 주요 IB 8곳이 본 올해 한국 실질 국내총생산(GDP) 성장률 전망치 평균은 3.8%다. 지난달(3.7%)보다 0.1%포인트 올랐다. IB들은 지난 4월(2.4%)부터 8개월 연속 올해 성장 전망치를 올려잡고 있다. 11월 말 기준 내년 성장 전망치 평균은 3.1%로, 전월 평균(2.9%) 대비 0.2%포인트 뛰었다.  HSBC가 올해 성장률 전망치를 3.4%에서 3.8%로",
         "link": "https://view.asiae.co.kr/article/2026120406110057045",
         "source": "아시아경제 - 경제",
         "published": "2026-12-04T06:15:00+09:00",
         "score": 112
-      },
-      {
-        "title": "최악 폭염·폭우 땐 GDP 1.2% 증발…2년 연속이면 물가는 1%p 뛰어",
-        "summary": "극단적 기상충격 발생하면 그해 GDP 1.2%↓ 4일 한국은행에 따르면 2027년 한 해에 일 최고기온 전국 평균이 섭씨 39.6도에 이르는 폭염과 하루 최다강수량 전국 평균이 132mm인 폭우가 동시에 발생하는 상황을...",
-        "link": "https://www.edaily.co.kr/News/Read?newsId=02955286645675240&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-        "source": "이데일리",
-        "published": "2026-12-04T14:02:00+09:00",
-        "score": 110
       },
       {
         "title": "국가채무 전망 10조 줄었지만…재정수지 적자 4조 넘게 늘어",
@@ -246,121 +262,113 @@
         "score": 104
       },
       {
-        "title": "\"이상기후·탄소규제 겹치면 2028년 GDP 2.5%↓·물가 0.96%p↑\"",
-        "summary": "(서울=연합뉴스) 이도흔 기자 = 극심한 폭염·호우와 탄소 감축 규제 강화가 겹치면 2028년 우리나라 국내총생산(GDP)이 기준 시나리오보다 ...",
-        "link": "https://www.yna.co.kr/view/AKR20261204084400002",
-        "source": "연합뉴스 경제 최신기사",
-        "published": "2026-12-04T14:00:02+09:00",
-        "score": 90
-      },
-      {
-        "title": "신현송 “기후 위험, 지평선 너머 일 아냐…통화정책에도 영향”",
-        "summary": "<img align=\"left\" hspace=\"10\" src=\"https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/04/135143763.1.jpg\" vspace=\"10\" />신현송 한국은행 총재는 4일 극한 기상에 따른 식료품 가격 상승이 국내 통화정책 여건에 영향을 미칠 수 있다고 밝혔다.기후변화가 자연재해를 넘어 물가와 금융시장에 충격을 주는 위험으로 현실화한 만큼, 중앙은행 차원의 대응 역량을 강화해야 한다고도 강조했다.신 총재는 이날 오후 서울 중구 한은에서 열린 한은·금융감독원·기상청 공동 기후금융 콘퍼런스 환영사에서 “기후 리스크는 더 이상 지평선 너머의 먼일이 아니다”라며 이같이 말했다.신 총재는 “생활물가와 금융시스템이 이미 그 영향을 받고 있기 때문에 물가안정과 금융 안정이라는 책무에 직결되는 일이 됐다”고 평가했다.특히 태평양에서 역대 가장 강력하다고 평가되는 ‘슈퍼 엘니뇨’가 진행되면서 극한 기상에 대한 우려가 세계 곳곳에서 현실화...",
-        "link": "https://www.donga.com/news/Economy/article/all/20261204/135143762/1",
-        "source": "동아일보 | 경제 뉴스",
-        "published": "2026-12-04T14:16:47+09:00",
-        "score": 86
-      },
-      {
-        "title": "한은 “극심한 이상기후에 탄소 규제까지 겹치면 2028년 GDP 2.5% 감소”",
-        "summary": "5% 줄어들 수 있다는 한국은행의 분석이 나왔다. 물가 상승률은 1%포인트가량 높아지고, 국내 금융회사들이 추가로 입는 손실은 2030년까지 최대 62조원에 달할 것으로 추산됐다. 한국은행은 4일 금융감독원·기상청과...",
-        "link": "https://www.chosun.com/economy/economy_general/2026/12/04/G54U5VQSDJBILNG5ZJ6GG6MESE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-        "source": "조선일보",
-        "published": "2026-12-04T14:01:00+09:00",
-        "score": 86
-      },
-      {
-        "title": "825조 거대 재정 시대… 재정준칙·독립 재정기구 마련돼야",
-        "summary": "국내총생산(GDP) 대비 국가채무비율은 48.0%로 올해보다 낮아지지만 국가채무 규모는 1509조5000억원으로 늘어난다. 미래대응기금 규모도 올해 초과세수 일부가 이입되면서 201조5000억원으로 커졌다. 정치적 판단에 따른...",
-        "link": "https://www.kmib.co.kr/article/20261203502191",
-        "source": "국민일보",
-        "published": "2026-12-03T23:30:00+09:00",
-        "score": 86
-      },
-      {
-        "title": "李정부 임기 말 나랏빚 1730조… 年 이자만 53조",
-        "summary": "다만 한국은행 등 주요 기관 전망대로 내년 4%대 성장률을 달성하는 등 고성장이 이어질 경우 국내총생산(GDP) 대비 국가채무 비율은 50%를 밑돌 것으로 정부는 보고 있다. 하지만 반도체 호황이 식거나 예기치...",
-        "link": "https://www.chosun.com/economy/economy_general/2026/12/04/DFQQDTM26VFETFPKMX5B3TIDME/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-        "source": "조선일보",
-        "published": "2026-12-04T00:50:00+09:00",
-        "score": 80
-      },
-      {
-        "title": "내년 中경제 청사진은…\"내수부양보다 기술자립 무게\"",
-        "summary": "국내총생산(GDP) 성장률과 재정적자 목표의 큰 틀도 제시한다. 구체적 목표치는 일반적으로 내년 3월... 골드만삭스와 모건스탠리는 내년 GDP대비 재정적자 비율이 0.5%포인트 줄어 각각 9.5%, 10.5%를 기록할 것으로 전망했다....",
-        "link": "https://www.edaily.co.kr/News/Read?newsId=02092646645675240&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-        "source": "이데일리",
-        "published": "2026-12-04T09:21:00+09:00",
-        "score": 72
-      },
-      {
         "title": "\"극한 폭염·탄소가격 급등 충격땐 2028년 GDP 2.5% 급감\"",
-        "summary": "한국은행과 금융감독원, 기상청은 4일 이 같은 내용을 담은 '단기 기후변화 스트레스 테스트 결과'를 공동 발표했다. 기존 2100년까지의 초장기 관점에서 벗어나 2026~2030년 사이 당장 발생할 수 있는 극한 기상...",
+        "summary": "이 경우 충격이 정점에 달하는 2028년 국내 GDP는 기준 시나리오(추가 감축 노력과 이상기후 피해 없는 추세 성장) 대비 2.5% 급감하고, 인플레이션(물가상승률)은 0.96%p 치솟아 극심한 스태그플레이션(경기 침체 속...",
         "link": "https://www.fnnews.com/news/202612041358251178",
         "source": "파이낸셜뉴스",
         "published": "2026-12-04T14:02:00+09:00",
-        "score": 70
+        "score": 98
       },
       {
-        "title": "S&P \"반도체 호황…한국 성장률, 올해 3.7%·내년 3% 전망\"",
-        "summary": "올해 명목 GDP 성장률은 21%에 육박해, 30여 년 만에 가장 높을 수 있다고 추정했습니다. 달러 기준 1인당 GDP는 올해 4만 3천 달러에 근접하고, 내년에는 5만 달러를 넘을 가능성이 있다고 봤습니다. 반도체 업황 개선에...",
-        "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008877433&plink=ORI&cooper=NAVER",
-        "source": "SBS",
-        "published": "2026-12-04T10:29:00+09:00",
-        "score": 70
+        "title": "내년 전국 평균 ‘40도 폭염’에 폭우까지 겹친다면?···한국은행의 섬뜩한 경고",
+        "summary": "한은·금감원·기상청 ‘기후금융 콘퍼런스’“GDP 2.1% 감소 가능성” 분석 나와 물가상승률 2028년 1%P 가까이 상승2030년 전기·가스 공급업 주가 78%↓은행·보험사 누적 62조 손실…손보 54조서울 전역에 폭염특보 최고 단계인 폭염중대경보가 발효된 지난 8월4일 서울 동작구 기상청 최고기온 분포도 모니터에 서울과 경기, 강원 일부 지역이 붉게 나···",
+        "link": "https://www.khan.co.kr/article/202612041532001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+        "source": "경향신문:경제",
+        "published": "2026-12-04T15:32:00+09:00",
+        "score": 98
       },
       {
-        "title": "한은 “내년 극단적인 폭염·호우 발생 시 GDP 1.2% 감소”",
-        "summary": "한국은행은 오늘(4일) 이 같은 내용의 ‘단기 기후변화 스트레스 테스트 결과’를 발표했습니다. 한은은 기상청, 금융감독원과 함께, 2026년부터 2030년까지 발생할 수 있는 기후 위험이 실물경제와 금융회사...",
-        "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8730337&ref=A",
-        "source": "KBS",
-        "published": "2026-12-04T14:00:00+09:00",
-        "score": 70
+        "title": "\"폭염·폭우·탄소규제 겹치면 2028년 GDP 2.5%↓·물가 0.96%p↑\"",
+        "summary": "심한 폭염과 호우에 탄소 감축 규제 강화까지 겹치면 2028년 한국 국내총생산(GDP)이 기준 시나리오보다 2.5... 이 경우 GDP는 기준 시나리오보다 1.2% 감소하고 물가상승률은 0.57%포인트 상승하는 것으로 추정됐다. 전환...",
+        "link": "https://www.hankyung.com/article/202612049912i",
+        "source": "한국경제",
+        "published": "2026-12-04T16:26:00+09:00",
+        "score": 90
+      },
+      {
+        "title": "\"극단적 기후충격·탄소규제 겹치면 2028년 GDP 2.5% 증발\"",
+        "summary": "폭염·폭우 등 극심한 기상충격과 탄소감축 규제가 겹치면 2028년 우리나라 국내총생산(GDP)이 기존 시나리오보다 2.5% 감소한다는 분석이 나왔다. 물가상승률은 약 1%포인트 높아질 것으로 예상됐다. 이런 복합 충격으로 금융권의 누적 손실은 2030년까지 62조원에 달할 것으로 추정됐다.  극단적 기상충격+탄소규제, GDP 낮추고 물가 높여 한국은행은 금융감독원, 기상청과 4일 공동 기후금융 콘퍼런스를 열고 이런 내용을 담은 '단기 기후변화 스트레스 테스트 결과'를 발표했다. 기존 테스트가 2100년까지의 장기 영향이었다면, 이번",
+        "link": "https://view.asiae.co.kr/article/2026120414562195599",
+        "source": "아시아경제 - 경제",
+        "published": "2026-12-04T14:56:21+09:00",
+        "score": 86
+      },
+      {
+        "title": "인도 중앙은행, 기준금리 0.5%p 인상…4년여 만의 ‘빅스텝’",
+        "summary": "인도 경제가 견조한 성장세를 이어가는 가운데 인플레이션이 중앙은행의 물가 안정 목표 허용 상한을... 말호트라 총재는 “인플레이션 압력이 한층 심화되는 동시에 광범위하게 확산하고 있다”며 “현...",
+        "link": "https://www.sedaily.com/article/20122892?ref=naver",
+        "source": "서울경제",
+        "published": "2026-12-04T15:14:00+09:00",
+        "score": 86
+      },
+      {
+        "title": "내년 전국 평균 ‘40도 폭염’에 폭우까지 겹친다면?···한국은행의 섬...",
+        "summary": "국내총생산(GDP)이 2.1% 감소하고, 물가상승률은 0.67%포인트 오를 것이라는 한국은행 분석이 나왔다.... 6도로 오르고 하루 최다 강수량이 132mm를 기록하는 심각한 폭염과 폭우가 동시에 발생하면, GDP는 ‘기준...",
+        "link": "https://www.khan.co.kr/article/202612041532001",
+        "source": "경향신문",
+        "published": "2026-12-04T15:32:00+09:00",
+        "score": 86
+      },
+      {
+        "title": "해외 IB들, 韓 내년 성장률 전망 3%대로 올려…올해는 3.8%",
+        "summary": "누적된 고유가 부담에 더해 페소화 약세와 기준금리 인상이 소비를 짓누를 수 있다는 지적이다. 국제금융센터는 “일부 신흥국의 재정부담 우려도 확대”됐다고 덧붙였다.",
+        "link": "https://www.edaily.co.kr/News/Read?newsId=04063926645675240&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+        "source": "이데일리",
+        "published": "2026-12-04T17:31:00+09:00",
+        "score": 82
       }
     ],
     "금융시장": [
       {
-        "title": "오픈AI·젠슨황 쇼크, 코스피 5600→5200↓… 코스닥은 매도 사이드카",
-        "summary": "상승(금리 하락)하며 안전자산 선호 현상이 두드러진다\"고 말했다. 도널드 트럼프 미국 대통령은 이날 뉴욕타임즈(NYT)와의 인터뷰에서 황 CEO 거취에 대한 입장을 \"매수 쉽게 바꿀 수 있다\"고 말했다. 그동안 황 CEO...",
-        "link": "https://www.mt.co.kr/stock/2026/12/04/2026120413485953187",
-        "source": "머니투데이",
-        "published": "2026-12-04T14:28:00+09:00",
-        "score": 110
-      },
-      {
-        "title": "‘반도체 달러’에 외국인들 코스피 귀환…달러 환율 1321원, 26개월 만에 최저",
-        "summary": "한은 기준금리 인상 효과도 겹쳐원·엔 재정환율도 19년 만에 최저미·일 재무회담, 미 금리 등 ‘변수’6거래일 연속 상승, 한 달 만에 5500 3일 서울 중구 하나은행 딜링룸 현황판에 코스피 지수 등이 표시돼 있다. 이날 코스피는 5518.27로 약 1개월 만에 5500선에서 마감했다. 연합뉴스원·달러 환율이 3일 장중 한때 1320원 밑으로 떨어지며 2···",
-        "link": "https://www.khan.co.kr/article/202612032015005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-        "source": "경향신문:경제",
-        "published": "2026-12-03T20:15:00+09:00",
-        "score": 110
-      },
-      {
-        "title": "증시 대기자금 8거래일 새 7.8조 증가… ‘빚투’는 10일 연속 줄었다",
-        "summary": "된다”며 “코스피보다 코스닥의 신용융자가 더 많이 줄었다는 것은 향후 매수세가 유입될 때 나올... 이 연구원은 “증권시장안정펀드(증안펀드)가 매수에 나서면 코스피200 상장지수펀드(ETF)와 코스닥150 ETF...",
-        "link": "https://biz.chosun.com/stock/stock_general/2026/12/04/GYAFFM27YBGF7OY3C652IBUYFM/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-        "source": "조선일보",
-        "published": "2026-12-04T14:31:00+09:00",
-        "score": 100
-      },
-      {
-        "title": "코스닥 매도 사이드카 발동…코스피도 5300선 위태",
-        "summary": "코스피도 같은 시각 218.15포인트(3.95%) 하락한 5300.12를 나타내고 있다. 오전 11시께 5682.55까지 올라 2.98% 상승했던 코스피는 장중 고점 대비 6.73% 밀렸다. 코스피에서 외국인은 1조2672억원어치를 순매도하고...",
-        "link": "https://www.hankyung.com/article/2026120499306",
+        "title": "'암호 공포'에 오픈AI 쇼크까지…코스피·코스닥 동시 매도 사이드카",
+        "summary": "고용·FOMC·CPI·만기 '살얼음판' 증시는 당분간 다시 살얼음판을 걸을 전망이다. 이날 밤 공개되는 미국의 11월 고용보고서를 시작으로 10일 미국 중앙은행(Fed)의 기준금리 결정, 11월 소비자물가지수(CPI) 발표가 줄줄이...",
+        "link": "https://www.hankyung.com/article/202612040207i",
         "source": "한국경제",
-        "published": "2026-12-04T14:25:00+09:00",
-        "score": 90
+        "published": "2026-12-04T16:57:00+09:00",
+        "score": 126
       },
       {
-        "title": "코스피 장중 하락 전환…코스닥은 낙폭 키워",
-        "summary": "상승 출발했던 코스피가 장 중 하락 전환했다. 장 초반 코스피는 5600선 안착을 시도했지만 5400선으로 내렸다.   4일 오후 12시4분 코스피는 전 거래일 대비 79.43포인트(1.44%) 내린 5438.84에 거래되고 있다. 상승 출발한 코스피는 2% 넘게 오르며 상승폭을 키웠으나 이내 하락 전환했다. 지수 하락은 개인이 이끌었다. 투자자별로 외국인과 개인이 각각 1691억원, 3940억원 순매수했지만 개인이 9784억원 순매도했다.  업종별로 의료 정밀기기(+1.19%), 통신(+0.96%), 금속(+0.28%) 등 4개",
-        "link": "https://view.asiae.co.kr/article/2026120412190205323",
-        "source": "아시아경제 - 증권",
-        "published": "2026-12-04T12:19:03+09:00",
-        "score": 90
+        "title": "국고채 금리, 증시 급락에 일제히 하락…10년물 3.929%",
+        "summary": "코스피 하락 급반전에 국고채 금리가 일제히 하락 마감한 것으로 나타났습니다. 오늘(4일) 서울 채권시장에서 10년 만기 국고채 금리는 전날보다 0.027%포인트(2.7bp, 1bp=0.01%포인트) 하락해 3.929%를 기록했습니다....",
+        "link": "https://biz.sbs.co.kr/article_hub/20000350944?division=NAVER",
+        "source": "SBS",
+        "published": "2026-12-04T17:26:00+09:00",
+        "score": 126
+      },
+      {
+        "title": "오픈AI 성장정체 우려에 휘청…코스피·코스닥 매도 사이드카",
+        "summary": "미국 고용지표를 시작으로 다음주 미국 기준금리 결정, 국내 ‘네 마녀의 날’까지 굵직한 이벤트가... 이날 공개된 미국의 11월 고용보고서를 시작으로 10일 미국 중앙은행(Fed)의 기준금리 결정, 11월...",
+        "link": "https://www.hankyung.com/article/2026120405841",
+        "source": "한국경제",
+        "published": "2026-12-04T17:44:00+09:00",
+        "score": 110
+      },
+      {
+        "title": "코스피, 5천7백선 앞두고 4%대 급락...코스닥, 매도사이드카",
+        "summary": "코스피가 앞으로 다시 상승세를 이어갈 수 있는 지는 연말 미국 내 주요기업들의 실적과 미 FOMC의 기준금리 인상 여부 등과 같은 변수를 더 지켜봐야 할 것으로 보입니다. 코스닥은 장중 4.8% 급락하며, 매도 사이드카가...",
+        "link": "https://www.ytn.co.kr/_ln/0102_202612041440577480",
+        "source": "YTN",
+        "published": "2026-12-04T14:40:00+09:00",
+        "score": 110
+      },
+      {
+        "title": "국고채 금리 하락 전환…코스피 급락속 위험회피(종합)",
+        "summary": "(서울=연합뉴스) 강수지 기자 = 4일 국고채 금리는 하락 마감했다.",
+        "link": "https://www.yna.co.kr/view/AKR20261204140651008",
+        "source": "연합뉴스 경제 최신기사",
+        "published": "2026-12-04T16:48:25+09:00",
+        "score": 100
       }
     ],
     "산업·과학": [
+      {
+        "title": "핵심광물 없이 '배터리·반도체'도 없다…자원 안보 '흔들'",
+        "summary": "아무리 뛰어난 반도체와 전기차 제조 기술을 갖고 있어도 핵심 원료를 구하지 못하면 소용이 없습니다.... 값싼 중국산에 밀려 문을 닫았던 곳이지만, 최근 반도체 등 첨단산업의 핵심 자원으로 부상하면서 32년 만에...",
+        "link": "http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5234686",
+        "source": "MBN",
+        "published": "2026-12-04T19:57:00+09:00",
+        "score": 116
+      },
       {
         "title": "\"내년 반도체 주도 성장 계속…석화·철강은 부진 등 산업 격차 확대\"",
         "summary": "내년 한국 경제는 인공지능(AI)·반도체 투자에 힘입어 성장하되 산업 간 성장 격차는 커질 것이라는 분석이 나왔다. 한국 반도체 수출은 올해보다 15~25% 늘어 6000억달러 안팎에 이를 것으로 전망됐다. 한국 딜로이트 그룹은 이런 내용을 담은 '2027년 국내 경제·일반산업 전망' 보고서를 발간했다고 4일 밝혔다. 국내 경제와 5개 산업군, 22개 산업의 전망을 다룬 보고서다. \"체감 경기는 소비 회복에 달려\" 보고서는 AI 투자 확대에 힘입어 세계 경제 성장률이 올해 3.1%에서 내년 3.4%로 높아질 것으로 내다봤다. 한국개",
@@ -370,45 +378,29 @@
         "score": 90
       },
       {
-        "title": "美 전기차 시장서 반토막난 K배터리…中 밖에서도 25%대로 후퇴",
-        "summary": "중국을 제외한 전 세계 전기차 시장에서 국내 배터리 3사의 점유율이 25%대로 후퇴했다. 주력 시장인 미국 전기차 시장에서는 1년 새 사용량이 절반 가까이 줄었다. 4일 이차전지 시장 조사 기관은 SNE리서치는 중국을 제외한 글로벌 시장에서 올해 1~10월까지 판매된 순수전기차(EV), 플러그인하이브리드차( PHEV), 하이브리드차(HEV)의 배터리 사용량을 집계한 결과 전년 동기보다 28.4% 증가한 488.3기가와트시(GWh)로 나타났다고 밝혔다. 이는 글로벌 전체 성장률(21.4%)을 6.9%포인트(P) 웃도는 수치로 중국 이",
-        "link": "https://view.asiae.co.kr/article/2026120410521929708",
-        "source": "아시아경제 - 산업·IT",
-        "published": "2026-12-04T10:52:56+09:00",
-        "score": 90
-      },
-      {
-        "title": "[클릭 e종목]\"엠플러스, 방산·전고체 배터리로 수주 다변화…글로벌 공급망 진입\"",
-        "summary": "이차전지 조립공정 장비 전문기업 엠플러스가 전기차 시장의 수요 둔화 속에서도 방산과 에너지저장장치(ESS), 전고체 배터리 등으로 사업 영역을 넓히고 있다. 유럽 글로벌 배터리 제조사로부터 방산용 배터리 장비를 수주한 데 이어 전고체 배터리 생산라인 장비 공급도 확대하면서 중장기 성장 기반을 다지고 있다는 분석이 나왔다. 2003년 설립된 엠플러스는 2017년 코스닥 시장에 상장한 이차전지 조립공정 장비 전문기업이다. 2009년 세계 최초로 전기차용 파우치형 이차전지 풀 조립라인을 수주하며 시장에 진입했다. 올해 3분기 기준 매출",
-        "link": "https://view.asiae.co.kr/article/2026120408010018041",
-        "source": "아시아경제 - 증권",
-        "published": "2026-12-04T08:01:00+09:00",
-        "score": 78
-      },
-      {
         "title": "日 반도체 부활 '빨간불'…라피더스, 핵심 AI칩 양산 연기",
         "summary": "일본 정부가 반도체 산업 부활을 위해 전폭 지원하는 기업 라피더스가 핵심 인공지능(AI) 반도체 양산 계획을 연기했다. 당초 2027회계연도(2027년 4월~2028년 3월) 하반기에 일반·고성능 반도체 양산을 동시에 시작할 계획이었으나 기술적 난관에 부딪히면서 고성능 제품의 양산을 2028회계연도(2028년 4월~2028년 3월) 이후로 미루기로 했다. 4일 니혼게이자이신문(닛케이)에 따르면 라피더스는 2㎚(1㎚=10억분의 1m) 반도체 양산을 두 단계로 나눠 시작하기로 했다. 자동차와 로봇 등에 사용되는 일반 제품은 기존 계획대",
         "link": "https://view.asiae.co.kr/article/2026120410492312099",
         "source": "아시아경제 - 국제",
         "published": "2026-12-04T11:06:28+09:00",
         "score": 74
+      },
+      {
+        "title": "테슬라 전기차는 이제 끝?…머스크, “앞으로 매출 80%는 로봇” [현장영...",
+        "summary": "일론 머스크 테슬라 최고경영자(CEO)가 주주총회 무대에서 장기적으로 회사 매출의 약 80%를 휴머노이드 로봇 '옵티머스'가 차지할 것이라는 파격 전망을 내놨습니다. 현지 시각 3일 미국 텍사스 오스틴에서 열린...",
+        "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8730373&ref=A",
+        "source": "KBS",
+        "published": "2026-12-04T15:21:00+09:00",
+        "score": 70
       }
     ],
     "부동산": [
       {
-        "title": "2030은 전세금 맡기고, 60대는 보증금 받는다…엇갈린 자산 구조",
-        "summary": "실제로 60세 이상 가구는 살고 있는 집 외에 평균 2억 1533만원 규모의 부동산을 더 보유하고 있었다. 39세... 한국부동산원에 따르면 지난해 전국 주택 월세는 1.44% 올라 4년 만에 가장 큰 폭으로 뛰었다. 서울 아파트...",
-        "link": "https://www.edaily.co.kr/News/Read?newsId=02883126645675240&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-        "source": "이데일리",
-        "published": "2026-12-04T13:40:00+09:00",
-        "score": 118
-      },
-      {
-        "title": "고금리 쇼크가 부른 부동산 역설…집값 30% 하락해도 서민 내 집 마련은...",
-        "summary": "기준금리 상승이 집값 하락을 유도해 무주택자에게 내 집 마련의 기회를 열어줄 것이라는 통념과 달리... 지난 2일 직장인 익명 커뮤니티(블라인드)에는 고금리 기조가 부동산 시장과 실수요자에게 미치는 파장을 분석한...",
-        "link": "https://www.widedaily.com/news/articleView.html?idxno=305704",
-        "source": "이데일리",
-        "published": "2026-12-04T14:02:00+09:00",
+        "title": "[이슈체크] 서울 집값 95주 만에 하락... 李 대통령 부동산 정책 통했나...",
+        "summary": "■ 경제현장 오늘 '이슈체크' - 한문도 명지대 대학원 실물투자분석학과 겸임교수 이재명 대통령이 \"핵심지 부동산, 논랄 정도로 떨어졌다\"고 말하고, 실제 서울 아파트 매매 가격이 95주 만에 하락 전환했습니다....",
+        "link": "https://biz.sbs.co.kr/article_hub/20000350867?division=NAVER",
+        "source": "SBS",
+        "published": "2026-12-04T19:25:00+09:00",
         "score": 116
       },
       {
@@ -418,6 +410,14 @@
         "source": "아시아경제 - 부동산",
         "published": "2026-12-04T08:53:27+09:00",
         "score": 96
+      },
+      {
+        "title": "한계 극복한 평면 설계… 용인 동일하이빌 파크밸리 2단지 가보니[분양 현장]",
+        "summary": "<img align=\"left\" hspace=\"10\" src=\"https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/04/135144549.2.jpg\" vspace=\"10\" />SK하이닉스가 조성 중인 용인 반도체클러스터 일반산업단지와 가까운 곳에 아파트가 들어선다. 산업단지 종사자들의 출퇴근 부담을 줄일 수 있는 직주근접 입지를 내세운 ‘용인반도체클러스터 동일하이빌 파크밸리 2단지’다. 부동산 시장 관망세가 이어지는 가운데 새 아파트 공급에 나섰다.4일 경기도 용인시 수지구 동천동에 마련된 본보기집은 크리스마스 장식으로 꾸며져 연말 분위기를 자아냈다. 즉석 사진 촬영 공간을 마련하고 어린이 방문객에게 막대사탕을 나눠주는 행사도 열었다. 타로 상담 부스 3곳도 운영해 관람객들이 색다른 체험을 할 수 있도록 했다.이번 2단지도 평면 설계에 공을 들인 모습이다. 앞서 공급된 1단지 역시 제한된 면적을 효율적으로 활용한 설계로 관심을 모았다. 2단지 역시 주택...",
+        "link": "https://www.donga.com/news/Economy/article/all/20261204/135144596/2",
+        "source": "동아일보 | 경제 뉴스",
+        "published": "2026-12-04T17:26:18+09:00",
+        "score": 92
       },
       {
         "title": "압구정동 현대2차 100억원·도곡동 상지리츠빌 67억8천만원… 서울 아파트 고가 거래 [MAI부동산]",
@@ -430,28 +430,12 @@
     ],
     "국제경제": [
       {
-        "title": "트럼프 \"케빈 워시 연준 의장과 통화...금리 내려야\"",
-        "summary": "연준은 오는 8∼9일 연방공개시장위원회(FOMC) 회의를 열어 금리를 결정하는데 시장에선 연준이 금리를 0.25%포인트 인상할 것이라는 관측이 지배적입니다. 트럼프 대통령은 인플레이션의 한 요인으로 지목된 관세 정책에...",
-        "link": "https://www.ytn.co.kr/_ln/0104_202612040745395102",
-        "source": "YTN",
-        "published": "2026-12-04T07:45:00+09:00",
-        "score": 126
-      },
-      {
         "title": "[다음 주 경제일정] 美 연준 FOMC 결과에 모든 시선…금리인상 가능성·...",
         "summary": "미국 연방준비제도가 올해 마지막 FOMC 회의를 시작합니다. 시장은 기준금리 인상을 기정사실로 여기고... 미 연준 FOMC 회의 결과가 초미의 관심사입니다. 우리 시간으로는 목요일 새벽 4시에 나오는데요. 기준금리는 0.25...",
         "link": "https://biz.sbs.co.kr/article_hub/20000350829?division=NAVER",
         "source": "SBS",
         "published": "2026-12-04T11:22:00+09:00",
         "score": 108
-      },
-      {
-        "title": "트럼프, FOMC 앞두고 워시와 통화…\"금리 내려야\"",
-        "summary": "오는 9일 연방공개시장위원회(FOMC)에서도 기준금리를 0.25%p 추가 인상할 것이라는 전망이 지배적이다. 워시 의장은 그동안 트럼프 대통령과의 대화 내용을 공개하지 않았다. 다만 지난 7월 상원 은행위원회 청문회에서...",
-        "link": "https://www.fnnews.com/news/202612040635592490",
-        "source": "파이낸셜뉴스",
-        "published": "2026-12-04T06:43:00+09:00",
-        "score": 90
       },
       {
         "title": "연준 \"다음 주 올리고 또 올린다\"…이코노미스트 93명 전원 '인상'",
@@ -462,12 +446,28 @@
         "score": 82
       },
       {
-        "title": "AI가 언젠가 비트코인 암호 장벽까지 뚫을까 [트럼프 스톡커]",
-        "summary": "당장 연준이 8~9일 연방공개시장위원회(FOMC) 정례회의에서 기준금리를 올릴 가능성이 높게 점쳐지기 때문이다. 이는 대표적인 위험자산인 가상화폐 가격에는 악재가 될 수밖에 없다. 중간선거 이후 민주당이 장악한 새...",
-        "link": "https://www.sedaily.com/article/20122718?ref=naver",
+        "title": "블랙아웃 기간인데…트럼프, 워시 통화 공개하며 금리인하 압박",
+        "summary": "최근 미국에서 성장과 고용 등 경기지표가 호조를 나타내면서 이달 미 연방준비제도(Fed·연준)의 기준금리 인상 가능성을 더욱 높이고 있다. 그러나 도널드 트럼프 미국 대통령은 경제가 좋을 때 금리를 높이는 것은...",
+        "link": "https://www.sedaily.com/article/20123062?ref=naver",
         "source": "서울경제",
-        "published": "2026-12-04T10:16:00+09:00",
-        "score": 80
+        "published": "2026-12-04T19:10:00+09:00",
+        "score": 68
+      },
+      {
+        "title": "일 재무상 \"엔 과소평가 원치 않아\"…트럼프·다카이치도 공감",
+        "summary": "로이터에 따르면 엔·달러 환율은 2일 161.47엔까지 올라 4개월 만에 최고치를 기록했다. 미국 고용지표가 호조를 보이자 미 연방준비제도(Fed·연준)가 금리를 더 올릴 것이라는 기대가 커졌다. 환율은 회담 소식이 전해진...",
+        "link": "https://www.edaily.co.kr/News/Read?newsId=03821206645675240&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+        "source": "이데일리",
+        "published": "2026-12-04T16:41:00+09:00",
+        "score": 68
+      },
+      {
+        "title": "美 고용 탄탄, 금리인상 유력",
+        "summary": "연준 8~9일 FOMC 실업수당 청구 57년來 최소 트럼프, 금리인하 지속 압박 \"인플레 두려워하는 건 잘못\" 인플레이션 확산 속에 미국의 고용과 경기가 호조를 이어가면서 연방준비제도(Fed·연준)의 추가 금리 인상에 한층...",
+        "link": "https://www.mk.co.kr/article/12226374",
+        "source": "매일경제",
+        "published": "2026-12-04T17:30:00+09:00",
+        "score": 64
       }
     ],
     "AI와 경제": [
@@ -488,28 +488,36 @@
         "score": 46
       },
       {
-        "title": "AI 시대 ‘시장 표준’ 선점 모색…한국산업기술시험원, 국제 포럼 개최",
-        "summary": "<img align=\"left\" hspace=\"10\" src=\"https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/04/135143689.1.jpg\" vspace=\"10\" />한국산업기술시험원(원장 김선기·KTL)은 국가기술표준원이 주최하고 KTL이 주관한 ‘2026 글로벌 사실상표준화 포럼 총회 및 컨퍼런스’를 열었다고 4일 밝혔다.2023년 첫 총회를 시작으로 올해 네 번째를 맞은 이번 행사는 ‘대한민국을 넘어 세계로(From Korea to Global)’라는 구호 아래 진행됐다. 전 세계 사실상표준화 흐름을 짚어보고, 국내 기업의 표준 역량 제고와 해외 협력 확장 길을 찾기 위해 기획된 자리다.사실상표준은 국제표준화기구 등이 제정한 공식 규격은 아니지만, 산업 현장에서 보편적으로 채택되면서 표준에 준하는 파급력을 발휘하는 기술이나 규칙을 뜻한다. 특히 인공지능(AI)처럼 기술 진화 속도가 가파른 영역에서는 해외 시장을 선점하는 핵심 도구로 꼽힌다...",
-        "link": "https://www.donga.com/news/Economy/article/all/20261204/135143703/1",
-        "source": "동아일보 | 경제 뉴스",
-        "published": "2026-12-04T14:08:17+09:00",
-        "score": 34
+        "title": "OECD, 내년 세계경제 3.3% 성장 전망…AI 투자가 중동 악재 상쇄",
+        "summary": "경제협력개발기구(OECD)는 인공지능(AI) 관련 투자와 생산·무역 호조로 내년 세계 경제성장률이 소폭 반등할 것으로 전망했다. 연합뉴스에 따르면 OECD는 4일(현지시간) 펴낸 경제전망 보고서에서 세계 경제성장률이...",
+        "link": "https://biz.heraldcorp.com/article/10959790?ref=naver",
+        "source": "헤럴드경제",
+        "published": "2026-12-04T19:55:00+09:00",
+        "score": 44
       },
       {
-        "title": "[단독] 신한證, 美 AI 기업 ‘람다’ 투자 잭팟…1년 만에 2배 회수",
-        "summary": "GPU 빌려주는 클라우드社 시리즈D 단계서 136억 투자 AI 보안 앨리스에도 100억 베팅[본 기사는 12월 03일(17:12) 매일경제 자본시장 전문 유료매체인 ‘레이더M’에 ..",
-        "link": "https://www.mk.co.kr/news/stock/12225425",
-        "source": "매일경제 : 증권",
-        "published": "2026-12-03T17:36:39+09:00",
-        "score": 32
+        "title": "소상공인정책학회, 첫 학술대회…AI 시대 정책 방향 모색",
+        "summary": "소상공인정책학회와 인하대학교 소상공인 경제생태계 연구센터는 4일 서울 여의도 중소기업중앙회에서 '2026년 추계학술대회'를 개최했다고 밝혔다. '인공지능(AI) 시대, 데이터 과학 기반의 소상공인 정책 패러다임 전환'을 주제로 열린 이번 행사는 소상공인정책학회 창립 이후 첫 학술대회다. AI와 데이터 과학의 발전에 따른 소상공인 정책의 새로운 방향을 모색하기 위해 마련됐다. 학술대회는 포럼 세션과 개회식, 본세션, 종합토론 순으로 진행됐다. 포럼 세션에서는 ▲상권·생태계 변화와 데이터 기반 정책 ▲디지털 전환과 소상공인 경쟁력 ▲소",
+        "link": "https://view.asiae.co.kr/article/2026120414150494477",
+        "source": "아시아경제 - 산업·IT",
+        "published": "2026-12-04T16:23:27+09:00",
+        "score": 36
       },
       {
-        "title": "\"AI가 일자리 1900만개 만들고 1800만개 없앨것\"",
-        "summary": "인공지능(AI)이 2032년까지 전 세계에서 일자리 1900만개를 만들고 1800만개를 없애 글로벌 노동시장에 최대 변수로 작용할 것이라는 전망이 나왔다. 또 전체 일자리는 890..",
-        "link": "https://www.mk.co.kr/news/world/12225479",
+        "title": "LS일렉트릭, 제63회 무역의 날 '10억불 수출탑' 수상…해외 매출 비중 절반 돌파",
+        "summary": "LS일렉트릭이 해외 매출 비중을 절반 이상으로 끌어올리며 '10억불 수출탑'을 품에 안았다. 북미 데이터센터 전력 인프라 수요를 빠르게 흡수하며 글로벌 시장에서 뚜렷한 성장세를 입증했다. LS일렉트릭은 4일 서울 삼성동 코엑스에서 한국무역협회 주관으로 열린 '제63회 무역의 날' 행사에서 '10억불 수출탑'을 수상했다. 수출탑은 매년 일정 기간 수출 실적이 특정 금액 기준을 넘어 국가 무역 진흥에 기여한 기업에 수여하는 상이다.  지난해 하반기부터 올해 상반기까지 LS일렉트릭의 해외 매출은 12억9200만달러(약 2조원)로 집계됐다",
+        "link": "https://view.asiae.co.kr/article/2026120414393931620",
+        "source": "아시아경제 - 산업·IT",
+        "published": "2026-12-04T14:39:39+09:00",
+        "score": 36
+      },
+      {
+        "title": "챗GPT 돈쓸 곳 넘치는데 매출 정체 … AI산업 위기론 재점화",
+        "summary": "오픈AI가 직면한 위기는 단순히 신제품 하나의 흥행 실패에 그치지 않는다. 지금까지 오픈AI는 막대한 자금을 투입해 인공지능(AI) 모델의 성능을 높이고 이를 통해 고객과 매출을 ..",
+        "link": "https://www.mk.co.kr/news/world/12226409",
         "source": "매일경제 : 국제",
-        "published": "2026-12-03T17:42:57+09:00",
-        "score": 32
+        "published": "2026-12-04T17:41:09+09:00",
+        "score": 34
       },
       {
         "title": "폴라리스그룹, 2027년 정기 임원인사…AI 사업 경쟁력 강화",
@@ -518,63 +526,31 @@
         "source": "아시아경제 - 증권",
         "published": "2026-12-04T09:46:36+09:00",
         "score": 32
-      },
-      {
-        "title": "SK에코플랜트 'AI DC 부문' 독립…\"데이터센터 역량 강화\"",
-        "summary": "SK에코플랜트가 3일 인공지능(AI) 인프라 성장 가속화를 위한 조직개편을 단행했다. 실행 체계를 정비해 현장 수행 능력과 관리 역량을 강화하는 데 초점을 맞췄다. 먼저 AI 데이터센터(DC) 설계·시공 역량 강화에 속도를 내기 위해 AI DC 부문을 독립 편제했다. AI DC 부문은 반도체 부문, E&amp;T(Engineering&amp;Tech) 부문과 함께 긴밀한 협업 체계를 운영한다. 유연한 업무 수행과 효율적 자원 이용을 통해 프로젝트 전 과정의 통합 수행 역량을 제고하기 위한 전략이다. 합병 절차를 완료한 SK에코엔지니",
-        "link": "https://view.asiae.co.kr/article/2026120313561038667",
-        "source": "아시아경제 - 부동산",
-        "published": "2026-12-03T13:56:11+09:00",
-        "score": 32
       }
     ],
     "기타": [
       {
-        "title": "'AI 위협론' 가상자산 시장서 3조원대 청산…거래량은 '쑥'",
-        "summary": "(서울=연합뉴스) 박수현 기자 = 비트코인이 인공지능(AI) 발전으로 기존 암호 체계가 위협받을 수 있다는 우려에 급락하면서 한때 5만달러대까지...",
-        "link": "https://www.yna.co.kr/view/AKR20261204080000002",
-        "source": "연합뉴스 마켓+ 최신기사",
-        "published": "2026-12-04T12:26:29+09:00",
+        "title": "강경화 \"韓·美 정보협력, 최근 많은 진전\"",
+        "summary": "강 대사는 미국무역대표부(USTR)가 한국의 디지털 규제가 미국 빅테크에 불리하다는 이유로 추가 관세를 검토하는 것과 관련해 “충분히 가능성이 있다고 보고 주목하고 있으며 우리 입장을 정확히 전달하도록 하겠다”고...",
+        "link": "https://www.hankyung.com/article/2026120407651",
+        "source": "한국경제",
+        "published": "2026-12-04T19:55:00+09:00",
         "score": 24
       },
       {
-        "title": "제주교육청, 교수학습활동지원 증액 3차 추경안 편성",
-        "summary": "교육청은 지방세 재추계에 따른 지방자치단체이전수입 변동분과 제2회 추경 이후 교부된 특별교부금 등 목적 지정 경비 등을 반영하고, 사업별 집행 상황과 연도 내 집행 가능성을 고려해 세출 예산을 조정했다고...",
-        "link": "https://www.yna.co.kr/view/AKR20261204101200056?input=1195m",
-        "source": "연합뉴스",
-        "published": "2026-12-04T14:18:00+09:00",
-        "score": 24
-      },
-      {
-        "title": "1000조원 팔면 200조원은 “반품” … 美 그 많은 물건들 다 어디로 갈까?",
-        "summary": "올 연말 판매액 19% 반품 전망 온라인 판매는 18% 다시 돌아와 백화점 떠난 자리엔 반품 할인매장 UPS·나스닥 상장사까지 뛰어든 역물류 시장미국 뉴욕주 웨스트나이액의 대형 쇼..",
-        "link": "https://www.mk.co.kr/news/world/12225253",
-        "source": "매일경제 : 증권",
-        "published": "2026-12-04T05:00:00+09:00",
-        "score": 24
-      },
-      {
-        "title": "인도서 돈 빼고...북미엔 1조 뭉칫돈",
-        "summary": "수익률 높은 인도펀드 설정액 132억 감소 북미펀드 7.7% 손실에도 저가매수세 해외주식형 설정액 65% 북미에 집중국내 해외주식형 펀드 가운데 인도 주식형 펀드가 최근 한 달간 ..",
-        "link": "https://www.mk.co.kr/news/stock/12225557",
-        "source": "매일경제 : 증권",
-        "published": "2026-12-03T19:46:13+09:00",
-        "score": 24
-      },
-      {
-        "title": "美 여야 젠슨 황에 집중포화…공화당 상무부 '밀수 방조 의혹' 제기",
-        "summary": "젠슨 황 엔비디아 최고경영자(CEO)의 불륜 및 국가안보 위협 의혹에서 촉발된 논란이 미국의 대중 반도체 수출통제 정책과 빅테크 독점 규제 문제로 확산하고 있다. 미 연방 상원 공개 청문회에 출석한 황 CEO를 상대로 여야 의원들이 국가안보 위협에 대한 책임을 추궁한 가운데 공화당에서는 트럼프 행정부 당국자들의 반도체 밀수 방조 의혹까지 제기됐다.  美 여야 \"국가안보 여전히 위협받아\"3일(현지시간) 블룸버그통신 등에 따르면 황 CEO는 이날 미국 워싱턴DC에서 열린 상원 은행위원회 공개 청문회에 출석했다. 지난 1일 하원 외교위원",
-        "link": "https://view.asiae.co.kr/article/2026120401074326630",
+        "title": "오픈AI, 연말 매출 확대 '비상'…내부 목표치 밑돌아",
+        "summary": "오픈AI가 올해 4분기 매출 목표 달성에 어려움을 겪으면서 향후 기업공개(IPO)를 앞두고 재무 상태를 개선해야 한다는 압박이 커지고 있다. 월스트리트저널(WSJ)은 사안에 정통한 관계자들을 인용해 오픈AI가 최신 인공지능(AI) 모델인 'GPT-6.2'의 출시 성과가 기대에 못 미치면서 3분기 말부터 매출 확대에 어려움을 겪고 있다고 3일(현지시간) 전했다. 지난달 말 기준 오픈AI의 연환산 매출액은 500억달러로 두 달 전과 비슷한 수준에 머물렀다. 한 관계자는 오픈AI의 지난달 연환산 매출액이 자체 4분기 전망치를 20% 가까",
+        "link": "https://view.asiae.co.kr/article/2026120414271377479",
         "source": "아시아경제 - 국제",
-        "published": "2026-12-04T01:07:43+09:00",
+        "published": "2026-12-04T14:33:22+09:00",
         "score": 24
       },
       {
-        "title": "미국은 실업자 줄어드는데 한국은 왜 늘어날까…美는 저해고·저채용, ...",
-        "summary": "양국의 고용지표가 엇갈리면서 노동시장 온도차의 배경과 향후 경기 흐름에 관심이 집중된다. 3일... 신규 실업수당 청구 건수는 기업의 해고 동향을 가늠할 수 있는 대표적인 고용지표다. 이 건수의 감소는 그만큼...",
-        "link": "https://www.sedaily.com/article/20122828?ref=naver",
-        "source": "서울경제",
-        "published": "2026-12-04T14:10:00+09:00",
+        "title": "강경화 \"美, 외교안보라인 개편에 새 활력 기대…북미대화 가능성 여전...",
+        "summary": "미국 무역대표부(USTR)가 한국의 디지털 규제를 대상으로 무역법 301조 조사에 착수할 가능성도 제기됐다. 무역법 301조는 외국의 불공정 무역 관행을 조사하고 추가 관세 등 보복 조치를 취할 수 있도록 한 조항이다. 이...",
+        "link": "https://www.mt.co.kr/politics/2026/12/04/2026120417484870154",
+        "source": "머니투데이",
+        "published": "2026-12-04T18:40:00+09:00",
         "score": 24
       },
       {
@@ -586,11 +562,35 @@
         "score": 24
       },
       {
-        "title": "[기고]AI 데이터센터는 전력을 따라 움직인다",
-        "summary": "앞으로 5~10GW 규모의 글로벌 AI 데이터센터를 유치한다면 수십조 원의 투자와 그에 따른 국내총생산(GDP) 증가를 기대할 수 있다. 아시아 AI 허브는 구호가 아니라 손에 잡히는 목표다. 전력은 새로 맞을 손님만의 문제가...",
-        "link": "https://www.edaily.co.kr/News/Read?newsId=01213606645675240&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+        "title": "‘308억’에 구자욱 품은 SSG…신세계가 그린 ‘청라 시대’는",
+        "summary": "(사진=신세계그룹) 日 홋카이도, 정규경기 외 방문 236만명…美 애틀랜타는 임대수입 야구장과 상업시설을... 야구장 주변 복합 개발이 별도 수입원으로 자리 잡은 사례도 있었다. 미국 애틀랜타 브레이브스...",
+        "link": "https://www.edaily.co.kr/News/Read?newsId=04188566645675240&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
         "source": "이데일리",
-        "published": "2026-12-04T05:02:00+09:00",
+        "published": "2026-12-04T18:26:00+09:00",
+        "score": 24
+      },
+      {
+        "title": "AIDC '그리드코드' 도입에 업계 \"비용 부담\" vs 정부 \"설비 강제 아냐\"",
+        "summary": "정 교수는 기존 설비의 소프트웨어만 바꿔도 일정 효과를 기대할 수 있다면서도, 부하 변동을 완화하려면 배터리를 추가로 달아야 할 수도 있다고 했다. 그는 \"이를 전력계통에서 준비해야 하는지 데이터센터에서...",
+        "link": "https://www.fnnews.com/news/202612041450032033",
+        "source": "파이낸셜뉴스",
+        "published": "2026-12-04T16:01:00+09:00",
+        "score": 24
+      },
+      {
+        "title": "버스기사 손 들어준 ‘통상임금’ 판결… 요금 인상 압박도 거세질듯",
+        "summary": "요금 등 운송 수입이 인건비 등을 포함한 원가에 못 미치면 시가 부족분을 세금으로 메운다. 시는 지난해 4575억 원을 지원했다. 2023년부터 1500원인 버스 요금에 대한 인상 압박이 커질 수 있다. 다만 서울시와 버스...",
+        "link": "https://www.donga.com/news/Society/article/all/20261204/135144686/1",
+        "source": "동아일보",
+        "published": "2026-12-04T19:54:00+09:00",
+        "score": 24
+      },
+      {
+        "title": "‘대륙횡단철도’로 영토 꿰맨 美의 광속 질주",
+        "summary": "처음엔 영국의 기술과 제품에 의존했으나, 정부가 수입 증기 엔진에 무거운 관세를 매기자 미국 업체들이 직접 기관차를 만들기 시작했다. 1835년쯤 미국 사회는 ‘철도 열기(railroad fever)’로 가득 찼다. 서부로 가는...",
+        "link": "https://shindonga.donga.com/3/all/13/6484099/1",
+        "source": "동아일보",
+        "published": "2026-12-04T17:03:00+09:00",
         "score": 24
       },
       {
@@ -602,11 +602,11 @@
         "score": 23
       },
       {
-        "title": "[단독] “1년만에 136억, 100% 먹었습니다”…신한증권 ‘행운의 투자’ 뭐길래",
-        "summary": "GPU임대 네오클라우드 美람다 지난해 3월 시리즈D 투자 ‘대박’ AI보안·무인시스템 투자처 발굴신한투자증권이 미국 인공지능(AI) 인프라 기업 투자로 1년 만에 투자금의 두 배가..",
-        "link": "https://www.mk.co.kr/news/stock/12225744",
-        "source": "매일경제 : 증권",
-        "published": "2026-12-04T05:56:52+09:00",
+        "title": "\"전기차 샀는데 번호판이 없대요\"…보조금까지 날릴라, 무슨 일?",
+        "summary": "자동차를 사고도 전용 번호판이 없어 차량을 등록하지 못하는 황당한 일이 벌어지고 있습니다.자동차 판매업계 등에 따르면, 지난달 28일 국토교통부의 '자동차 등록번호판 등의 기준에 관한 고시' 개정안이 시행되면서 전국 곳곳에서 신형 필름식 번호판 수급에 차질이 발생하고 있습니다.필름형 번호판은 2017년 전기차에 처음 도입된 뒤 2020년 일반 차량으로 확대됐습니다.그러나 카메라 인식률이 낮고 필름이 들뜨거나 벗겨지는 등 품질 문제가 잇따르면서 개선 필요성이 제기되자 국토부는 지난해 11월 27일 관련 고시를 개정해 신형 번호판 도입을 추진했습니다.야광 성능을 높이고, 접착력 등 품질 기준도 대폭 강화했습니다. 제작사 등..",
+        "link": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00003&news_seq_no=5234298",
+        "source": "MBN : 경제기사",
+        "published": "2026-12-03T07:52:00+09:00",
         "score": 22
       }
     ]
@@ -669,39 +669,39 @@
   ],
   "summary_en": {
     "date": "2026-12-04",
-    "generated_at": "2026-12-04T05:38:23.499829+00:00",
-    "briefing_hash": "7f93f7dc63223c97",
+    "generated_at": "2026-12-04T11:00:08.522397+00:00",
+    "briefing_hash": "b7e063efb665cb79",
     "key_headlines": [
       {
-        "title": "South Korea Launches EV Battery Subscription Model with 40% Cost Reduction",
-        "summary": "The government announced enhanced competitiveness measures for domestic electric vehicles, introducing production tax credits for EV and core components starting next year. Battery subscription services will reduce initial purchase prices by approximately 40%."
+        "title": "South Korea's EV Battery Subscription Service to Cut Initial Purchase Price by 40%",
+        "summary": "The government announced enhanced competitiveness measures for electric vehicles, including production tax credits for domestically produced EVs and core components starting next year. A pilot battery subscription service program will allow consumers to reduce initial EV purchase prices by approximately 40%."
       },
       {
-        "title": "Seoul Jeonse Prices Hit Record High of 686.86 Million Won",
-        "summary": "Seoul's average jeonse (deposit rent) prices reached an all-time high of 686.86 million won, with Gwangiin and Gangdong districts surpassing 800 million and 700 million won respectively, spreading across all income segments."
+        "title": "Seoul Jeonse Prices Surge to Record High of 688.6 Million Won Average",
+        "summary": "Seoul apartment jeonse (long-term lease) prices reached an all-time high averaging 686.86 million won, with Gwangjin-gu exceeding 800 million won and Gangdong-gu surpassing 700 million won. Price increases are spreading from the Han River belt to outlying and lower-priced neighborhoods despite increased supply."
       },
       {
-        "title": "German Automakers Face Historic Restructuring as Chinese EV Surge Accelerates",
-        "summary": "Volkswagen announced plans to cut 100,000 jobs by 2030 as Chinese electric vehicles surge globally, threatening traditional automotive powerhouses and risking Germany's economic stability similar to the American Rust Belt decline."
+        "title": "South Korea's Potential Growth Rate Rebounds to 2.4% for 2026-2028, First Increase Since 2000s",
+        "summary": "The Bank of Korea projects Korea's potential growth rate will rise from 2.3% (2021-2025) to 2.4% (2026-2028), marking the first rebound since the 2000s. The recovery is driven by IT sector expansion due to AI proliferation and improved total factor productivity, though structural reforms and R&D investment are needed."
       },
       {
-        "title": "Bank of Korea Revises Potential Growth Rate Upward to 2.4% for 2026-2028",
-        "summary": "The Bank of Korea projects Korea's potential growth rate will rise from 2.3% (2021-2025) to 2.4% (2026-2028), marking the first rebound in the 2000s, driven by AI expansion and improved total factor productivity."
+        "title": "German Auto Giant Volkswagen Announces Largest Restructuring with 100,000 Job Cuts by 2030",
+        "summary": "As Chinese EV companies intensify their global offensive, the global automotive market is undergoing significant transformation. Germany's Volkswagen faces unprecedented restructuring with factory closures and 100,000 job cuts by 2030, mirroring the decline experienced by America's industrial Rust Belt."
       },
       {
-        "title": "Foreign Investment Banks Raise Korea's Growth Forecast to Average 3.8%",
-        "summary": "Major global investment banks consecutively raised Korea's 2026 GDP growth forecast to 3.8% on average, up from 3.7% in November, reflecting sustained semiconductor export momentum and improved economic outlook."
+        "title": "KOSPI and KOSDAQ Trigger Sell-Side Circuit Breaker Amid Crypto Concerns and OpenAI Shock",
+        "summary": "South Korean stock indices experienced simultaneous sharp declines, triggering sell-side circuit breakers amid cryptocurrency market turmoil and concerns about OpenAI's growth stagnation. The market faces a volatile period ahead with critical US economic data and Federal Reserve decisions scheduled."
       }
     ],
     "sections": {
-      "Hot Economy News": "South Korea's electric vehicle industry received government support through battery subscription models offering 40% lower initial purchase costs and new production tax credits for domestic EVs and components. Seoul's jeonse prices reached unprecedented levels, averaging 686.86 million won, with affluent districts exceeding 800 million won despite increasing rental inventory. The government acknowledged challenges with regional balanced development housing projects, where over 65% of delayed construction involves residential units near industrial complexes. Foreign investment banks upgraded Korea's economic growth outlook, citing semiconductor export strength and improved macro conditions. Climate risks emerged as a critical monetary policy consideration, with central bank leaders highlighting extreme weather's potential impact on inflation and financial stability.",
-      "Macro & Fiscal Policy": "The Bank of Korea revised Korea's potential growth rate upward to 2.4% for 2026-2028, the first increase in the 2000s, driven by AI technology expansion and productivity improvements. Foreign investment banks raised average GDP growth forecasts to 3.8% for 2026, up from 3.7%, reflecting sustained semiconductor export momentum and economic resilience. The government approved 2027 budget amendments with modifications totaling 10 trillion won reduction in national debt projections, though fiscal deficit increased beyond 4 trillion won. Extreme weather scenarios pose significant risks, with potential GDP losses of 1.2% and inflation increases of 1 percentage point if catastrophic weather persists annually. Climate change and carbon regulations could simultaneously reduce 2028 GDP by 2.5% and raise prices by 0.96 percentage points, prompting central bank coordination with financial regulators and meteorological agencies.",
-      "Financial Markets": "The KOSPI declined significantly from 5600 to 5200 on AI industry uncertainty sparked by OpenAI leadership changes and Nvidia CEO concerns. The Korean won strengthened against the dollar, reaching 1,320 won per dollar for the lowest level in 26 months, supported by rate hike expectations and foreign investor interest in semiconductor stocks. Foreign investors returned to Korean markets citing semiconductor strength, while individual investors sold aggressively, contributing to market volatility. The KOSDAQ triggered circuit breaker trading halts due to selling pressure, reflecting heightened risk aversion. Overnight trading volume reached 7.8 trillion won in accumulated waiting funds over eight sessions, while margin debt declined for 10 consecutive days.",
-      "Industry & Technology": "Korea's semiconductor exports are projected to grow 15-25% next year, reaching approximately 600 billion dollars, maintaining economic leadership amid global AI investment expansion. Korean battery manufacturers' market share declined sharply outside China, retreating to 25% of global EV markets and dropping nearly 50% in US markets due to Chinese competition. Japan's Rapidus postponed high-performance AI chip mass production to 2028 and beyond despite government backing, citing technical challenges in 2nm semiconductor development. Industrial sectors face widening disparities, with AI and semiconductors driving growth while petrochemicals and steel sectors struggle amid market headwinds. Battery equipment manufacturers like M-Plus are diversifying into defense applications, solid-state batteries, and global supply chains to offset EV market slowdown.",
-      "Real Estate": "Seoul's jeonse prices reached record highs averaging 686.86 million won, with Gangwon and Gangdong districts surpassing 800 million and 700 million won respectively, extending price pressures from affluent to outer and low-income areas. Demographics reveal stark wealth divides, with households aged 60 and above holding average additional real estate assets of 215.33 million won while younger demographics struggle to build wealth. High interest rates create housing paradoxes, as homeowners benefit from equity while mortgage rate hikes prevent first-time buyers from entering markets despite falling absolute prices. Monthly rent inflation reached 1.44% last year, the largest increase in four years, adding pressure on tenant-households. Lotte Construction opened cyber showrooms for 'Seocho Lotte Castle Art Palace,' a 835-unit post-completion apartment complex with February 2027 completion, offering convenient location near Nambu Terminal Station.",
-      "International Economy": "The US Federal Reserve is widely expected to raise interest rates by 0.25 percentage points at its upcoming FOMC meeting on December 8-9, with 93 economists unanimously supporting further tightening amid stable growth and low unemployment. The Trump administration pressured Federal Reserve Chair Kevin Warsh to lower rates, citing inflation concerns and linking rate policies to tariff strategies. All 93 surveyed economists expect US interest rate increases next week and beyond, as the economy shows strong growth above initial projections with unemployment maintaining 4.1%. Interest rate volatility and potential tariff escalation remain significant variables affecting global financial markets and emerging markets. The divergence between political expectations and central bank independence continues creating uncertainty in US monetary policy direction.",
-      "AI & Economy": "Artificial intelligence is projected to create 19 million new jobs globally by 2032 while eliminating 18 million positions, fundamentally reshaping labor markets and creating significant structural shifts. AI agents purchasing services independently with stablecoin payments will unlock monetization of small-scale transactions previously uneconomical, revolutionizing business revenue models and payment infrastructure. Mercury Communications is expanding optical cable production facilities in Mungyeong to capture growing AI data center demands, strengthening high-density fiber optic cable capacity for telecommunications infrastructure markets. Korea Advanced Institute of Science and Technology and industry organizations convened global standardization forums, positioning Korea as an AI standards leader as technology rapidly evolves. Shinhan Securities achieved investment returns doubling in one year from US AI company Lambda, while cryptocurrency markets declined 3 trillion won on AI security concerns, reflecting volatile investor sentiment on technological disruption risks.",
-      "Others": "Virtual asset markets experienced liquidations exceeding 3 trillion won amid AI security concerns and bitcoin's decline to the 50,000 dollar range, though trading volumes increased paradoxically. US holiday season returns are projected at 19% of sales value, with online returns at 18%, creating a booming reverse logistics market attracting major companies like UPS and NASDAQ-listed firms. American political focus intensified on NVIDIA CEO Jensen Huang regarding national security allegations and alleged semiconductor smuggling by Trump administration officials, expanding beyond personal conduct to broader tech monopoly and export control issues. Domestic overseas stock funds shifted investments away from Indian equities, withdrawing 13.2 billion won in recent months, while concentrating 65% of overseas fund assets in North American markets despite high losses. Jeju education authorities prepared tertiary supplementary budgets focusing on teaching-learning support increases and adjusted expenditures based on tax recalculations and designated special appropriation funds."
+      "Hot Economy News": "South Korea is ramping up electric vehicle competitiveness through battery subscription programs that can reduce purchase costs by 40% and production tax credits for domestic EVs and components. However, Seoul's jeonse prices continue surging to record levels despite increased supply, with Gwangjin and Gangdong districts breaching 800 million and 700 million won respectively. The Bank of Korea projects the nation's potential growth rate will rebound to 2.4% for 2026-2028, the first increase since the 2000s, driven by AI and semiconductor sector expansion. Meanwhile, regional housing projects aimed at reducing commute times face significant delays, with 65% of planned public housing units experiencing construction delays due to insufficient business viability.",
+      "Macro & Fiscal Policy": "South Korea's potential growth rate is projected to reach 2.4% in 2026-2028, rebounding from 2.3% in 2021-2025, though OECD warns against additional fiscal expansion that could trigger inflation and necessitate further interest rate hikes. The Bank of Korea is expected to raise the benchmark rate from 3.25% to 3.5% by end of next year, adding pressure to any expansionary policies. International investment banks have collectively raised Korea's 2026 GDP growth forecast to an average of 3.8%, up from previous estimates, citing continued semiconductor export strength and expected current account surplus of 20.7% of GDP. While government semiconductor-driven tax revenues have helped reduce projected national debt by over 10 trillion won, the fiscal deficit has increased by over 4 trillion won, raising concerns about medium to long-term fiscal sustainability.",
+      "Financial Markets": "South Korean stock markets experienced sharp declines with both KOSPI and KOSDAQ triggering sell-side circuit breakers amid cryptocurrency sector turmoil and concerns about OpenAI's growth deceleration. Government bond yields declined across the board as investors shifted to risk-off positions, with the 10-year Treasury yield falling to 3.929%. Market volatility is expected to persist through end-of-year amid critical upcoming events including US employment reports, Federal Reserve rate decisions, and December derivatives expiration. The sharp equity market decline has driven safe-haven demand into fixed income securities, with domestic bond yields falling despite earlier expectations of further tightening.",
+      "Industry & Technology": "South Korea's semiconductor sector is poised to lead economic growth next year with exports projected to reach around 600 billion dollars, representing 15-25% growth, while petrochemicals and steel industries are expected to underperform, widening sectoral divergence. Japan's Rapidas semiconductor initiative faces delays in high-performance AI chip production, pushing commercialization to fiscal 2028 onwards due to technical challenges in 2nm manufacturing. Critical mineral supply security concerns are intensifying, as advanced semiconductor and battery production depend heavily on scarce raw materials, with domestic mining operations reopening after 32 years to address supply vulnerabilities. Tesla CEO Elon Musk boldly projects that humanoid robots will eventually account for 80% of company revenue, signaling a potential major strategic shift in the company's future.",
+      "Real Estate": "Seoul apartment jeonse prices reached an all-time high of 688.6 million won on average, with strong increases extending from prestigious Han River belt locations to outlying and lower-priced neighborhoods despite ample supply of monthly rentals. After 95 weeks of continuous price increases, Seoul apartment sales prices finally showed signs of declining, suggesting President Lee's real estate policies may be gaining traction. Major construction companies continue launching new projects, including Lotte Construction's post-completion sales model in Seocho-gu offering 835 units, with February 2027 expected occupancy and multiple high-value transactions including a 10 billion won deal in Apgujeong-dong. Regional housing projects designed to reduce commute times for industrial cluster workers face significant delays, with 65% of 5,371 planned units experiencing construction delays due to insufficient project viability.",
+      "International Economy": "The US Federal Reserve is widely expected to raise interest rates at next week's FOMC meeting, with 93 economists surveyed unanimously predicting a hike as economic growth and employment remain solid. Trump administration pressure for interest rate cuts continues despite economic strength, creating tension with Fed independence as inflation remains a concern. The yen has strengthened to 161.47 against the dollar, reaching a four-month high as markets price in higher US rates, with Japanese officials expressing concern about yen undervaluation. OECD projects 2027 global economic growth of 3.3%, with AI investment offsetting geopolitical risks from Middle Eastern tensions and trade policy uncertainties under the incoming Trump administration.",
+      "AI & Economy": "Artificial intelligence is beginning to participate directly in economic activity, with AI agents purchasing services and paying through stablecoins, potentially transforming revenue models and monetizing previously unprofitable small-scale transactions. Amazon Web Services recently published technical guidelines for monetizing AI internet content usage, signaling growing focus on capturing value from AI-driven economic activity. Mercury Company is establishing an optical cable production hub in Mungyeong to capitalize on growing demand from AI data center expansion, strengthening Korea's telecommunications infrastructure export capabilities. OECD forecasts that AI-related investments will contribute to 2027 global economic growth of 3.3%, with AI productivity gains offsetting macroeconomic headwinds and supporting continued technological advancement.",
+      "Others": "OpenAI faces pressure to meet Q4 revenue targets amid slower-than-expected adoption of its latest GPT-6.2 model, with annualized revenue remaining flat at 50 billion dollars as the company prepares for potential IPO. Young technology workers face disproportionate job losses from AI displacement, with youth unemployment in tech sectors exceeding overall tech sector unemployment rates and threatening entry-level career opportunities. LS Electric received the 1 billion dollar export trophy at the 63rd Trade Day awards, with international sales now exceeding 50% of total revenue driven by North American data center infrastructure demand. US trade representative may initiate Section 301 trade investigations into Korea's digital regulations affecting American big tech companies, raising potential additional tariff threats."
     }
   }
 }
