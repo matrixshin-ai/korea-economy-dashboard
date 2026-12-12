@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-12T14:34:40.081646+09:00",
+  "generated_at": "2026-12-12T14:38:09.043721+09:00",
   "date": "2026-12-12",
   "market_tape_label": "D-1 (전일 종가)",
   "stats": {
-    "total_input": 704,
-    "total_used": 686,
+    "total_input": 681,
+    "total_used": 666,
     "dropped_quality": 5,
-    "dropped_negative": 13,
+    "dropped_negative": 10,
     "per_category": {
-      "기타": 361,
-      "국제경제": 57,
-      "금융시장": 90,
-      "거시경제·재정": 41,
-      "부동산": 64,
-      "산업·과학": 61,
+      "기타": 354,
+      "국제경제": 60,
+      "금융시장": 85,
+      "거시경제·재정": 40,
+      "부동산": 57,
+      "산업·과학": 58,
       "AI와 경제": 12
     }
   },
@@ -53,19 +53,11 @@
     "거시경제·재정": [
       {
         "title": "[다음주 경제] 11월 고용 성적표 나온다…금통위 의사록도 공개",
-        "summary": "재정경제부는 17일 한국 경제 전반에 관한 진단을 담은 '최근 경제동향'(그린북) 12월호를 발간합니다. 정부는 11월호에서는 작년 11월호부터 써왔던 '경기 회복 흐름'이라는 표현을 '견조한 성장세'로 바꾸는 등 경기...",
+        "summary": "10월 수입물가지수는 환율과 유가가 나란히 하락한 영향으로 1.8% 내렸습니다. 수출물가지수는 반도체 가격 상승에 0.7% 올랐습니다. 신현송 한은 총재는 15일 물가안정목표 운영상황 점검 설명회를 엽니다. 최근 국내외...",
         "link": "https://biz.sbs.co.kr/article_hub/20000352349?division=NAVER",
         "source": "SBS",
         "published": "2026-12-12T09:08:00+09:00",
-        "score": 104
-      },
-      {
-        "title": "금리 어디까지 올라갈까...연준 기준금리 4~4.25%",
-        "summary": "노동시장에 대해서도 일자리 증가세가 노동력 증가세를 따라가고 있고 실업률도 큰 변동이 없다고 봤다. 반면 인플레이션은 “여전히 높다”며 “이번 결정이 물가 상승률을 목표치인 2%로 제때 되돌리는 데 도움이 될...",
-        "link": "https://www.mk.co.kr/article/12230776",
-        "source": "매일경제",
-        "published": "2026-12-10T10:48:00+09:00",
-        "score": 102
+        "score": 120
       },
       {
         "title": "[다음주 경제] 11월 고용 성적표 나온다…물가지수도 개편",
@@ -73,14 +65,6 @@
         "link": "https://www.yna.co.kr/view/AKR20261212017300002",
         "source": "연합뉴스 경제 최신기사",
         "published": "2026-12-12T08:27:47+09:00",
-        "score": 82
-      },
-      {
-        "title": "AI로 GDP 늘어도 삶의 질은 악화…상의 “성장 측정 모델 바꿔야”",
-        "summary": "박양수 대한상공회의소 경제연구원장은 11일 서울 중구 한국은행에서 ‘AI 시대, 지속 가능한 성장을 위한 과제’를 주제로 열린 제5회 한국은행·대한상공회의소 세미나에서 'AI 시대의 성장개념 재정립과 측정'을...",
-        "link": "https://www.edaily.co.kr/News/Read?newsId=03972086645677536&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-        "source": "이데일리",
-        "published": "2026-12-11T18:55:00+09:00",
         "score": 82
       },
       {
@@ -124,12 +108,20 @@
         "score": 64
       },
       {
-        "title": "물가 2% 언제 돌아오나…한은 추가 금리인상 단서 주목[한은 미리보기]",
-        "summary": "지난달 기준금리 인상에 나선 한은이 향후 물가 흐름을 어떻게 진단할지에 시장의 관심이 쏠린다. 사진... 선제적으로 금리를 인상함으로써 향후 긴축 강도를 낮출 수 있다는 게 신 총재의 설명이다. 최근 원·달러...",
-        "link": "https://www.edaily.co.kr/News/Read?newsId=01649846645677864&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+        "title": "30대가 된 '원조 이대남'…8년 사이 달라진 민주당 지지율",
+        "summary": "현 정부의 확장재정이 이어지면서 국가채무는 올해 국내총생산(GDP)의 50%를 넘어설 전망이고, 그 빚은 결국 20·30대가 갚아야 한다. 청년들의 살림살이는 갈수록 팍팍하다. 국가데이터처 통계를 보면 15~29세 고용률은...",
+        "link": "https://weekly.chosun.com/news/articleView.html?idxno=60640",
+        "source": "조선일보",
+        "published": "2026-12-12T06:00:00+09:00",
+        "score": 64
+      },
+      {
+        "title": "AI로 GDP 늘어도 삶의 질은 악화…상의 “성장 측정 모델 바꿔야”",
+        "summary": "국내총생산(GDP) 중심의 성장지표에서 벗어나 환경·사회적 가치까지 종합적으로 평가해야 한다는... ‘AI 시대의 성장개념 재정립과 측정’을 주제로 발표를 맡은 박 원장은 “현재 GDP는 대부분 시장 가격 기반의...",
+        "link": "https://www.edaily.co.kr/News/Read?newsId=03972086645677536&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
         "source": "이데일리",
-        "published": "2026-12-12T08:02:00+09:00",
-        "score": 60
+        "published": "2026-12-11T18:55:00+09:00",
+        "score": 62
       },
       {
         "title": "환율은 하락세⋯ 원자재 수입 부담 줄지만 수출 경쟁력 저하",
@@ -146,6 +138,14 @@
         "source": "한국경제",
         "published": "2026-12-11T00:26:00+09:00",
         "score": 56
+      },
+      {
+        "title": "美 금리 0.25%P 인상…내년 두번 더 올린다",
+        "summary": "이어 “일자리가 노동력 증가에 보조를 맞춰 늘고 있고 실업률에도 큰 변화가 없다”며 “이에 반해 물가 상승률은 여전히 높은 수준이어서 이번 결정이 인플레이션(물가 상승) 목표치인 2%로 적시에 복귀하는 데...",
+        "link": "https://www.sedaily.com/article/20125331?ref=naver",
+        "source": "서울경제",
+        "published": "2026-12-10T17:48:00+09:00",
+        "score": 52
       }
     ],
     "금융시장": [
@@ -166,11 +166,11 @@
         "score": 100
       },
       {
-        "title": "국고채 금리 위험회피 속 하락…AI 투자 불안에 증시 급락(종합)",
-        "summary": "(서울=연합뉴스) 강수지 기자 = 11일 국고채 금리가 위험회피 분위기에 일제히 하락했다.",
-        "link": "https://www.yna.co.kr/view/AKR20261211142451008",
-        "source": "연합뉴스 마켓+ 최신기사",
-        "published": "2026-12-11T16:48:14+09:00",
+        "title": "美 증시 야간거래 첫 주 53조…엔비디아 제치고 거래 1위 오른 ETF는",
+        "summary": "연방준비제도(Fed·연준)가 기준금리를 0.25%포인트 인상한 9일 밤에는 107억 6000만 달러로 거래가 가장 활발했다. 거래대금이 가장 적었던 8일 밤의 60억 7000만 달러와 비교하면 약 1.8배다. 거래는 반도체주와...",
+        "link": "https://www.sedaily.com/article/20125878?ref=naver",
+        "source": "서울경제",
+        "published": "2026-12-12T10:07:00+09:00",
         "score": 90
       },
       {
@@ -182,12 +182,12 @@
         "score": 90
       },
       {
-        "title": "AI 데이터센터 자금난 우려… 코스피 5%대 하락",
-        "summary": "<img align=\"left\" hspace=\"10\" src=\"https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/12/135187722.1.jpg\" vspace=\"10\" />초대형 인공지능 데이터센터(AIDC) 건설이 중단되는 등 AI 인프라 신용 위기가 확산하면서 글로벌 증시가 얼어붙었다. 코스피가 5% 넘게 하락했고 아시아 주요 증시도 동반 하락했다. 11일 코스피는 전 거래일보다 5.36% 내린 5,064.32에 마감했다. 개장 후 7분 만에 매도 사이드카(프로그램 매도 호가 일시 효력 정지)가 발동되기도 했다. 올 들어 유가증권시장에 발동된 35번째 매도 사이드카다. 반도체 투톱인 삼성전자와 SK하이닉스가 각각 5.89%, 8.12% 급락했다. 외국인(―2조7000억 원)과 기관(―5000억 원)이 3조 원 넘게 순매도하며 지수를 끌어내렸다. 코스닥지수도 3.53% 하락한 707.88로 거래를 마쳤다. 10일(현지 시간) 엔비디아가 투자한 영국...",
-        "link": "https://www.donga.com/news/Economy/article/all/20261211/135187452/2",
-        "source": "동아일보 | 경제 뉴스",
-        "published": "2026-12-12T01:40:00+09:00",
-        "score": 82
+        "title": "집값보다 주가 베팅한 초고자산가…\"금융자산 300억 이상만 1만명\"",
+        "summary": "코스피 지수가 큰 폭으로 뛰는 등 증시가 활황을 보이면서 금융자산이 급증했고, 이에 따라 부자 수도 코로나19 이후 가장 가파른 증가세를 기록했다. 주식을 사들이는 동안 부동산 시장은 관망세로 돌아섰고...",
+        "link": "https://realty.chosun.com/site/data/html_dir/2026/12/11/2026121101053.html",
+        "source": "조선일보",
+        "published": "2026-12-12T06:02:00+09:00",
+        "score": 88
       }
     ],
     "산업·과학": [
@@ -216,22 +216,22 @@
         "score": 80
       },
       {
-        "title": "AI 플랫폼부터 휴머노이드·미래차·바이오까지…中 선전 AI 현장 참관단...",
-        "summary": "전기차와 배터리, 자동차 제조 분야에서 글로벌 경쟁력을 확보한 BYD는 자동차 산업의 전동화를 넘어 지능화 전략에도 적극 나서고 있다. 이번 방문에서는 글로벌 전기차 시장을 이끄는 BYD의 기술 경쟁력과 AI가...",
-        "link": "https://www.mk.co.kr/article/12232289",
-        "source": "매일경제",
-        "published": "2026-12-11T18:13:00+09:00",
-        "score": 78
+        "title": "中 자동차 수출 1000만대 첫 돌파… 신에너지차 비중 절반 넘어",
+        "summary": "수출 증가세를 이끈 전기차·플러그인하이브리드차 등 신에너지차가 전체 수출의 절반 이상을 차지하면서 중국 자동차 산업의 수출 중심축이 빠르게 전환되고 있다. 11일 중국 관영 중앙TV(CCTV)에 따르면...",
+        "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003227",
+        "source": "조선일보",
+        "published": "2026-12-12T01:28:00+09:00",
+        "score": 76
       }
     ],
     "부동산": [
       {
         "title": "서울 아파트 10채 중 5채 이상은 월세…전세의 월세화 가속 대비해야 [도...",
-        "summary": "가계부채 총량 관리 강화와 금리 상승에 따른 자금 조달 비용의 급증이 이어진 것이 주요 원인이다. 지난해 10... 여기에 한국은행의 기준금리 인상(연 3.25%) 여파로 시중은행의 신규 주택담보대출 금리가 연 5%대까지...",
+        "summary": "이는 수급 불균형이나 일시적 착시 현상이 아니라, 부동산 시장의 임대차 시장이 구조적으로 재편되고... 임대인들의 부동산에 대한 자산 운용 전략 변화도 이어지고 있다. 다주택자에 대한 양도소득세 중과세 유예 종료가...",
         "link": "https://www.sedaily.com/article/20125781?ref=naver",
         "source": "서울경제",
         "published": "2026-12-12T08:01:00+09:00",
-        "score": 146
+        "score": 166
       },
       {
         "title": "[줌in제주] 부동산 침체 직격탄 맞은 미분양 대형 아파트들 공매행",
@@ -250,15 +250,23 @@
         "score": 122
       },
       {
-        "title": "같은 시장·다른 통계…서울 집값을 읽는 법[김효선의 부동산 바로보기...",
-        "summary": "한국부동산원과 KB부동산은 표본으로 선정한 아파트의 가격을 정기적으로 조사해 그 변화를 지수로 보여준다. 조사 대상을 일정하게 유지하면서 가격을 추적하기 때문에 시장의 흐름을 지속적으로 살피는 데 활용할 수...",
-        "link": "https://www.edaily.co.kr/News/Read?newsId=01449766645677864&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-        "source": "이데일리",
-        "published": "2026-12-12T07:02:00+09:00",
-        "score": 116
+        "title": "\"서울 집값은 떨어지는데\" 몇달 사이 1억원 '훌쩍'…전셋값 상승세 더 가팔라졌다",
+        "summary": "서울 노원구 중계동 학원가와 인접해 임차수요가 많은 중계동 청구3차 84㎡형은 지난달 하순 9억원에 전세 계약을 맺었다. 신규계약으로 올해 5월까지만 해도 7억5000만~8억원 선에서 거래됐지만 6개월 새 1억원 이상 뛰었다.  서울 아파트 매매가격이 2주 연속 하락세를 보인 것과 달리 전셋값 상승세는 더욱 가팔라지는 모습이다. 11일 한국부동산원이 발표한 12월 첫째 주 주간아파트가격동향을 보면 서울 전세가격지수는 0.10% 오른 것으로 집계됐다. 그 직전 주인 11월 마지막 주 0.09% 증가한 것과 비교하면 상승 폭이 더 커진",
+        "link": "https://view.asiae.co.kr/article/2026121108414322851",
+        "source": "아시아경제 - 부동산",
+        "published": "2026-12-11T09:59:59+09:00",
+        "score": 106
       }
     ],
     "국제경제": [
+      {
+        "title": "“금리 내려라” 트럼프 이메일에…美연준 이사 “읽자마자 지웠다”",
+        "summary": "실제로 연준은 지난 9일 올해 마지막 연방공개시장위원회(FOMC) 정례회의에서 위원 12명의 만장일치로... 연준은 FOMC 참가자들의 개별 금리 전망을 담은 점도표를 통해 내년에도 기준금리를 2~3차례 인상할 가능성을...",
+        "link": "https://www.mk.co.kr/article/12232525",
+        "source": "매일경제",
+        "published": "2026-12-12T09:28:00+09:00",
+        "score": 110
+      },
       {
         "title": "트럼프에 선 긋는 ‘트럼프의 남자’…연준 의장과 대통령의 충돌 본격...",
         "summary": "이후 10월 연방공개시장위원회(FOMC)회의에서는 금리를 동결했다가 12월에 다시 0.25%포인트 인상했다. 실제... 내년 두차례 이상 금리 올린다 12월 FOMC회의가 시장에 충격을 준 것은 금리를 올린 사실보다 점도표였다....",
@@ -268,19 +276,19 @@
         "score": 110
       },
       {
-        "title": "미국 금리 0.25%p 인상...연준 의장 \"트럼프와 소통 즐거워\"",
-        "summary": "[케빈 워시 / 연방준비제도 의장 : 경제활동은 확장 중이나 지정학적 상황으로 불확실성은 크고 실업률은 거의 변하지 않았지만, 인플레이션은 여전히 높죠.] 연준은 점도표 중간값 전망을 통해 내년에 두 차례의 추가...",
-        "link": "https://www.ytn.co.kr/_ln/0104_202612101426537028",
-        "source": "YTN",
-        "published": "2026-12-10T14:26:00+09:00",
+        "title": "美연준 월러 \"트럼프 '금리 인하' 촉구 이메일 읽고 바로 삭제\"",
+        "summary": "지난 9일 연준은 올해 마지막 연방공개시장위원회(FOMC) 정례회의에서 위원 12명의 만장일치로 기준금리를... 그 이유로 연준이 FOMC 참가자들의 개별 금리 전망을 보여주는 점도표를 통해 상당히 매파적(통화긴축 선호)...",
+        "link": "https://biz.sbs.co.kr/article_hub/20000352350?division=NAVER",
+        "source": "SBS",
+        "published": "2026-12-12T09:13:00+09:00",
         "score": 110
       },
       {
         "title": "트럼프 행정부 \"한국이 중국산 부품 세탁...표적 관세 필요\"",
-        "summary": "이승윤 특파원, 미국이 한국 기업들의 중국산 부품 수입을 문제 삼았다고요? [기자] 네, 그렇습니다.... 특히 \"한국 자동차 기업들은 자유 무역 협정, FTA에 따라 중국산 부품을 수입해 차량 생산에 투입하는데, 그렇게...",
-        "link": "https://www.ytn.co.kr/_ln/0104_202612120805247547",
+        "summary": "특히 \"한국 자동차 기업들이 중국산 부품을 수입해 생산한 차량들이 한미 자유 무역 협정, FTA에 따라 미국으로 수입된다\"고 지적했습니다. 이는 \"중국의 비시장적 관행이 초래하는 가장 부정적인 영향을 국제 무역 체계...",
+        "link": "https://www.ytn.co.kr/_ln/0104_202612121043382147",
         "source": "YTN",
-        "published": "2026-12-12T08:05:00+09:00",
+        "published": "2026-12-12T10:43:00+09:00",
         "score": 108
       },
       {
@@ -290,14 +298,6 @@
         "source": "연합뉴스 경제 최신기사",
         "published": "2026-12-12T08:16:45+09:00",
         "score": 98
-      },
-      {
-        "title": "“금리 내려라” 트럼프 이메일에…美연준 이사 “읽자마자 지웠다”",
-        "summary": "금리 인하가 가능할지에 대해서도 신중한 태도를 보였다. 그는 “경제지표에 달려 있다”며 “인플레이션이 다시 낮아지고 그 상태가 일정 기간 유지되는 것을 확인해야 금리가 다시 내려갈 수 있을 것”이라고 말했다.",
-        "link": "https://www.mk.co.kr/article/12232525",
-        "source": "매일경제",
-        "published": "2026-12-12T09:28:00+09:00",
-        "score": 90
       }
     ],
     "AI와 경제": [
@@ -326,20 +326,20 @@
         "score": 42
       },
       {
-        "title": "[윤종빈의 정치웨이브] AI 투자, 청년 일자리로 연결해야",
-        "summary": "청년 고용률이 하락하는 가운데 한국경영자총협회가 100인 이상 기업 395곳을 조사한 결과 43.7%가 AI 확산으로... AI 모델이 발전하고 데이터센터, 반도체 생산능력이 늘어도 고용이 그만큼 증가한다는 보장은 없다. 산업의...",
-        "link": "https://www.sedaily.com/article/20125601?ref=naver",
-        "source": "서울경제",
-        "published": "2026-12-12T05:01:00+09:00",
-        "score": 42
-      },
-      {
         "title": "대우건설, 이온과 모듈러 데이터센터 사업 맞손…AI 인프라 시장 공략",
         "summary": "전력·냉각 설비 기술 및 표준모델 공동 개발 공장 제작·현장 시공 병행해 공사 기간 단축 국내외 사업 공동 발굴 및 수주 협력 추진대우건설이 모듈러 공법을 활용한 데이터센터 사업 ..",
         "link": "https://www.mk.co.kr/news/realestate/12231893",
         "source": "매일경제 : 부동산",
         "published": "2026-12-11T14:36:40+09:00",
         "score": 40
+      },
+      {
+        "title": "韓 AI 기업 수출 98% 하드웨어에 집중…산업 편중 심화 우려",
+        "summary": "또한 MS와의 영국·텍사스 데이터센터 계약이 잇따라 무산됐고, 네오클라우드 1위 코어위브 역시 금리 인상 우려로 주가와 회사채가 동반 하락한 전례가 있다. 일론 머스크는 “AI 데이터센터 부채 위기가 이미...",
+        "link": "https://www.sedaily.com/article/20125888?ref=naver",
+        "source": "서울경제",
+        "published": "2026-12-12T10:47:00+09:00",
+        "score": 38
       },
       {
         "title": "\"AI응용 부문 확대해야\"·\"성장개념 재정립 필요\"…한은·상의, 세미나 개최",
@@ -360,11 +360,11 @@
     ],
     "기타": [
       {
-        "title": "위기의 러트닉, 엔비디아 청문회 앞두고 '라이벌' 베선트에 역공",
-        "summary": "러트닉 장관을 상대로 황 CEO와의 친분과 개인적 이해로 대중 수출통제를 지연시켰는지 등에 대한 강도 높은 조사가 이뤄질 것으로 전망된다. 러트닉 장관은 청문회에 대비해 외부 자문단도 고용한 것으로 전해졌다.",
-        "link": "https://www.yna.co.kr/view/AKR20261212010400071?input=1195m",
-        "source": "연합뉴스",
-        "published": "2026-12-12T06:21:00+09:00",
+        "title": "앤트로픽, 러셀 지수 편입…3.3조원 잠재 매수 추정",
+        "summary": "(서울=연합뉴스) 정주호 기자 = 앤트로픽이 나스닥100 지수에 이어 미국 주요 주가지수인 러셀지수에도 편입되면서 지수를 추종하는 패시브 투자자...",
+        "link": "https://www.yna.co.kr/view/AKR20261212024800009",
+        "source": "연합뉴스 마켓+ 최신기사",
+        "published": "2026-12-12T10:19:30+09:00",
         "score": 24
       },
       {
@@ -376,14 +376,6 @@
         "score": 24
       },
       {
-        "title": "휴머노이드 내놓는 삼성전자…현대차와 어떻게 다를까[주末머니]",
-        "summary": "삼성전자가 내년 1월 미국 라스베이거스에서 열리는 가전·정보기술 전시회 'CES 2027'에서 자체 개발한 휴머노이드(인간형 로봇)를 처음 공개할 전망이다. 올해 CES에서 보스턴다이내믹스를 통해 휴머노이드 '아틀라스'를 선보인 현대차그룹처럼 삼성전자도 자사 공장을 로봇의 첫 시험대로 삼는다. 현대차그룹은 자동차 부품을 만들며 쌓은 경험을, 삼성전자는 갤럭시 폴더블폰을 만들며 익힌 정밀 가공·조립 기술을 활용한다.최근 이상수 iM증권 연구원은 \"손의 구조가 곧 삼성전자 휴머노이드가 어떤 공급망을 구축할지 알려줄 힌트\"라고 설명했다.",
-        "link": "https://view.asiae.co.kr/article/2026121015391820916",
-        "source": "아시아경제 - 증권",
-        "published": "2026-12-12T07:16:00+09:00",
-        "score": 24
-      },
-      {
         "title": "라온메타, 한국동물보건사협회와 맞손…AI·가상실습으로 동물의료 교육시장 공략",
         "summary": "라온시큐어 자회사 라온메타가 한국동물보건사협회와 손잡고 인공지능(AI)·확장현실(XR) 기반 가상실습 교육 콘텐츠 개발에 나선다. 실제 동물과 임상 현장을 활용한 실습의 제약을 가상환경으로 보완해 동물보건사의 실무역량을 높이고 교육 시장 내 플랫폼 보급을 확대한다는 계획이다. AI 기반 메타버스 플랫폼 전문기업 라온메타는 사단법인 한국동물보건사협회와 AI 동물보건 가상실습 교육 콘텐츠 공동 개발 및 확산을 위한 업무협약을 체결했다고 11일 밝혔다. 이번 협약에 따라 양측은 라온메타의 AI·가상융합 실습 플랫폼 '메타데미'를 활용해",
         "link": "https://view.asiae.co.kr/article/2026121110475017500",
@@ -392,11 +384,11 @@
         "score": 24
       },
       {
-        "title": "美국가사이버국장 지명자 \"AI발 위협, 역사상 최고 수준\"",
-        "summary": "인공지능(AI)을 활용한 사이버 공격이 급증하는 가운데 미국이 역사상 가장 심각한 수준의 사이버 위협에 직면했다는 경고가 나왔다. 국가 안보는 물론 금융 시스템 등 핵심 인프라까지 위협받고 있다는 것이다. 10일(현지시간) 미 경제매체 CNBC방송에 따르면 도널드 트럼프 미국 대통령이 국가사이버국장으로 지명한 커스틴 데이비스 국방부 최고정보책임자(CIO)는 이날 상원 국토안보·정부업무위원회 인준 청문회에서 \"지난 20년간 이 분야에서 일해 왔지만, 지금과 같은 수준의 위협은 역사상 본 적이 없다\"고 말했다. 미 의회에서는 2001년",
-        "link": "https://view.asiae.co.kr/article/2026121113442484328",
+        "title": "앤스로픽 공동창업자, 2000만명 어린이 대상 3조 기부…\"AI 혜택 모두가 누려야\"",
+        "summary": "톰 브라운 앤트로픽 공동창업자가 개인 소유 주식을 대거 기부했다.  11일(현지시간) 브라운 최고연산책임자(CCO)는 사회관계망서비스(SNS) 엑스(X·옛 트위터)를 통해 부인과 함께 2000만명에 달하는 미국 어린이들에게 부부 소유의 앤스로픽 주식을 기부한다고 밝혔다. 기부 대상은 2022~2026년에 출생한 모든 미국 아동이다. 트럼프 계좌를 통해 주식을 지급할 계획이다. 최근 상장한 앤스로픽 주식의 전일 종가(116.2달러)를 기준으로 하면 기부 액수는 약 23억 2400만달러(약 3조 1000억원)에 달한다. 브라운 CCO는",
+        "link": "https://view.asiae.co.kr/article/2026121213261968072",
         "source": "아시아경제 - 국제",
-        "published": "2026-12-11T14:27:28+09:00",
+        "published": "2026-12-12T13:31:07+09:00",
         "score": 24
       },
       {
@@ -416,19 +408,11 @@
         "score": 24
       },
       {
-        "title": "피클·뮤즈는 우군 넓히는데…'모두의 AI' 경쟁력은",
-        "summary": "SK텔레콤은 건강·금융, KT는 무신사·직방을 통한 쇼핑·부동산, 카카오는 돌봄·세무 등 특화 서비스를 준비하고 있다. 각 컨소시엄은 특화 서비스 영역을 확보했지만 하나의 AI 에이전트로 다양한 생활 서비스를...",
-        "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003089",
+        "title": "[단독] 반세기 만에 中 공군 거점된 베트남전 CIA 비밀 활주로 가보니",
+        "summary": "국제통화기금(IMF)은 올해 라오스 공공·공공 보증 부채를 국내총생산(GDP)의 75.7%로 추산했다. 미 국무부는 올해 투자 환경 보고서에서 이 수치가 대중국 부채를 실제보다 적게 잡았다고 지적했다. 아시아투데이에...",
+        "link": "https://www.chosun.com/international/international_general/2026/12/12/XXGEP56SJJALRAA2KHWAH45SS4/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
         "source": "조선일보",
-        "published": "2026-12-12T07:00:00+09:00",
-        "score": 24
-      },
-      {
-        "title": "美 라스베이거스에서 새해 업무 보고받는 기관장들",
-        "summary": "서울시·경기도부터 시·군·구 단위 지자체, 공기업과 각종 공공 기관이 수억~수십억원씩 들여 각자 부스를 차린 뒤 관내 기업을 넣고 지원 인력도 고용한다. 지역 홍보관을 방불케 하는 부스에서 지자체장들이...",
-        "link": "https://www.chosun.com/national/weekend/2026/12/12/PSZAQH6MGJAUJNIBU6BYENDTYE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-        "source": "조선일보",
-        "published": "2026-12-12T00:32:00+09:00",
+        "published": "2026-12-12T12:01:00+09:00",
         "score": 24
       },
       {
@@ -438,6 +422,22 @@
         "source": "조선일보",
         "published": "2026-12-10T21:09:00+09:00",
         "score": 24
+      },
+      {
+        "title": "“휴가때 유럽 갔다가 비행기안에서 3일”…가깝고 싼 日·中 뜬다",
+        "summary": "하나카드에 따르면 원·엔 재정환율이 100엔당 900원과 850원 선 아래로 내려갈 때마다 엔 환전과 일본 여행 수요가 함께 급증하는 패턴이 나타났다. 환율이 여행 경비를 넘어 여행 목적지를 결정하는 주요 변수로...",
+        "link": "https://www.mk.co.kr/article/12232448",
+        "source": "매일경제",
+        "published": "2026-12-12T06:11:00+09:00",
+        "score": 23
+      },
+      {
+        "title": "한국지역정보개발원, AI서비스학회 선정 'AI 서비스 대상' 영예",
+        "summary": "한국지역정보개발원은 11일 서울 한국과학기술회관 ST센터에서 열린 '한국AI서비스학회 2026 학술대회'에서 '2026 대한민국 AI서비스 대상' 공공부문을 수상했다고 밝혔다. 이번 시상은 산업 전반의 인공지능 전환(AX)이 가속화되는 가운데 공공·민간 분야의 우수한 AI 서비스 사례를 발굴하고 확산하기 위해 한국AI서비스학회가 마련했다. 특히 올해는 인공지능(AI)을 활용해 우수 공공기관을 선정했으며, 공공부문에서 총 3개 기관이 수상의 영예를 안았다. 개발원은 한국지능정보사회진흥원(중앙정부 분야), 한국고용정보원(대국민 분야)",
+        "link": "https://view.asiae.co.kr/article/2026121114330918611",
+        "source": "아시아경제 - 경제",
+        "published": "2026-12-11T14:33:09+09:00",
+        "score": 22
       }
     ]
   },
@@ -476,5 +476,42 @@
       "match_status": "REVIEW",
       "importance_score": 0
     }
-  ]
+  ],
+  "summary_en": {
+    "date": "2026-12-12",
+    "generated_at": "2026-12-12T05:39:25.350385+00:00",
+    "briefing_hash": "bf3b20e568686da2",
+    "key_headlines": [
+      {
+        "title": "South Korea to Pilot Battery Subscription Service for Electric Vehicles",
+        "summary": "The government is introducing a battery subscription model for domestic electric vehicles, allowing consumers to purchase the vehicle body at a lower initial cost and pay monthly subscription fees for battery usage. This initiative aims to reduce upfront costs while competing with cheaper Chinese electric vehicles entering the Korean market."
+      },
+      {
+        "title": "Mandatory Retirement Age Increase to 65 Requires More Deliberation",
+        "summary": "Labor, management, and government stakeholders need more discussion before implementing a plan to raise the mandatory retirement age to 65 starting in 2029. Experts caution that comprehensive deliberation is necessary to analyze who benefits from the extension and assess potential negative impacts on youth employment opportunities."
+      },
+      {
+        "title": "US Federal Reserve Maintains Hawkish Stance with Two More Rate Hikes Expected in 2027",
+        "summary": "The Federal Reserve unanimously approved a 0.25 percentage point rate increase and signaled two to three additional hikes in 2027, citing persistent inflation and strong economic growth. The updated economic projections showed increased GDP growth forecasts to 2.5% and core PCE inflation expectations at 2.7%, rattling global financial markets."
+      },
+      {
+        "title": "Seoul Apartment Leasing Market Shifts from Jeonse to Monthly Rent",
+        "summary": "More than half of Seoul's apartments are now leased as monthly rentals rather than traditional jeonse (long-term lease) contracts, reflecting structural changes in the rental market. This shift is accelerated by changes in landlords' asset management strategies and expiration of capital gains tax deductions for multi-property owners."
+      },
+      {
+        "title": "AI Data Center Expansion Stalls Amid Power Supply and Funding Challenges",
+        "summary": "Major AI data center construction projects in the United States are experiencing delays or suspensions due to insufficient power supply and financing difficulties. These obstacles raise concerns about the sustainability of massive AI infrastructure investments and question whether anticipated returns will materialize."
+      }
+    ],
+    "sections": {
+      "Hot Economy News": "The South Korean government is introducing a battery subscription service for domestic electric vehicles to lower initial purchase costs and compete with Chinese competitors. Simultaneously, policymakers are deliberating on raising the mandatory retirement age to 65 beginning in 2029, though labor-management consensus remains lacking. The government seeks consumer feedback on these major economic policy changes while addressing structural market shifts and international competition.",
+      "Macro & Fiscal Policy": "South Korea's November employment data and import-export price indices will be released next week, with the Bank of Korea Governor holding a price stability target review meeting. October import price indices declined 1.8% due to lower exchange rates and oil prices, while export prices rose 0.7% driven by semiconductor price increases. The U.S. Federal Reserve signaled two to three additional rate hikes in 2027, revising GDP growth upward to 2.5% and core PCE inflation to 2.7%, indicating persistent inflation concerns despite strong economic performance.",
+      "Financial Markets": "Following the Federal Reserve's hawkish December FOMC decision, global markets experienced significant volatility and uncertainty. The Korea Composite Stock Price Index underwent circuit breaker trading halts amid broader stock market declines. Despite initial market reaction to the Fed's rate hike announcement, some analysts suggest that expectations for the conclusion of the rate-hiking cycle in the first quarter of 2027 have not entirely dissipated, though the consensus remains cautiously pessimistic about near-term equity performance.",
+      "Industry & Technology": "A major cyber attack on a global battery factory resulted in a 87-hour production halt, raising concerns about potential future attacks on semiconductor and other critical infrastructure. Shinopex began mass production of flexible printed circuit board (FPCB) modules for electric vehicle batteries, marking its expansion from mobile device components into electric vehicle power systems. China's automobile exports surpassed 10 million units for the first time, with new energy vehicles representing over half of total exports, signaling a rapid shift in the industry's export structure.",
+      "Real Estate": "Seoul's rental market is experiencing structural transformation, with over 50% of apartments now leased as monthly rentals rather than traditional jeonse contracts, accelerating at a faster pace than residential sales decline. Jeonse prices in certain Seoul districts have surged over 100 million won in recent months despite declining apartment purchase prices. Meanwhile, Jeju Island is experiencing real estate market downturn with unsold large apartment complexes being liquidated through public auctions, reflecting broader market stagnation in the region.",
+      "International Economy": "The Trump administration criticized South Korea for importing Chinese components and called for targeted tariffs, alleging circumvention of the Korea-U.S. Free Trade Agreement. Trump reportedly sent emails to Federal Reserve officials urging interest rate cuts, which the Fed Chair acknowledged but immediately deleted. The Federal Reserve maintained its independence from political pressure, proceeding with a 0.25 percentage point rate increase with unanimous approval and signaling continued monetary tightening in 2027.",
+      "AI & Economy": "China identified employment as the top priority for 2027 economic policy, with youth unemployment reaching 18.9% in August and remaining at 17.2% in November, raising concerns about AI's impact on job creation. AI data center projects across the United States face critical challenges from power supply constraints and financing difficulties, with companies like Rowan Digital Infrastructure suspending major projects. South Korean AI companies show export concentration concerns, with 98% of AI exports focused on hardware, limiting sector diversification and sustainability.",
+      "Others": "Anthropic has been added to the Russell Index alongside its previous Nasdaq-100 inclusion, triggering potential passive investor purchases estimated at approximately 3.3 trillion won. Daewoo E&C announced a partnership with IONQ to develop modular data center solutions combining factory prefabrication with on-site assembly to accelerate construction timelines. Tom Brown, Anthropic's co-founder and Chief Communications Officer, pledged to donate his and his wife's Anthropic stock holdings worth approximately 3.1 trillion won to 20 million American children born between 2022-2026."
+    }
+  }
 }
