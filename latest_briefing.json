@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-15T14:34:18.657225+09:00",
+  "generated_at": "2026-12-15T14:36:54.445874+09:00",
   "date": "2026-12-15",
   "market_tape_label": "D-1 (전일 종가)",
   "stats": {
-    "total_input": 633,
-    "total_used": 611,
-    "dropped_quality": 5,
-    "dropped_negative": 17,
+    "total_input": 650,
+    "total_used": 626,
+    "dropped_quality": 4,
+    "dropped_negative": 20,
     "per_category": {
-      "기타": 299,
+      "부동산": 60,
+      "기타": 283,
+      "거시경제·재정": 84,
+      "산업·과학": 60,
       "금융시장": 74,
-      "거시경제·재정": 62,
-      "산업·과학": 53,
-      "국제경제": 60,
-      "부동산": 53,
-      "AI와 경제": 10
+      "국제경제": 58,
+      "AI와 경제": 7
     }
   },
   "headlines": [
@@ -70,14 +70,6 @@
         "score": 136
       },
       {
-        "title": "국제유가 내리자 수입물가도 '뚝'…두 달 연속 하락세",
-        "summary": "앞서 신현송 한국은행 총재도 지난달 기자간담회에서 \"오는 2028년에야 소비자물가 상승률이 목표 수준에 수렴할 것으로 보인다\"고 밝힌 바 있습니다. [앵커] 수출 물가와 물량은 어떻게 나타났나요? [기자] 국제유가...",
-        "link": "https://biz.sbs.co.kr/article_hub/20000352836?division=NAVER",
-        "source": "SBS",
-        "published": "2026-12-15T11:44:00+09:00",
-        "score": 122
-      },
-      {
         "title": "국제유가 급락에 수입물가도 두달 연속 내려···수출물량은 역대 가장 많이 늘어",
         "summary": "이재명 대통령과 내빈들이 4일 서울에서 열린 제63회 무역의 날 기념식에서 수출 1조 달러 달성을 자축하는 출항 세리머니를 하고 있다.지난달 국제유가가 18%가량 급락하면서 수입물가도 두달 연속 하락세를 보였다. 반도체가 수출 호조를 이어가면서 수출물량은 1년 전보다 45% 늘어 역대 가장 많이 늘었다.한국은행이 15일 발표한 수출입물가지수 통계를 보면, ···",
         "link": "https://www.khan.co.kr/article/202612150821001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
@@ -94,12 +86,52 @@
         "score": 112
       },
       {
-        "title": "유가 급락에 11월 수입물가 두 달 연속 하락…수출물량은 45% 급증해 역...",
-        "summary": "같은 기간 원·달러 환율은 1337.6원에서 1340.6원으로 0.2% 소폭 오르는 데 그쳐 유가 하락분을 상쇄하지... 이흥후 한은 물가통계팀장은 12월 수입물가 향방에 대해 11월까지 나타난 환율과 국제 유가의 내림세가 물가...",
-        "link": "https://www.widedaily.com/news/articleView.html?idxno=306476",
+        "title": "한은 총재 \"소비자물가 상승률 2% 목표 유지하기로\"",
+        "summary": "(서울=연합뉴스) 채새롬 이도흔 기자 = 한국은행이 소비자 물가상승률 2%를 목표로 하는 물가안정목표를 다음 점검인 내년 6월까지 유지하기로 했...",
+        "link": "https://www.yna.co.kr/view/AKR20261215118400002",
+        "source": "연합뉴스 경제 최신기사",
+        "published": "2026-12-15T14:21:45+09:00",
+        "score": 110
+      },
+      {
+        "title": "[속보] 한은 “물가상승률 상당 기간 2% 웃돌것…내년 수요압력 확대”",
+        "summary": "한국은행이 소비자물가 상승률이 상당 기간 물가안정목표인 2%를 웃돌 것으로 전망했다. 중동전쟁 이후 누적된 기업의 비용 부담이 제품과 서비스 가격에 전가되는 가운데 반도체 경기 호조에 따른 내수 회복까지...",
+        "link": "https://www.mk.co.kr/article/12234590",
+        "source": "매일경제",
+        "published": "2026-12-15T14:05:00+09:00",
+        "score": 92
+      },
+      {
+        "title": "한국은행 2026년 하반기 물가안정목표 운영상황 점검 설명회",
+        "summary": "신현송 한국은행 총재가 15일 서울 중구 한국은행 별관에서 열린 2026년 하반기 물가안정목표 운영상황 점검 기자설명회에서 인사말을 하고 있다. 2026.12.15",
+        "link": "https://www.yna.co.kr/view/PYH20261215134800013?input=1196m",
+        "source": "연합뉴스",
+        "published": "2026-12-15T14:24:00+09:00",
+        "score": 90
+      },
+      {
+        "title": "[속보] 한은 총재 “소비자물가 상승률 2% 목표제 유지하기로”",
+        "summary": "금리 인상에 따른 가계와 기업의 부담보다 고물가가 장기화할 경우 취약계층이 입는 피해가 더 클 수 있다는 판단에서다. 신 총재는 “금리 인상 과정에서 가계와 기업의 채무 상환 부담이 커질 수 있지만, 높은 물가...",
+        "link": "https://www.mk.co.kr/article/12234596",
+        "source": "매일경제",
+        "published": "2026-12-15T14:12:00+09:00",
+        "score": 90
+      },
+      {
+        "title": "[사설]수입물가 두 달째 하락, 생활물가 안정으로 이어지길",
+        "summary": "이들 가격의 안정은 실질구매력을 높이고 기대인플레이션을 낮추며 향후 근원물가 안정에도 도움을 줄 수 있다. 다만 수입물가가 전년 동월 대비 6.8% 높은 수준인 만큼 성급한 낙관은 경계해야 하지만 모처럼 형성된...",
+        "link": "https://view.asiae.co.kr/article/2026121509411454753",
+        "source": "아시아경제",
+        "published": "2026-12-15T11:00:00+09:00",
+        "score": 90
+      },
+      {
+        "title": "[포토]한국은행, 물가안정목표 운영상황 점검 기자설명회 열어",
+        "summary": "신현송 한국은행 총재가 15일 서울 중구 한국은행 본관에서 열린 '2026년 하반기 물가안정목표 운영상황 점검 기자설명회'에서 발표를 하고 있다. 신현송 한국은행 총재가 15일 서울 중구 한국은행 본관에서 열린...",
+        "link": "https://www.edaily.co.kr/News/Read?newsId=03322646645678848&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
         "source": "이데일리",
-        "published": "2026-12-15T11:08:00+09:00",
-        "score": 100
+        "published": "2026-12-15T14:20:00+09:00",
+        "score": 90
       },
       {
         "title": "[글로벌 비즈 브리핑] 엔비디아 'GPU 임대 전환'…네오클라우드 '날벼락...",
@@ -124,56 +156,16 @@
         "source": "매일경제 : 경제",
         "published": "2026-12-15T07:29:34+09:00",
         "score": 82
-      },
-      {
-        "title": "“수출은 좋은데” 중국 소비·투자 부진 심화…경기 부양책 언제",
-        "summary": "11월 실업률은 5.1%로 시장 예상치(5.1%)에 부합했다. 전월(5.1%)과는 같은 수준이다. 국가통계국은 전반적으로 11월 국가 경제가 혁신과 개선을 향한 뚜렷한 추세가 나타났다고 평가하면서도 “국제 환경은 여전히...",
-        "link": "https://www.edaily.co.kr/News/Read?newsId=02850326645678848&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-        "source": "이데일리",
-        "published": "2026-12-15T11:48:00+09:00",
-        "score": 76
-      },
-      {
-        "title": "정희용 \"與, 민심 들끓자 '국민 배당' 꺼내…얄팍한 의도\"",
-        "summary": "이어 “한국은행은 지난달 기준금리를 연 3.25%로 올렸고, 미국 연방준비제도 역시 지난 10일 기준금리를 연 4.00~4.25%로 인상하며 물가 억제에 나섰다”면서 “이런 상황에서 정부가 초과 세수까지 동원해 현금을 뿌리면...",
-        "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/15/2026121590117.html",
-        "source": "조선일보",
-        "published": "2026-12-15T11:18:00+09:00",
-        "score": 72
-      },
-      {
-        "title": "“내년 코스피 7500, 농부의 마음으로 팔지 말고 버텨라”",
-        "summary": "미국 연방준비제도(Fed)가 12월 기준금리를 4.25%로 0.25%포인트 인상하고 내년 1·3월 추가 인상 가능성이 거론되는 데 대해서도 “미국 3분기 국내총생산(GDP) 성장률 잠정치가 4.3%로 상향되는 등 경기 확장이 69개월째...",
-        "link": "https://www.chosun.com/economy/money/2026/12/15/NG7PR7S76ZDGFKZ5CDMTN2BLMM/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-        "source": "조선일보",
-        "published": "2026-12-15T06:01:00+09:00",
-        "score": 72
-      },
-      {
-        "title": "골드만삭스, AI 우려 속 내년 美성장률 2.3→2.0%로 하향",
-        "summary": "이 같은 투자는 내년 국내총생산(GDP) 성장률에 직접적으로 0.2%포인트 기여할 것이며, 자산 효과 등을... 겹치면 GDP 성장률이 0.6%포인트 낮아질 수 있다고 분석했다. 이들은 심각한 AI 투자 축소가 발생할 경우 다른...",
-        "link": "https://www.yna.co.kr/view/AKR20261215029100009?input=1195m",
-        "source": "연합뉴스",
-        "published": "2026-12-15T09:24:00+09:00",
-        "score": 70
       }
     ],
     "금융시장": [
       {
-        "title": "코스피 장중 5000선 밑으로…AI투자 불안·긴축 우려 뉴욕증시 1% 하락",
-        "summary": "간밤 뉴욕증시도 추가 금리 인상 가능성과 인공지능 투자 수익성 우려로 일제히 하락했습니다. 오전 증시... [기자] 고금리 장기화에 따른 긴축 우려로 은행주가 하락한 다우는 1% 떨어졌습니다. AI투자 불안으로...",
-        "link": "https://biz.sbs.co.kr/article_hub/20000352831?division=NAVER",
-        "source": "SBS",
-        "published": "2026-12-15T11:39:00+09:00",
-        "score": 126
-      },
-      {
-        "title": "미 증시 여파 코스피 하락 출발...장중 5,000선 무너져",
-        "summary": "0.16% 오른 735.38로 출발한 코스닥은 1.25% 내린 725선에서 움직이고 있고, 원·달러 환율은 오전 11시 기준 1,330.5원을 기록하고 있습니다. 오늘 밤 미국 생산자물가지수 발표와 우리 시간 18일 새벽 마이크론의...",
-        "link": "https://www.ytn.co.kr/_ln/0102_202612151152570257",
+        "title": "\"내게 1억이 있다면, 금리인상기 주식·채권·예현금..자산배분 공식은...",
+        "summary": "이번에 FOMC에서 금리 인상을 했잖아요. 거의 대부분 시장에서는 그걸 조금 예측을 했습니다. 시장이 선반영돼서 막상 올려도 충격이 덜했습니다. 그래서 '이 정도면 괜찮겠네' 싶으면 주가도 오르는 경향이 있고요. 아까...",
+        "link": "https://www.ytn.co.kr/_ln/0102_202612150842159979",
         "source": "YTN",
-        "published": "2026-12-15T11:52:00+09:00",
-        "score": 122
+        "published": "2026-12-15T08:42:00+09:00",
+        "score": 136
       },
       {
         "title": "하나증권 \"코스피 반등 시도 속 연말 코스닥 수익률 격차 축소 전망…달...",
@@ -184,23 +176,39 @@
         "score": 110
       },
       {
-        "title": "국고채 금리 일제히 하락…코스피 5천선 하회하며 위험회피",
-        "summary": "(서울=연합뉴스) 강수지 기자 = 15일 국고채 금리는 위험회피 심리에 하락했다.",
-        "link": "https://www.yna.co.kr/view/AKR20261215092151008",
-        "source": "연합뉴스 경제 최신기사",
-        "published": "2026-12-15T11:49:08+09:00",
-        "score": 100
+        "title": "“내년 코스피 5000~1만, 매력적 진입 시점”…맥쿼리의 증시 전망",
+        "summary": "맥쿼리증권이 2027년 코스피 예상 밴드로 5000~1만포인트를 제시했다. 최근 주가 조정이 컸지만 기업 이익... 맥쿼리증권의 제임스 홍 등 전략가들은 지난 2일 발간한 ‘한국 전략: 2027 전망’ 보고서에서 “코스피...",
+        "link": "https://www.mk.co.kr/article/12234599",
+        "source": "매일경제",
+        "published": "2026-12-15T14:14:00+09:00",
+        "score": 106
       },
       {
-        "title": "코스피, 장 초반 5000선 사수 안간힘…AI 불안·금리인상 여파",
-        "summary": "여기에 알베르토 무살렘 미국 세인트루이스 연방준비은행 총재가 인플레이션 억제를 위해 내년 봄까지 몇 차례 추가 금리인상이 필요하다고 언급하면서 투자심리를 추가로 꺾었다. 다만 장 마감 후 오라클의...",
-        "link": "https://www.hankyung.com/article/2026121500606",
-        "source": "한국경제",
-        "published": "2026-12-15T09:10:00+09:00",
-        "score": 100
+        "title": "AI서 시작된 매도세, 증시 전반으로...코스피 '침체 공포'",
+        "summary": "원·달러 환율도 1338원 수준까지 치솟았다. 대만 가권지수(-2.5%)와 일본 닛케이225지수(-1.0%) 등 아시아 주요 증시와 비교해도 국내 증시의 낙폭이 유독 컸다. 이재원 유안타증권 연구원은 \"AI가 문제인 줄 알았는데...",
+        "link": "https://www.fnnews.com/news/202612151401289503",
+        "source": "파이낸셜뉴스",
+        "published": "2026-12-15T14:14:00+09:00",
+        "score": 106
+      },
+      {
+        "title": "미국보다 한국이 먼저…국채 2년·10년물 '금리 역전'",
+        "summary": "강승원 NH투자증권 연구원은 채권금리 상황에 대해 \"금리 인상 현실화 때 내년 경기와 물가 전망이 크게 꺾일 수 있다는 우려를 시장이 반영한 것\"이라며 \"한국의 11월 금통위와 미국의 12월 연방공개시장위원회(FOMC)...",
+        "link": "https://biz.sbs.co.kr/article_hub/20000352853?division=NAVER",
+        "source": "SBS",
+        "published": "2026-12-15T12:14:00+09:00",
+        "score": 106
       }
     ],
     "산업·과학": [
+      {
+        "title": "전기차 ‘사용 후 배터리’로 가정용 난방 돌린다···전기요금 49% 절...",
+        "summary": "전기차에서 사용하고 난 배터리가 에너지저장장치(ESS)로 재탄생해 일반 가정에서 활용된다. 제주도는 제주테크노파크와 함께 전기차 ‘사용 후 배터리’(폐배터리)의 활용 범위를 일반 가정까지 확대하기 위해 가정용...",
+        "link": "https://www.khan.co.kr/article/202612151319001",
+        "source": "경향신문",
+        "published": "2026-12-15T13:19:00+09:00",
+        "score": 102
+      },
       {
         "title": "자율주행·배터리도 연장근로 '발등에 불'",
         "summary": "근로 시간 규제로 연구개발(R&amp;D) 현장에서 어려움을 겪는 것은 반도체 기업만의 문제가 아니다. 자율주행·2차전지·로봇·바이오 등 첨단산업 분야에서 \"경직적인 근로 시간 규제로 인..",
@@ -210,38 +218,30 @@
         "score": 94
       },
       {
-        "title": "무보, 반도체·조선·방산 상생금융 9조원…내년 제조AI·지역으로 확대",
-        "summary": "한국무역보험공사가 반도체와 조선, 방산 등 주력 산업을 중심으로 추진해 온 상생 무역금융을 내년에는 제조 인공지능(AI)과 지역 수출기업으로 확대한다. 대기업과 금융권의 협력을 통해 마련한 9조원 규모의 금융지원 기반을 산업 전반과 지역으로 넓히겠다는 구상이다. 무보는 14일 서울 중구 웨스틴 조선 호텔에서 산업통상부와 금융위원회, 10개 기금 출연 은행 등이 참석한 가운데 제4회 '은행나무 포럼'을 개최했다고 밝혔다. 은행나무 포럼은 '은행과 함께 나누는 무역보험'의 줄임말로, 무보가 지난해 5월 정부·은행과 함께 출범시킨 민관",
-        "link": "https://view.asiae.co.kr/article/2026121507510196712",
-        "source": "아시아경제 - 경제",
-        "published": "2026-12-15T07:51:01+09:00",
+        "title": "제주, 전기차 사용 후 배터리 가정용 ESS로 활용 실증",
+        "summary": "제주특별자치도가 전기차 사용 후 배터리의 활용 범위를 기존 농업시설에서 일반 가정으로 넓히기 위해... 15일 제주도에 따르면 도는 제주테크노파크와 함께 '2026년 전기차 사용 후 배터리 활용 실증사업'의...",
+        "link": "https://view.asiae.co.kr/article/2026121512104978526",
+        "source": "아시아경제",
+        "published": "2026-12-15T13:15:00+09:00",
         "score": 90
       },
       {
-        "title": "SK인천석유화학 공장서 위험 감지하면 로봇 출동…인텔리빅스·SKT 실증...",
-        "summary": "특히 정유·석유화학 공장이나 발전소, 조선소처럼 사람이 직접 점검하기 위험한 시설은 피지컬 AI의 활용... 발전소, 조선소, 대규모 제조시설, 물류센터 등으로 적용 범위를 넓힐 계획이다. 인텔리빅스 관계자는...",
-        "link": "https://www.edaily.co.kr/News/Read?newsId=02853606645678848&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-        "source": "이데일리",
-        "published": "2026-12-15T11:48:00+09:00",
-        "score": 86
-      },
-      {
-        "title": "이달 ETF 수익률 '업종 쏠림' 없다…AI·에너지·조선 등 상위권",
-        "summary": "(서울=연합뉴스) 고은지 기자 = 올해 마지막 달인 12월 약 보름간 국내 상장 상장지수펀드(ETF) 수익률은 특정 업종 쏠림 없이 다양한 테마...",
-        "link": "https://www.yna.co.kr/view/AKR20261215074400008",
-        "source": "연합뉴스 마켓+ 최신기사",
-        "published": "2026-12-15T10:38:04+09:00",
-        "score": 70
+        "title": "앤로보틱스, 로봇·플랜트 자동화 접목한 반도체 부산물 재자원화 사업...",
+        "summary": "통해 반도체 산업 부산물 재자원화 사업을 추진한다. 양사는 지난해 3월 지분을 50%씩 출자해... 글로벌 AI(인공지능) 수요 확대와 반도체 생산시설 증설로 공정 폐수 슬러지 등 산업 부산물 처리 수요가 늘고 있다. 반도체...",
+        "link": "https://www.mt.co.kr/stock/2026/12/15/2026121514195283613",
+        "source": "머니투데이",
+        "published": "2026-12-15T14:33:00+09:00",
+        "score": 80
       }
     ],
     "부동산": [
       {
-        "title": "\"비아파트 늘려 전월세 안정\"...여야·업계, 주거안정 해법 세미나",
-        "summary": "이 외에 대한국토·도시계획학회, 한국도시부동산학회 등이 후원한다. 협회 관계자는 \"여야는 물론 학계와 업계, 그리고 정부가 함께 모여 일반주택 공급을 늘려 전월세 시장을 안정시킬 방안을 논의하는 자리\"라고...",
-        "link": "https://www.fnnews.com/news/202612151243529551",
-        "source": "파이낸셜뉴스",
-        "published": "2026-12-15T12:53:00+09:00",
-        "score": 116
+        "title": "강남 3구 집값 일제히 떨어졌는데…서울 25개 구 월세는 모두 올라",
+        "summary": "15일 한국부동산원이 발표한 ‘11월 전국주택가격동향조사’에 따르면 지난달 서울 주택종합... 한국부동산원 관계자는 “매매시장의 경우 일부 지역에서 매수심리가 둔화하며 하락 거래가 발생한 반면...",
+        "link": "https://www.sedaily.com/article/20126874?ref=naver",
+        "source": "서울경제",
+        "published": "2026-12-15T14:25:00+09:00",
+        "score": 126
       },
       {
         "title": "집값 띄우기부터 편법 증여까지 원스톱 추적…‘부동산 금감원’ 권한 뜯어보니",
@@ -260,12 +260,12 @@
         "score": 96
       },
       {
-        "title": "서울 집값 상승 기대 한풀 꺾여…매수심리 한 달 새 10p 급락",
-        "summary": "서울 송파구의 한 공인중개사에 급매 안내문이 붙어 있다.(사진=방인권 기자) 국토연구원이 발표한 ‘2026년 11월 부동산시장 소비자 심리조사’에 따르면 서울 주택매매시장 소비심리지수는 118.9로 전월(129.6)...",
-        "link": "https://www.edaily.co.kr/News/Read?newsId=02902806645678848&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-        "source": "이데일리",
-        "published": "2026-12-15T12:02:00+09:00",
-        "score": 86
+        "title": "금리 상승·비수도권 미분양 적체…12월 주택사업 경기 '먹구름'",
+        "summary": "12월 전국 주택사업 경기 전망이 큰 폭으로 하락했다. 금리 상승에 따른 주택구입 부담 확대와 매수 관망세, 비수도권 미분양 적체가 맞물리면서 사업자들의 체감경기가 급격히 얼어붙은 것으로 풀이된다.  주택산업연구원이 15일 주택사업자를 대상으로 설문조사한 결과, 12월 주택사업경기 전망지수는 전월대비 10포인트 하락한 82.1로 나타났다. 수도권은 1.9포인트 소폭 하락해 83.9로 전망됐고, 비수도권은 11.7포인트 떨어져 81.7로 전망됐다. 이 지수는 기준선인 100을 기준으로 이보다 높으면 주택사업 경기가 좋아질 것으로, 낮",
+        "link": "https://view.asiae.co.kr/article/2026121508405335883",
+        "source": "아시아경제 - 부동산",
+        "published": "2026-12-15T11:00:00+09:00",
+        "score": 80
       }
     ],
     "국제경제": [
@@ -276,14 +276,6 @@
         "source": "매일경제 : 국제",
         "published": "2026-12-15T02:33:19+09:00",
         "score": 108
-      },
-      {
-        "title": "트럼프 \"관세로 美 호황\" vs. 시진핑 \"보호주의 안 돼\"",
-        "summary": "이어 \"자유무역이 건전한 세계경제 순환에 필수적\"이라고 강조했는데요. \"무역 불균형을 해소하기 위해선 인위적인 통제보다 협력을 확대하는 것이 효과적\"이라고 덧붙였습니다. '관세'라는 단어를 사용하진 않았지만...",
-        "link": "https://biz.sbs.co.kr/article_hub/20000352840?division=NAVER",
-        "source": "SBS",
-        "published": "2026-12-15T11:57:00+09:00",
-        "score": 96
       },
       {
         "title": "무역전쟁은 휴전, 기술전쟁은 계속…美中, 또 만나도 큰 합의 없다",
@@ -302,23 +294,23 @@
         "score": 88
       },
       {
-        "title": "관세·규제 완화·AI…트럼프 G20 의제에 각국 정상들 줄줄이 반론",
-        "summary": "버넘은 미국이 벌인 이란 전쟁으로 인한 인플레이션이 전 세계에 고통을 안겼다고 지적했다. 룰라는 트럼프가 백인 농민 차별 문제를 놓고 갈등을 빚어온 지난해 의장국 남아프리카공화국을 이번 회의에 초청하지 않은...",
-        "link": "https://www.chosun.com/international/international_general/2026/12/15/EFNRTIUDRJG5LP4EGODYZCVVRU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-        "source": "조선일보",
-        "published": "2026-12-15T05:35:00+09:00",
-        "score": 88
+        "title": "푸틴 G20서 \"우크라 침공 아냐\"…유럽엔 독설·트럼프엔 찬사",
+        "summary": "블라디미르 푸틴 러시아 대통령이 주요 20개국(G20) 정상회의에서 우크라이나 침공 사실을 부인하고 종전 협상을 위한 새로운 조건을 내걸었다. 우크라이나 지도부뿐 아니라 헌법재판소의 정당성까지 문제 삼은 것이다. 유럽 정상들은 푸틴 대통령에게 즉각적인 종전을 촉구하며 강하게 반발했다. 미 정치 전문매체 폴리티코 등 외신에 따르면 14일(현지시간) 미국 플로리다주 마이애미에서 열린 G20 정상회의에 화상으로 참석한 푸틴 대통령은 러시아·우크라이나 전쟁에 대해 \"러시아군의 침공이 아니다\"라며 유엔 헌장 제1조에 명시된 '자결권'을 존중",
+        "link": "https://view.asiae.co.kr/article/2026121505402040034",
+        "source": "아시아경제 - 국제",
+        "published": "2026-12-15T05:40:21+09:00",
+        "score": 78
+      },
+      {
+        "title": "[미국 주식 돋보기] 나스닥100 입성 호텔체인 힐튼…건물 소유 대신 수수료 수익",
+        "summary": "글로벌 호텔 체인 힐튼 월드와이드(HLT)가 뉴욕증권거래소(NYSE)를 떠나 나스닥으로 자리를 옮긴 데 이어 나스닥100 지수에도 새롭게 편입된다. 견조한 실적 성장과 글로벌 호텔..",
+        "link": "https://www.mk.co.kr/news/stock/12233945",
+        "source": "매일경제 : 증권",
+        "published": "2026-12-14T17:42:56+09:00",
+        "score": 72
       }
     ],
     "AI와 경제": [
-      {
-        "title": "\"AI 에이전트 시대, 인터넷은행 비대면·자동화 규제 정비해야\"",
-        "summary": "(서울=연합뉴스) 이도흔 기자 = 금융기관의 AI(인공지능) 에이전트 도입을 계기로 인터넷전문은행에 허용되는 인적 관여의 범위를 명확히 할 필요...",
-        "link": "https://www.yna.co.kr/view/AKR20261215094800002",
-        "source": "연합뉴스 경제 최신기사",
-        "published": "2026-12-15T11:53:49+09:00",
-        "score": 44
-      },
       {
         "title": "오라클, 클라우드 매출 80% 급증 '미라클'…AI 우려는 여전",
         "summary": "미국 오라클이 클라우드 매출 80% 증가에 힘입어 시장 전망치를 웃도는 실적을 발표했다. 호실적에도 주가는 인공지능(AI) 과잉 투자에 대한 우려를 이겨내지 못하는 흐름을 보였다. 14일(현지시간) 월스트리트저널(WSJ)과 블룸버그통신에 따르면 이날 오라클의 2027회계연도 2분기(9~11월) 매출은 전년 동기 대비 38% 증가한 221억달러(약 29조원)로 시장 전망치인 213억2000만달러(약 28조원)를 웃돌았다. 조정 주당순이익(EPS)도 2.04달러로 시장 전망치(1.89달러)를 상회했다. 특히 클라우드 사업 매출이 143",
@@ -326,22 +318,6 @@
         "source": "아시아경제 - 국제",
         "published": "2026-12-15T10:59:18+09:00",
         "score": 42
-      },
-      {
-        "title": "기업의 업무 노하우를 AI로…알고리즘랩스, 올해 매출 84% 성장 전망",
-        "summary": "<img align=\"left\" hspace=\"10\" src=\"https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/15/135201341.3.jpg\" vspace=\"10\" />기업용 AI 에이전트 플랫폼 기업 알고리즘랩스가 올해 매출 55억 원으로 전년 대비 84% 성장할 것으로 전망했다. 첫 흑자 전환을 기대하는 가운데 숙련자의 업무 노하우를 AI로 구현하는 기술과 피지컬 AI 분야로 사업을 확대한다.",
-        "link": "https://www.donga.com/news/Physical AI/article/all/20261215/135201303/2",
-        "source": "동아일보 | 경제 뉴스",
-        "published": "2026-12-15T09:38:24+09:00",
-        "score": 34
-      },
-      {
-        "title": "AI 에이전트 대전이 놓치고 있는 선제적 경제의 역설 [이승현의 AI 네이...",
-        "summary": "브리핑 인플레이션과 인간에게 전가되는 인지세 토큰 청구서보다 더 심각한 역설은 인간 쪽에서 발생한다.... 토큰으로 정보를 찍어내는 한계비용이 낮아지면서 벌어지는 브리핑 인플레이션이다. 에이전트의 생성...",
-        "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003299",
-        "source": "조선일보",
-        "published": "2026-12-15T06:00:00+09:00",
-        "score": 34
       },
       {
         "title": "“AI 심장 식혀라”⋯ 냉각에 꽂힌 삼성·LG",
@@ -352,11 +328,11 @@
         "score": 34
       },
       {
-        "title": "국민연금이 찍은 내년 투자처는 AI·에너지…퇴직연금에도 출사표",
-        "summary": "한때 높은 수익률을 안겨줬던 오피스 빌딩 등 상업용 부동산 시장이 부진한 가운데 산업구조 변화에 맞춰... 부동산 투자 전략도 손질한다. 김 이사장은 “그전에는 국민연금 투자에서 제일 실적이 좋은 게 부동산, 특히...",
-        "link": "https://www.edaily.co.kr/News/Read?newsId=02952006645678848&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-        "source": "이데일리",
-        "published": "2026-12-15T12:04:00+09:00",
+        "title": "국민연금 이사장 “내년 AI·에너지 인프라 투자 확대\"",
+        "summary": "한때 높은 수익률을 안겨줬던 오피스 빌딩 등 상업용 부동산 시장이 부진한 가운데, 산업 구조 변화에 맞춰... 부동산 투자 비중과 구성도 재검토한다. 김 이사장은 “그전에는 국민연금 투자에서 제일 실적이 좋은 게...",
+        "link": "https://biz.chosun.com/topics/topics_social/2026/12/15/6Q47TCBQBVDIBKBTHLIP2QAXO4/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+        "source": "조선일보",
+        "published": "2026-12-15T14:13:00+09:00",
         "score": 32
       },
       {
@@ -366,31 +342,39 @@
         "source": "아시아경제 - 국제",
         "published": "2026-12-15T11:42:00+09:00",
         "score": 30
+      },
+      {
+        "title": "AI 규제 두 쪽 난 G20…푸틴까지 나서 “규제 필요” 목소리 냈지만 미·...",
+        "summary": "미국의 제재로 첨단 반도체 확보에 어려움을 겪는 등 AI 개발에서 열세에 처한 현실이 속도 조절론으로 이어진 모습이다. 푸틴 대통령이 “AI에 투기성 거품이 생기는 걸 막아야 한다”고 강조한 점도 이런 위기의식과...",
+        "link": "https://www.joongang.co.kr/article/25487689",
+        "source": "중앙일보",
+        "published": "2026-12-15T14:21:00+09:00",
+        "score": 30
+      },
+      {
+        "title": "월가 15곳 \"앤트로픽 사라\"…아모데이 \"출시 못 할 위험 AI 없다\"",
+        "summary": "칩 수출 단속 압박이 거세졌다. AI 산업을 둘러싼 투자 열기와 규제·안보 논쟁이 한꺼번에 분출한... 반도체 수출통제를 둘러싼 압박도 커지고 있다. 더힐에 따르면 엘리자베스 워런(민주)·짐 뱅크스(공화)·존...",
+        "link": "https://www.edaily.co.kr/News/Read?newsId=03273446645678848&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+        "source": "이데일리",
+        "published": "2026-12-15T14:11:00+09:00",
+        "score": 26
+      },
+      {
+        "title": "이번주 마이크론 실적, ‘AI 내러티브’ 향배 가른다…스마트폰·PC 부진에 AI 서버까지 ‘흔들’",
+        "summary": "14일 서울 중구 하나은행 딜링룸에서 직원들이 업무를 보고 있다. 연합뉴스인공지능(AI) 투자가 계속 늘어날 것이라는 시장의 믿음, 이른바 ‘AI 내러티브’가 흔들리고 있다. 메모리 반도체 시장의 버팀목인 인공지능(AI) 서버 수요가 흔들리면서다. 메모리 업계의 전통 수요처인 스마트폰과 PC는 이미 판매가 크게 줄어든 상태다. 두 축이 함께 약해지면서 삼성···",
+        "link": "https://www.khan.co.kr/article/202612150600041/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+        "source": "경향신문:경제",
+        "published": "2026-12-15T06:00:04+09:00",
+        "score": 26
       }
     ],
     "기타": [
-      {
-        "title": "한화운용 'PLUS 200커버드콜액티브', 12월 분배금 주당 52원",
-        "summary": "(서울=연합뉴스) 강수지 기자 = 한화자산운용은 &apos;PLUS 200커버드콜액티브&apos; 상장지수펀드(ETF)의 12월 분배금으로 주당 52원을 지급한다...",
-        "link": "https://www.yna.co.kr/view/AKR20261215053100008",
-        "source": "연합뉴스 마켓+ 최신기사",
-        "published": "2026-12-15T09:49:04+09:00",
-        "score": 24
-      },
       {
         "title": "G20 참석 멕시코 대통령, 이번에도 이코노미 탑승·3성급 호텔 숙박 ‘눈길’",
         "summary": "마이애미 공항 도착하자 교민 환영받아 트럼프 리조트 거절하고 외부 숙소 선택 블룸버그 “검소한 순방이 인기 비결”클라우디아 셰인바움 멕시코 대통령이 미국 플로리다주 마이애미에서 열..",
         "link": "https://www.mk.co.kr/news/world/12234448",
         "source": "매일경제 : 국제",
         "published": "2026-12-15T11:07:06+09:00",
-        "score": 24
-      },
-      {
-        "title": "한국 김 해외 판로 넓힌 김세중 해송식품 대표, 동탑산업훈장",
-        "summary": "이 회장은 수입 브랜드가 주도하던 기능성 속옷 시장에서 국산 브랜드를 키웠다. 미국과 중국, 일본, 베트남에서 디자인권을 확보했으며, 2021년에는 식품의약품안전처 의료기기 제조업 및 품목 등록을 추진해 제품...",
-        "link": "https://www.mk.co.kr/article/12234509",
-        "source": "매일경제",
-        "published": "2026-12-15T11:45:00+09:00",
         "score": 24
       },
       {
@@ -426,14 +410,6 @@
         "score": 24
       },
       {
-        "title": "신한운용, 'SOL 미국AI광통신TOP2플러스' 신규 상장",
-        "summary": "인공지능(AI) 인프라 투자의 무게중심이 연산과 메모리를 넘어 초고속 데이터 전송을 담당하는 광통신 네트워크로 확장되면서 차세대 공동 패키징 광학(CPO) 기술이 핵심 투자 테마로 부상하고 있는 가운데 신한자산운용이 CPO 밸류체인에 집중 투자하는 상장지수펀드(ETF)를 선보인다.  15일 신한자산운용은 AI 광통신 밸류체인 핵심 기업에 집중 투자하는 'SOL 미국AI광통신TOP2플러스' ETF를 신규 상장한다고 밝혔다.  수만에서 수십만 개의 그래픽처리장치(GPU)가 하나의 시스템처럼 가동되는 AI 데이터센터에서는 연산 성능만큼이",
-        "link": "https://view.asiae.co.kr/article/2026121508413346120",
-        "source": "아시아경제 - 증권",
-        "published": "2026-12-15T08:41:33+09:00",
-        "score": 24
-      },
-      {
         "title": "[한·중·일 수소 패권 전쟁]⑦ 日과 1위 다투는 中 수소 소재 기업…공장은 보조금 없어 '일시 정지'",
         "summary": "편집자주수소가 미래 에너지원에서 실제 공장과 선박, 자동차를 움직이는 연료로 쓰이기 시작했다. 중국과 일본은 수소를 생산하고 운반해 소비하는 시장을 선점하기 위해 정부와 기업이 함께 나섰다. 중국은 대규모 그린수소 생산시설과 산업단지를 조성하고, 일본은 기존 연료와의 가격 차이를 장기간 보전해 기업의 사업화를 뒷받침한다. 기술 개발에 이어 가격을 낮추고 사용처를 확보하는 경쟁이 본격화한 것이다. 수소차와 연료전지에 강점을 가진 한국도 시장 선점을 위한 대응이 시급해졌다. 아시아경제는 한·중·일의 수소 산업 전략을 살펴보고, 기술을",
         "link": "https://view.asiae.co.kr/article/2026120813373583688",
@@ -442,12 +418,36 @@
         "score": 24
       },
       {
-        "title": "HK이노엔 '케이캡' 日 진출…국산 P-CAB 중 처음",
-        "summary": "HK이노엔의 위식도역류질환 신약 '케이캡'(성분명 테고프라잔)이 일본 시장에 진출한다. 국산 칼륨경쟁적위산분비억제제(P-CAB) 가운데 처음으로, 중국과 미국에 이어 단일 국가 기준 세계 3대 소화성궤양용제 시장에 모두 발을 들이게 됐다.15일 HK이노엔은 일본 제약사 후지파마와 케이캡의 공동 연구개발 및 라이선스 계약을 체결했다고 밝혔다. 양사는 일본에서 케이캡의 개발과 상용화를 위해 현지에서 임상시험을 진행하고 완제품 공급도 추진할 계획이다. 계약 규모는 양사 협의에 따라 비공개이며, HK이노엔은 향후 허가와 단계별 매출 목표",
-        "link": "https://view.asiae.co.kr/article/2026121510154995870",
-        "source": "아시아경제 - 산업·IT",
-        "published": "2026-12-15T10:15:49+09:00",
+        "title": "'티백 한 장에 담은 계절' 베러댄비지, 시오브로 K-보양차 꿈꾼다 [SBA 글...",
+        "summary": "관세청 수출입무역통계에 따르면 디카페인 커피(생두·원두) 수입량은 2021년 약 4755t에서 2025년 약 1만 40t으로 4년 만에 2.1배 증가했다. 카페인을 줄이려는 소비자가 커피를 대체할 음료를 찾는 흐름이다. 베러댄비지와...",
+        "link": "https://it.donga.com/110134/",
+        "source": "동아일보",
+        "published": "2026-12-15T13:22:00+09:00",
         "score": 24
+      },
+      {
+        "title": "MS 사장 \"AI 대재앙 발생 전 행동해야\"…美의회에 입법 촉구",
+        "summary": "브래드 스미스 마이크로소프트(MS) 부회장 겸 사장이 인공지능(AI)에 대한 대중의 신뢰 부족이 기술 혁신의 걸림돌이 될 수 있다고 경고하며 미국 의회에 AI 안전 관련 입법을 서두를 것을 촉구했다. 14일(현지시간) 미 경제매체 CNBC방송에 따르면 스미스 사장은 전날 폭스뉴스에 출연해 \"대중에게 안전에 대한 확신을 주지 못한다면 우리가 발전시켜야 할 긍정적인 측면에 집중하는 것도 사실상 불가능하다\"고 말했다. 그는 단기적으로 가장 큰 위협으로 AI를 활용한 사이버 공격을 꼽았다. AI 에이전트의 등장으로 개인도 과거 강대국 정부",
+        "link": "https://view.asiae.co.kr/article/2026121506145670546",
+        "source": "아시아경제 - 국제",
+        "published": "2026-12-15T06:14:56+09:00",
+        "score": 22
+      },
+      {
+        "title": "강원도·원주시, 국회·건보공단과 의료 AI 협약…예타면제 탄력",
+        "summary": "도는 이 사업으로 2032년까지 의료 분야 신규기업 100개를 키우고 수출을 3.6배로 늘린다는 목표를 세웠다. 김정남 원주시 부시장은 \"건보공단과 심평원이 원주에 쌓아 온 데이터와 전문성을 지역 의료기기 기업의 성장...",
+        "link": "https://www.fnnews.com/news/202612151415582831",
+        "source": "파이낸셜뉴스",
+        "published": "2026-12-15T14:25:00+09:00",
+        "score": 22
+      },
+      {
+        "title": "이성훈 LH 사장 \"빚내서 집살 상황 아냐…조직 분리 연내 기본원칙만\"",
+        "summary": "이성훈 한국토지주택공사(LH) 사장이 주거비 부담을 덜고 자산 격차에 따른 양극화를 막기 위해서는 대출 규제를 현행보다 강화할 필요가 있다는 입장을 거듭 밝혔다. 과도한 대출 확대가 집값 상승을 부추겨 오히려 국민들의 주거비 부담을 키울 수 있다는 이유에서다. LH 조직 분리와 관련해서는  아직 세부 검토가 필요하다고 보고 연내 기본 원칙만 공개될 것으로 내다봤다. 이 사장은 14일 서울 광화문에서 열린 국토교통부 출입기자단과의 간담회에서 대출 규제 강화 필요성을 묻는 질문에 \"아직까지도 집값이 올라가는 지역이 있다\"며 \"더 빚을",
+        "link": "https://view.asiae.co.kr/article/2026121416184572890",
+        "source": "아시아경제 - 부동산",
+        "published": "2026-12-14T16:18:46+09:00",
+        "score": 21
       }
     ]
   },
@@ -496,5 +496,42 @@
       "match_status": "REVIEW",
       "importance_score": 0
     }
-  ]
+  ],
+  "summary_en": {
+    "date": "2026-12-15",
+    "generated_at": "2026-12-15T05:38:26.736355+00:00",
+    "briefing_hash": "be3bbf82cb3a05ea",
+    "key_headlines": [
+      {
+        "title": "Youth Employment Insurance Declining for 51 Consecutive Months Amid Mandatory Retirement Age Extension to 65",
+        "summary": "Youth insurance subscribers have decreased by 253,000 over three years as businesses worry about increased labor costs and delayed retirements reducing new hiring opportunities. The government has acknowledged the negative impact on youth employment and is preparing a comprehensive task force to address the issue."
+      },
+      {
+        "title": "Legal Questions Arise Over Forced Sale of Crypto Exchange Stakes Exceeding 20% Threshold",
+        "summary": "Legal experts argue that even if the digital asset basic law limiting major shareholders' stakes to 20% is enacted, financial authorities may face difficulties enforcing mandatory sales of excess shares due to lack of legal grounds."
+      },
+      {
+        "title": "Economic Groups Warn That Each Additional Elderly Worker Displaces 1.5 Younger Workers",
+        "summary": "Six major economic organizations oppose the mandatory retirement age extension to 65, arguing it would only benefit large corporations' permanent employees and require wage system overhaul to be viable."
+      },
+      {
+        "title": "South Korea's Consumer Price Growth Expected to Exceed 2% Target Through Next Year",
+        "summary": "The Bank of Korea maintains its 2% inflation target but projects consumer price growth will remain above target for considerable time due to accumulated corporate cost burdens and domestic demand recovery from semiconductor sector strength."
+      },
+      {
+        "title": "US-China Trade Tensions Persist at G20 Despite Apparent Tariff Ceasefire",
+        "summary": "While both nations show signs of extending trade truce, technology and advanced chip export controls remain unresolved contentious issues, with developing countries also increasingly protesting US tariff policies at the G20 summit."
+      }
+    ],
+    "sections": {
+      "Hot Economy News": "South Korea faces significant structural economic challenges as youth employment continues to decline amid debates over mandatory retirement age extension to 65. Major economic groups warn that aging workforce policies could displace young workers at a ratio of 1 to 1.5, while businesses struggle with increased labor costs and regulatory constraints. The government acknowledges the youth employment crisis and is establishing a comprehensive task force to develop solutions. Additionally, regulatory frameworks for digital assets are being tightened with new international reporting requirements for cross-border transactions. Consumer price pressures persist despite global commodity price declines, with businesses passing accumulated costs from geopolitical tensions onto consumers.",
+      "Macro & Fiscal Policy": "The Bank of Korea maintains its 2% consumer price inflation target through June 2027 but projects inflation will exceed this target for a considerable period due to accumulated corporate cost burdens and expected domestic demand recovery from semiconductor sector strength. Import prices have declined for two consecutive months following an 18% drop in international oil prices, while export volumes surged 45% year-over-year to record highs, with semiconductors driving export performance. South Korea's trade volume reached 1 trillion dollars, marking a significant milestone. Meanwhile, the government is advancing plans to streamline budget execution by moving up the national settlement report deadline from end-May to mid-May for the first time in 20 years to better link fiscal outcomes with budget planning.",
+      "Financial Markets": "South Korean financial markets face headwinds with the KOSPI experiencing sharper declines than other Asian indices amid AI-related selloffs, while the Korean won strengthened to 1,338 per dollar. The yield curve inverted between 2-year and 10-year government bonds ahead of the US, signaling market concerns about next year's economic growth and inflation prospects. Foreign brokerage Macquarie projects the KOSPI trading band of 5,000 to 10,000 points for 2027, suggesting recent price corrections have created attractive entry points despite continued uncertainty. The Federal Reserve raised rates by 25 basis points to 4.00-4.25%, while market participants debate the balance between AI investment opportunities and overheating concerns.",
+      "Industry & Technology": "South Korea is expanding circular economy initiatives with used electric vehicle batteries being repurposed as home energy storage systems, achieving potential electricity cost reductions of 49%. Advanced industries including autonomous vehicles, secondary batteries, robotics, and biotech face operational challenges from rigid working hour regulations limiting research and development activities. Semiconductor industry byproduct recycling initiatives are gaining traction, with joint ventures combining robotics and plant automation to address waste management needs amid increasing production capacity expansion. The government is actively promoting battery recycling and industrial byproduct resource recovery as sustainable solutions to support technology sector growth.",
+      "Real Estate": "Seoul's rental market surged across all 25 districts in November despite sales prices declining in Gangnam's three major districts as buyer sentiment weakened. Housing business sentiment for December dropped significantly by 10 points to 82.1, reflecting concerns about rising interest rates, weak buyer demand, and accumulated unsold inventory in non-Seoul metropolitan areas. The government is accelerating establishment of a real estate supervisory agency to consolidate fragmented investigation and prosecution authorities across ministries to combat illegal property speculation, misrepresentation, and illicit gift transfers. Courts have begun shifting liability for delayed apartment completions to cooperatives rather than constructors, raising new legal questions about project risk allocation.",
+      "International Economy": "US-China trade tensions persist at the G20 summit despite signals of potential tariff ceasefire, with President Xi criticizing US protectionism while American President Trump maintains his trade hardline stance. Technology sector export controls remain a major unresolved issue between the nations, with broader developing country concerns about US tariff policies threatening G20 consensus. The US economy shows mixed signals with low unemployment and solid growth but growing recession concerns amid tight financial conditions. Russian President Putin at the G20 denied Ukraine invasion claims and called for AI regulation, reflecting geopolitical tensions and divergent AI governance approaches between nations.",
+      "AI & Economy": "Oracle reported 80% cloud revenue growth, surpassing market expectations, though AI overinvestment concerns continue to weigh on its stock performance despite strong fundamentals. Wall Street overwhelmingly maintains buy ratings on AI company Anthropic with 46 of 50 analysts recommending purchase following its IPO, demonstrating sustained confidence despite broader bubble concerns. Samsung and LG are capitalizing on AI infrastructure expansion by developing advanced data center cooling technologies to manage heat from high-performance AI chip operations. The National Pension Service plans to expand investments in AI and energy infrastructure while reconsidering real estate allocation, recognizing structural economic shifts driven by AI advancement.",
+      "Others": "South Korea's budget execution process faces systematic inefficiency with 305 repeated audit findings over three years and 47 projects failing to implement parliamentary recommendations into the following year's budget. Korean ETF providers are strategically restructuring portfolios to capture dividend policy trends and shareholder return initiatives, with Samsung Electronics newly added to dividend-focused funds at 7.4% weighting. Some actively managed ETFs achieve six consecutive months of tax-free distributions through dividend avoidance strategies, optimizing after-tax returns for investors. Mexico's president drew attention for maintaining economical travel practices, choosing economy class flights and modest hotels over luxury accommodations, contrasting sharply with typical diplomatic conventions."
+    }
+  }
 }
