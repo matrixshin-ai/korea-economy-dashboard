@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T01:03:52.850032",
+  "updated_at": "2026-12-19T05:56:08.386269",
   "indicators": [
     {
       "id": "sp500",
@@ -91,8 +91,8 @@
     {
       "id": "kospi",
       "name": "KOSPI",
-      "value": "nan",
-      "change": NaN,
+      "value": "5,150.48",
+      "change": -0.06,
       "category": "stock",
       "trend": [
         {
@@ -225,15 +225,15 @@
         },
         {
           "date": "2026-12-18",
-          "value": NaN
+          "value": 5150.48
         }
       ]
     },
     {
       "id": "kosdaq",
       "name": "KOSDAQ",
-      "value": "nan",
-      "change": NaN,
+      "value": "746.92",
+      "change": 0.47,
       "category": "stock",
       "trend": [
         {
@@ -366,7 +366,7 @@
         },
         {
           "date": "2026-12-18",
-          "value": NaN
+          "value": 746.92
         }
       ]
     },
@@ -913,7 +913,7 @@
       "id": "cny_usd",
       "name": "위안/달러",
       "value": "6.70",
-      "change": -0.04,
+      "change": -0.03,
       "category": "currency",
       "trend": [
         {
@@ -945,8 +945,8 @@
     {
       "id": "dxy",
       "name": "달러 인덱스 (DXY)",
-      "value": "106.44",
-      "change": 0.37,
+      "value": "106.29",
+      "change": 0.23,
       "category": "currency",
       "trend": [
         {
@@ -967,7 +967,7 @@
         },
         {
           "date": "2026-12-18",
-          "value": 106.44
+          "value": 106.29
         }
       ]
     },
@@ -1111,8 +1111,8 @@
     {
       "id": "wti",
       "name": "WTI 원유",
-      "value": "$81.05",
-      "change": -0.56,
+      "value": "$81.25",
+      "change": -0.32,
       "category": "commodity",
       "trend": [
         {
@@ -1133,15 +1133,15 @@
         },
         {
           "date": "2026-12-18",
-          "value": 81.05
+          "value": 81.25
         }
       ]
     },
     {
       "id": "gold",
       "name": "금",
-      "value": "$3,675.10",
-      "change": -1.59,
+      "value": "$3,677.90",
+      "change": -1.52,
       "category": "commodity",
       "trend": [
         {
@@ -1162,7 +1162,7 @@
         },
         {
           "date": "2026-12-18",
-          "value": 3675.1
+          "value": 3677.9
         }
       ]
     }
