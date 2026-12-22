@@ -1,17 +1,13 @@
 {
-  "updated_at": "2026-12-22T05:36:49.647080",
+  "updated_at": "2026-12-22T15:21:26.801299",
   "indicators": [
     {
       "id": "sp500",
       "name": "S&P 500",
-      "value": "7,349.16",
-      "change": 0.66,
+      "value": "7,314.52",
+      "change": -0.47,
       "category": "stock",
       "trend": [
-        {
-          "date": "2026-12-15",
-          "value": 6893.46
-        },
         {
           "date": "2026-12-16",
           "value": 6974.08
@@ -27,20 +23,20 @@
         {
           "date": "2026-12-21",
           "value": 7349.16
+        },
+        {
+          "date": "2026-12-22",
+          "value": 7314.52
         }
       ]
     },
     {
       "id": "nasdaq",
       "name": "Nasdaq",
-      "value": "25,017.28",
-      "change": 0.52,
+      "value": "24,758.06",
+      "change": -1.04,
       "category": "stock",
       "trend": [
-        {
-          "date": "2026-12-15",
-          "value": 23106.43
-        },
         {
           "date": "2026-12-16",
           "value": 23448.5
@@ -56,20 +52,20 @@
         {
           "date": "2026-12-21",
           "value": 25017.28
+        },
+        {
+          "date": "2026-12-22",
+          "value": 24758.06
         }
       ]
     },
     {
       "id": "dow",
       "name": "Dow Jones",
-      "value": "49,799.83",
-      "change": 0.45,
+      "value": "49,848.45",
+      "change": 0.1,
       "category": "stock",
       "trend": [
-        {
-          "date": "2026-12-15",
-          "value": 47713.51
-        },
         {
           "date": "2026-12-16",
           "value": 47916.42
@@ -85,14 +81,18 @@
         {
           "date": "2026-12-21",
           "value": 49799.83
+        },
+        {
+          "date": "2026-12-22",
+          "value": 49848.45
         }
       ]
     },
     {
       "id": "kospi",
       "name": "KOSPI",
-      "value": "5,170.49",
-      "change": -2.27,
+      "value": "nan",
+      "change": NaN,
       "category": "stock",
       "trend": [
         {
@@ -225,15 +225,15 @@
         },
         {
           "date": "2026-12-22",
-          "value": 5170.49
+          "value": NaN
         }
       ]
     },
     {
       "id": "kosdaq",
       "name": "KOSDAQ",
-      "value": "743.88",
-      "change": -2.02,
+      "value": "nan",
+      "change": NaN,
       "category": "stock",
       "trend": [
         {
@@ -366,7 +366,7 @@
         },
         {
           "date": "2026-12-22",
-          "value": 743.88
+          "value": NaN
         }
       ]
     },
@@ -374,13 +374,9 @@
       "id": "us_10y",
       "name": "미국 국채 10년",
       "value": "5.01%",
-      "change": 0.62,
+      "change": -0.06,
       "category": "rate",
       "trend": [
-        {
-          "date": "2026-12-15",
-          "value": 4.84
-        },
         {
           "date": "2026-12-16",
           "value": 4.89
@@ -396,6 +392,10 @@
         {
           "date": "2026-12-21",
           "value": 5.01
+        },
+        {
+          "date": "2026-12-22",
+          "value": 5.01
         }
       ]
     },
@@ -403,13 +403,9 @@
       "id": "us_30y",
       "name": "미국 국채 30년",
       "value": "5.40%",
-      "change": 0.5,
+      "change": 0.04,
       "category": "rate",
       "trend": [
-        {
-          "date": "2026-12-15",
-          "value": 5.24
-        },
         {
           "date": "2026-12-16",
           "value": 5.3
@@ -424,6 +420,10 @@
         },
         {
           "date": "2026-12-21",
+          "value": 5.4
+        },
+        {
+          "date": "2026-12-22",
           "value": 5.4
         }
       ]
@@ -625,7 +625,7 @@
           "value": 3.25
         },
         {
-          "date": "2026-12-19",
+          "date": "2026-12-20",
           "value": 3.25
         }
       ]
@@ -633,8 +633,8 @@
     {
       "id": "kr_3y",
       "name": "국고채 3년",
-      "value": "3.53%",
-      "change": -0.42,
+      "value": "3.48%",
+      "change": -1.5,
       "category": "rate",
       "trend": [
         {
@@ -762,16 +762,16 @@
           "value": 3.543
         },
         {
-          "date": "2026-12-21",
-          "value": 3.528
+          "date": "2026-12-22",
+          "value": 3.475
         }
       ]
     },
     {
       "id": "kr_10y",
       "name": "국고채 10년",
-      "value": "3.67%",
-      "change": -0.16,
+      "value": "3.65%",
+      "change": -0.54,
       "category": "rate",
       "trend": [
         {
@@ -899,16 +899,16 @@
           "value": 3.677
         },
         {
-          "date": "2026-12-21",
-          "value": 3.671
+          "date": "2026-12-22",
+          "value": 3.651
         }
       ]
     },
     {
       "id": "jpy_usd",
       "name": "엔/달러",
-      "value": "161.57",
-      "change": -0.07,
+      "value": "161.56",
+      "change": -0.08,
       "category": "currency",
       "trend": [
         {
@@ -929,15 +929,15 @@
         },
         {
           "date": "2026-12-22",
-          "value": 161.57
+          "value": 161.56
         }
       ]
     },
     {
       "id": "cny_usd",
       "name": "위안/달러",
-      "value": "6.71",
-      "change": 0.01,
+      "value": "6.70",
+      "change": -0.14,
       "category": "currency",
       "trend": [
         {
@@ -958,15 +958,15 @@
         },
         {
           "date": "2026-12-22",
-          "value": 6.71
+          "value": 6.7
         }
       ]
     },
     {
       "id": "dxy",
       "name": "달러 인덱스 (DXY)",
-      "value": "106.26",
-      "change": 0.1,
+      "value": "106.02",
+      "change": -0.13,
       "category": "currency",
       "trend": [
         {
@@ -983,7 +983,7 @@
         },
         {
           "date": "2026-12-22",
-          "value": 106.26
+          "value": 106.02
         }
       ]
     },
@@ -1127,8 +1127,8 @@
     {
       "id": "wti",
       "name": "WTI 원유",
-      "value": "$81.33",
-      "change": -0.74,
+      "value": "$84.13",
+      "change": 2.67,
       "category": "commodity",
       "trend": [
         {
@@ -1145,15 +1145,15 @@
         },
         {
           "date": "2026-12-22",
-          "value": 81.33
+          "value": 84.13
         }
       ]
     },
     {
       "id": "gold",
       "name": "금",
-      "value": "$3,620.60",
-      "change": -0.42,
+      "value": "$3,625.70",
+      "change": -0.28,
       "category": "commodity",
       "trend": [
         {
@@ -1170,7 +1170,7 @@
         },
         {
           "date": "2026-12-22",
-          "value": 3620.6
+          "value": 3625.7
         }
       ]
     }
