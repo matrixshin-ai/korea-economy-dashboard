@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T02:13:22.129549",
+  "updated_at": "2026-12-25T05:36:30.151991",
   "indicators": [
     {
       "id": "sp500",
@@ -91,8 +91,8 @@
     {
       "id": "kospi",
       "name": "KOSPI",
-      "value": "nan",
-      "change": NaN,
+      "value": "5,246.43",
+      "change": 0.44,
       "category": "stock",
       "trend": [
         {
@@ -225,15 +225,15 @@
         },
         {
           "date": "2026-12-24",
-          "value": NaN
+          "value": 5246.43
         }
       ]
     },
     {
       "id": "kosdaq",
       "name": "KOSDAQ",
-      "value": "740.53",
-      "change": -0.5,
+      "value": "737.23",
+      "change": -0.45,
       "category": "stock",
       "trend": [
         {
@@ -363,6 +363,10 @@
         {
           "date": "2026-12-23",
           "value": 740.53
+        },
+        {
+          "date": "2026-12-24",
+          "value": 737.23
         }
       ]
     },
@@ -903,8 +907,8 @@
     {
       "id": "jpy_usd",
       "name": "엔/달러",
-      "value": "161.90",
-      "change": 0.05,
+      "value": "161.92",
+      "change": 0.07,
       "category": "currency",
       "trend": [
         {
@@ -925,7 +929,7 @@
         },
         {
           "date": "2026-12-25",
-          "value": 161.9
+          "value": 161.92
         }
       ]
     },
@@ -933,7 +937,7 @@
       "id": "cny_usd",
       "name": "위안/달러",
       "value": "6.67",
-      "change": -0.51,
+      "change": -0.47,
       "category": "currency",
       "trend": [
         {

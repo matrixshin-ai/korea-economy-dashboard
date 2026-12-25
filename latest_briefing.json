@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-25T14:34:40.832281+09:00",
+  "generated_at": "2026-12-25T14:37:07.300296+09:00",
   "date": "2026-12-25",
   "market_tape_label": "D-1 (전일 종가)",
   "stats": {
-    "total_input": 628,
-    "total_used": 605,
-    "dropped_quality": 10,
-    "dropped_negative": 13,
+    "total_input": 655,
+    "total_used": 626,
+    "dropped_quality": 11,
+    "dropped_negative": 18,
     "per_category": {
-      "기타": 342,
-      "부동산": 43,
-      "금융시장": 73,
-      "산업·과학": 43,
-      "AI와 경제": 6,
+      "기타": 366,
+      "AI와 경제": 8,
+      "부동산": 40,
+      "금융시장": 76,
+      "산업·과학": 39,
       "거시경제·재정": 52,
-      "국제경제": 46
+      "국제경제": 45
     }
   },
   "headlines": [
@@ -272,22 +272,6 @@
   "sections": {
     "거시경제·재정": [
       {
-        "title": "물가 부담 美, 수출 절실한 中…무역휴전 또 연장한 까닭",
-        "summary": "인플레이션(물가 상승)에 시달리는 미국으로선 중국산 제품에 고율 관세를 부과하는 게 부담스럽다. 부동산 경기 침체에 빠진 중국은 그나마 경제성장을 떠받치는 수출이 타격을 받는 상황을 피해야 한다. 스콧 베선트...",
-        "link": "https://www.hankyung.com/article/202612241192i",
-        "source": "한국경제",
-        "published": "2026-12-24T17:00:00+09:00",
-        "score": 102
-      },
-      {
-        "title": "美 금리 인상 전망 속 MUFG \"경기둔화 심화 땐 내년 인하 가능성도\"",
-        "summary": "미국의 경기 둔화가 예상보다 심화할 경우 내년 하반기께 연방준비제도(Fed)가 기준금리를 내릴 수 있다는 전망이 나왔다. Fed가 이달 금리를 올리며 내년 두 차례 추가 인상 가능성을 점친 가운데 나온 이례적 관측이다. 23일(현지시간) 블룸버그통신에 따르면 미쓰비시UFJ파이낸셜그룹(MUFG) 연구진은 전날 발간한 보고서에서 \"금융 여건이 Fed가 인정하고 싶어하는 것보다 더 긴축적\"이라며 Fed가 내년 1분기 최소 한 차례 금리를 인상한 뒤 같은 해 하반기 다시 인하할 가능성이 있다고 분석했다.이는 월가 주요 금융기관들의 전망과는",
-        "link": "https://view.asiae.co.kr/article/2026122408374762648",
-        "source": "아시아경제 - 국제",
-        "published": "2026-12-24T10:45:31+09:00",
-        "score": 100
-      },
-      {
         "title": "미국 근원물가 3.4%↑ '3년 만에 최고'… 내년도 금리 올리나",
         "summary": "크며, 실업률이 낮은 수준을 유지하는 한 정책 방향을 바꾸지 않을 것\"이라고 말했다. 새해 첫 통화정책의 향방은 현지시간 내년 1월 26~27일 열리는 첫 연방공개시장위원회 정례회의와 28일 발표될 12월 개인소비지출...",
         "link": "https://magazine.hankyung.com/business/article/202612240190b",
@@ -312,6 +296,22 @@
         "score": 76
       },
       {
+        "title": "피치, 한국신용등급 'AA-' 유지…전망 '안정적'",
+        "summary": "국제 신용평가사 피치(Fitch)는 오늘(23일) 한국의 국가신용등급(장기 외화표시 발행자등급·IDR)을 'AA-'로, 등급 전망을 '안정적'(Stable)으로 유지한다고 밝혔습니다.한국의 경제성장률은 올해 3.8%, 내년 3.7%를 기록한 뒤 반도체 수요 증가세가 둔화하면서 2028년에는 2.5%로 낮아질 것으로 전망했습니다.한국은행은 내년 상반기 두 차례에 걸쳐 기준금리를 3.75%까지 인상한 뒤 2028년까지 동결할 것으로 내다봤습니다.피치는 \"인공지능(AI)이 주도하는 견조한 경제 성장과 활발한 수출, 양호한 대외건전성 등을 긍정적으로 평가했다\"고 전했습니다.[정민아 디지털뉴스 기자/jeong.minah@mbn...",
+        "link": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00003&news_seq_no=5237986",
+        "source": "MBN : 경제기사",
+        "published": "2026-12-23T20:28:00+09:00",
+        "score": 72
+      },
+      {
+        "title": "미·중 관세 휴전 6개월 연장…반도체 수출통제법이 새 변수",
+        "summary": "日 금리 일곱 번 올린 우에다…“내년 변수는 AI 붐” - 핵심 요약: 일본은행이 기준금리를 1.5%까지 올려 올해 세 차례 인상, 2013년 이후 가장 빠른 속도로 긴축에 나섰으며 우에다 총재는 내년 통화정책의 핵심 변수로...",
+        "link": "https://www.sedaily.com/article/20131041?ref=naver",
+        "source": "서울경제",
+        "published": "2026-12-25T11:01:00+09:00",
+        "score": 70
+      },
+      {
         "title": "[경제 포커스] ‘반도체 성장의 두 얼굴’…수출·성장 역대 최고, 양극...",
         "summary": "역사상 처음으로 수출 1조달러를 돌파했고, 1인당 국민총소득(GNI)과 국내총생산(GDP) 모두 4만달러를 넘어설 것으로 전망된다. 3분기 명목 GDP 성장률은 전년 동기 대비 29.7% 상승해 47년 만에 최고치를 기록했다. 고성장의...",
         "link": "https://biz.chosun.com/policy/policy_sub/2026/12/25/OYQJTGL435FALMFERGLPF2X3NU/?utm_source=naver&utm_medium=original&utm_campaign=biz",
@@ -326,14 +326,6 @@
         "source": "헤럴드경제",
         "published": "2026-12-24T16:52:00+09:00",
         "score": 68
-      },
-      {
-        "title": "한국은행 세종 이전…F4 회의 ‘세종시대’ 열리나",
-        "summary": "한국은행의 세종 이전이 확정되면서 경제·금융 수장들의 협의체인 'F4 회의(시장상황점검회의)'도 세종에서 열릴 가능성이 커졌다. 재정·통화·금융 당국이 한곳에 모여 정책 공조 속도를 높일 수 있다는 기대와 함께, 서울에 남은 금융시장과의 거리감으로 위기 대응력이 떨어질 수 있다는 우려가 교차한다. 정부는 23일 발표한 '제2차 공공기관 지방이전 계획'에 한은의 세종 이전을 포함했다. 구체적 시기는 확정되지 않았지만, 중앙은행의 상징성과 독자성을 감안해 행정수도 완성과 연계하되 추이를 보며 추진할 계획이다. 부총리 겸 재정경제부 장관",
-        "link": "https://view.asiae.co.kr/article/2026122310111568634",
-        "source": "아시아경제 - 경제",
-        "published": "2026-12-24T11:23:00+09:00",
-        "score": 62
       },
       {
         "title": "[속보] 美 11월 PCE 물가 전년 대비 3.8%↑…예상치 상회",
@@ -366,6 +358,14 @@
         "source": "경향신문",
         "published": "2026-12-24T08:29:00+09:00",
         "score": 58
+      },
+      {
+        "title": "美 근원물가 상승률 3년 만에 최고… 연준, 내년 1월 또 금리 올리나",
+        "summary": "크게 웃도는데도 아직 개선될 기미가 보이지 않는다”고 했다. 그는 “연준은 물가를 잡기 위해 금리를 계속 올릴 가능성이 크다”며 “실업률이 낮은 수준을 유지하는 한 정책 방향을 바꾸지 않을 것”이라고 했다.",
+        "link": "https://www.chosun.com/economy/int_economy/2026/12/24/4DOJUNC6JRFVRG76AIOFDDZE74/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+        "source": "조선일보",
+        "published": "2026-12-24T00:48:00+09:00",
+        "score": 56
       }
     ],
     "금융시장": [
@@ -376,14 +376,6 @@
         "source": "동아일보 | 경제 뉴스",
         "published": "2026-12-25T01:40:00+09:00",
         "score": 106
-      },
-      {
-        "title": "올해만 ‘15%’ 넘게 빠진 금값.... 美 국채 금리 5% 돌파에 ‘3주만에 ...",
-        "summary": "PCE는 Fed가 통화정책 결정시 가장 중시하는 물가 지표인 만큼, 이번 상황에 따라 오는 2027년 1월 26일~27일(현지시간) 열리는 다음 연방공개시장위원회(FOMC) 정례 회의의 추가 인상 윤곽이 드러날지 주목된다.",
-        "link": "https://magazine.hankyung.com/business/article/202612237462b",
-        "source": "한국경제",
-        "published": "2026-12-23T11:18:00+09:00",
-        "score": 90
       },
       {
         "title": "코스피, 성탄절 앞두고 0.44% 소폭 상승 마감…코스닥은 하락",
@@ -407,6 +399,14 @@
         "link": "https://view.asiae.co.kr/article/2026122410015061903",
         "source": "아시아경제 - 증권",
         "published": "2026-12-24T10:05:02+09:00",
+        "score": 90
+      },
+      {
+        "title": "\"美 내년 1분기 이후 금리 인하…2년물 국채 금리 1%P 이상 급락\"",
+        "summary": "현재 시카고 상품거래소(CME) 금리 선물시장에는 내년 1월 연방공개시장위원회(FOMC)에서 금리가 4.25~4.5%로 인상될 것이란 전망이 86%가량 반영돼 있다. 내년 3월 금리가 4.5~4.75%로 연속해서 올라갈 것이란 전망도 63%가...",
+        "link": "https://www.mt.co.kr/world/2026/12/24/2026122410183168490",
+        "source": "머니투데이",
+        "published": "2026-12-24T10:39:00+09:00",
         "score": 90
       }
     ],
@@ -454,14 +454,6 @@
         "score": 128
       },
       {
-        "title": "주산연, 내년 서울 집값 '상저하고' 전망…고금리에 꺾였다 전세난에 반등",
-        "summary": "내년 서울 주택 매매가격이 상반기 0.5% 하락했다가 하반기 반등하는 '상저하고(上低下高)' 흐름을 보일 것이라는 전망이 나왔다. 상반기에는 고금리와 세제 개편 여파로 매수심리가 위축되겠지만 하반기 들어 대출금리 인하와 전세난에 따른 실수요자들의 '생존 매수'가 맞물리면서 집값이 다시 오를 수 있다는 분석이다. 주택산업연구원(주산연)은 23일 서울 중구 대한상공회의소에서 '2027년 주택시장 전망과 정책 방향'을 주제로 기자간담회를 열고 이 같은 분석 결과를 발표했다.주산연은 내년 전국 주택 매매가격이 0.6% 하락할 것으로 내다봤",
-        "link": "https://view.asiae.co.kr/article/2026122312492580097",
-        "source": "아시아경제 - 부동산",
-        "published": "2026-12-23T12:49:25+09:00",
-        "score": 116
-      },
-      {
         "title": "“난 서울 집수저, 넌 전세수저”…한국 빈부격차 94%, 부동산이 갈랐다",
         "summary": "부동산 기여율 1년새 12.6%P 껑충 소득 상·하위 부동산 격차 8.2배 부모 재산격차, 자녀세대에 대물림  자산상위 진입률 10.4% vs 0.2%지난해 한국 가계의 빈부는 부..",
         "link": "https://www.mk.co.kr/news/economy/12242069",
@@ -470,12 +462,20 @@
         "score": 100
       },
       {
-        "title": "수도권 중대형 아파트 분양 32% 늘어…지방 비중 3년 새 최저",
-        "summary": "지방에서 공급되는 중대형 아파트가 전국 분양물량에서 차지하는 비중이 최근 3년 새 가장 낮은 수준으로 떨어졌다. 24일 부동산 리서치업체 리얼투데이에 따르면 지난해 12월부터 올해..",
-        "link": "https://www.mk.co.kr/news/realestate/12242084",
-        "source": "매일경제 : 부동산",
-        "published": "2026-12-24T11:45:56+09:00",
-        "score": 100
+        "title": "공공이 맡으면 빨라진다더니…공공재개발도 주민 갈등에 몸살 [부동산3...",
+        "summary": "권대중 한성대 부동산학과 석좌교수는 “공공이 사업을 주도한다고 해서 주민 간 갈등까지 해소할 수 있는 것은 아니다”며 “오히려 주민 간 갈등보다 사업시행자인 LH와 주민대표회의 간 갈등이 더 커질 수도 있다”고...",
+        "link": "https://biz.heraldcorp.com/article/10980042?ref=naver",
+        "source": "헤럴드경제",
+        "published": "2026-12-25T13:01:00+09:00",
+        "score": 90
+      },
+      {
+        "title": "오세훈-영등포구청장 주택정책 두고 공개 설전…\"계급장 떼고 토론하자\"",
+        "summary": "오세훈 서울시장과 더불어민주당 소속 조유진 영등포구청장이 과거 서울시의 정비사업 정책을 놓고 공개 설전을 벌였다. 오 시장이 박원순 전 서울시장 재임 시절 재개발·재건축 정책을 비판한 것을 두고 조 구청장이 신규 아파트 인허가 물량은 오히려 늘었다고 반박하면서 논쟁이 붙은 것이다.  오 시장은 24일 오전 서울 중구 서울시청 지하 1층 서울갤러리에서 열린 '2026년 3만호 목표달성 대시민보고회'에서 \"박원순 시장 시절 10년은 정비사업의 암흑기였다\"며 \"389군데 사업장이 졸지에 사라져서 43만호가 공급될 수 있는 주택 물량이 하",
+        "link": "https://view.asiae.co.kr/article/2026122413541282016",
+        "source": "아시아경제 - 부동산",
+        "published": "2026-12-24T13:54:12+09:00",
+        "score": 88
       }
     ],
     "국제경제": [
@@ -486,14 +486,6 @@
         "source": "서울경제",
         "published": "2026-12-24T17:50:00+09:00",
         "score": 122
-      },
-      {
-        "title": "트럼프 “반도체 통제법, 대규모 무역전쟁 부를것” 거부권 시사",
-        "summary": "희토류는 전기차 모터, 첨단 반도체 제조 장비, 풍력발전기, F-35 전투기 등 첨단산업 전반에 사용되는 핵심 소재다. 중국은 전 세계 자석 제조용 희토류 정제 생산량의 90% 이상을 차지하고 있다. 지난해 10월 외국산 제품에...",
-        "link": "https://www.donga.com/news/Inter/article/all/20261225/135264911/2",
-        "source": "동아일보",
-        "published": "2026-12-25T01:43:00+09:00",
-        "score": 98
       },
       {
         "title": "트럼프, 성탄절에도 관세 강조…\"수입 무연탄에 100%\"",
@@ -512,11 +504,19 @@
         "score": 84
       },
       {
-        "title": "미·중 관세 휴전 6개월 연장…반도체 수출통제법이 새 변수",
-        "summary": "▲ AI 프리즘* 맞춤형 경제 브리핑 * 편집자 주: ‘AI PRISM’(Personalized Report & Insight Summarizing Media)은... 세계경제 흔든 美·이란 전쟁에 AI 위협까지 [2026 글로벌 10대 뉴스] - 핵심 요약: 올해 미국의 이란 선제 타격과...",
-        "link": "https://www.sedaily.com/article/20131041?ref=naver",
-        "source": "서울경제",
-        "published": "2026-12-25T11:01:00+09:00",
+        "title": "트럼프 \"대중 반도체 수출통제법 서명할것\"…중국 \"단호히 대응\"",
+        "summary": "희토류는 반도체 제조장비와 스마트폰, 항공기, 전기차 등 첨단 제품의 필수 소재다. 블룸버그통신은 트럼프 대통령이 법안에 서명하면 첨단기술과 희토류 등 비관세 분야에서 새로운 수출 제한이 등장할 수 있다고...",
+        "link": "https://www.fnnews.com/news/202612250830279982",
+        "source": "파이낸셜뉴스",
+        "published": "2026-12-25T08:54:00+09:00",
+        "score": 76
+      },
+      {
+        "title": "트럼프, 대중 반도체 통제법 서명키로…中 \"단호히 대응할 것\"",
+        "summary": "미국과 중국이 무역 휴전을 6개월 연장하기로 합의한 지 하루 만이다. 트럼프 대통령은 24일(현지시간) 미 NBC... 그는 월스트리트저널(WSJ)에 보낸 문자메시지에서 \"반도체 시장이 추락하고 있다\"며 법안이 \"대규모 무역전쟁...",
+        "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/25/2026122590030.html",
+        "source": "조선일보",
+        "published": "2026-12-25T10:55:00+09:00",
         "score": 76
       }
     ],
@@ -528,14 +528,6 @@
         "source": "헤럴드경제",
         "published": "2026-12-23T16:23:00+09:00",
         "score": 50
-      },
-      {
-        "title": "삼성 19조 빅딜로 커진 AI 냉각 시장…오텍캐리어, 통합 솔루션으로 공략 가속",
-        "summary": "삼성전자가 미국 데이터센터 냉각 기업 모덱서스 솔루션스를 약 19조원에 인수하기로 하면서 인공지능(AI) 데이터센터 냉각 시장을 둘러싼 경쟁이 본격화하고 있다. 냉각 설비의 경쟁 기준이 개별 장비의 성능을 넘어 냉각 시스템 전체의 효율과 운영 역량으로 확대되는 가운데 오텍캐리어도 대형 데이터센터 수주와 통합 냉각 솔루션을 앞세워 시장 공략에 속도를 내고 있다. 오텍캐리어는 지난달 30일 경북 구미에 조성되는 200MW급 AI 데이터센터에 공냉식 냉동기 '30XFZ' 160대를 공급하는 본계약을 체결했다. 계약 규모는 약 1000억",
-        "link": "https://view.asiae.co.kr/article/2026122409261209522",
-        "source": "아시아경제 - 증권",
-        "published": "2026-12-24T09:26:13+09:00",
-        "score": 36
       },
       {
         "title": "재계 내년 신년사 키워드는 'AI'…사업화 경쟁 본격화",
@@ -562,12 +554,28 @@
         "score": 34
       },
       {
-        "title": "사케 고르는 법부터 AI 창업까지…한인 선배들 만나 조언 받은 재일동포...",
-        "summary": "박 본부장은 일본의 국내총생산(GDP) 세계 순위 하락과 엔화 약세, 인구 감소, 노동생산성 저하 등 일본... 달러로 환산한 경제 규모에는 환율 변동이 상당한 영향을 미치는 만큼 GDP 순위만으로 일본 경제의 경쟁력을...",
-        "link": "https://biz.heraldcorp.com/article/10979448?ref=naver",
-        "source": "헤럴드경제",
-        "published": "2026-12-24T14:31:00+09:00",
-        "score": 26
+        "title": "5대 금융, 자본시장·AI·디지털자산 선점 경쟁",
+        "summary": "우리금융은 정보보호센터를 설치하고 한국씨티은행 출신 박진호 상무를 영입했다. 정부가 강조하는 포용금융에도 힘을 실었다. 하나금융이 지난 8월 금융권 최초로 포용금융최고책임자(CIFO)를 선임한 데 이어...",
+        "link": "https://www.mk.co.kr/article/12242793",
+        "source": "매일경제",
+        "published": "2026-12-25T14:16:00+09:00",
+        "score": 30
+      },
+      {
+        "title": "빅테크 AI 투자, 내년에도 폭증할까…월가 '동상이몽'",
+        "summary": "연방준비제도의 금리 인상 사이클이 자금 조달을 더 어렵게 만들 수도 있습니다. 특히 코어위브 등 차입에 의존하는 네오클라우드의 타격이 클 수 있다고 모닝스타는 내다봤습니다. 데이터센터 건립에 반대하는...",
+        "link": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00008&news_seq_no=5238263",
+        "source": "매일경제",
+        "published": "2026-12-25T11:56:00+09:00",
+        "score": 28
+      },
+      {
+        "title": "‘AI 중앙은행’ 엔비디아, 올해 최소 93兆 투자",
+        "summary": "'인공지능(AI)의 중앙은행'으로 불리는 엔비디아가 올해 AI 개발사와 데이터센터 인프라 기업 등에 최소 700억 달러(약 93조 4000억 원)를 쏟아부었다. 24일(현지시간) 스타트업·벤처투자 데이터 제공업체 딜룸의 자료를 인용한 미 CNBC 보도에 따르면, 올해 엔비디아는 총 148건의 투자 유치 라운드에 참여해 지난해(97건)보다 투자 활동을 대폭 확대했다. 앞서 지난 9일 공시에서도 엔비디아는 2027회계연도 첫 9개월간 지분증권 매입에 580억 달러(약 77조 4000억 원)를 집행한 것으로 나타나, 50억 달러를 넘지",
+        "link": "https://view.asiae.co.kr/article/2026122511584437255",
+        "source": "아시아경제 - 국제",
+        "published": "2026-12-25T11:58:45+09:00",
+        "score": 28
       }
     ],
     "기타": [
@@ -612,6 +620,14 @@
         "score": 24
       },
       {
+        "title": "백악관 연회장 공사중 과거 美대통령 벙커 위치 드러났다는데",
+        "summary": "‘오바마 벙커’ 전까지 활용된 벙커 공사 과정에서 위치와 규모 등 노출 NYT, 항공·현장사진 토대 3D 모형 분석 “연회장 지하시설 내폭 약해”도널드 트럼프 미국 대통령이 숙원사..",
+        "link": "https://www.mk.co.kr/news/world/12242777",
+        "source": "매일경제 : 국제",
+        "published": "2026-12-25T13:09:40+09:00",
+        "score": 24
+      },
+      {
         "title": "노벨평화상 수상자 이긴 ‘명품백 도배녀’…대통령까지 꿰찬 이유가",
         "summary": "베네수엘라 임시대통령에 로드리게스 에르메스 버킨백·샤넬 등 명품애호가 美정보당국, 사치성향에 협력가능성↑ 마차도, 노벨상 트럼프 바쳤지만 낙마도널드 트럼프 미국 대통령이 니콜라스 ..",
         "link": "https://www.mk.co.kr/news/world/12241970",
@@ -641,14 +657,6 @@
         "link": "https://www.sedaily.com/article/20130978?ref=naver",
         "source": "서울경제",
         "published": "2026-12-25T09:30:00+09:00",
-        "score": 24
-      },
-      {
-        "title": "달러 질주에 4년 만의 최대 상승 눈앞…원화는 역주행 강세",
-        "summary": "달러 강세는 연준의 추가 긴축 기대와 인공지능(AI) 투자, 견조한 경제 성장이 떠받쳤다. 금융시장은 연준이 내년 1월 금리를 올릴 확률을 85%로 보고 있으며 2027년 한 해 2∼3차례 인상을 예상하고 있다. 달러 강세에...",
-        "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/25/2026122590031.html",
-        "source": "조선일보",
-        "published": "2026-12-25T10:56:00+09:00",
         "score": 24
       }
     ]
@@ -708,5 +716,42 @@
       "match_status": "OK",
       "importance_score": 5
     }
-  ]
+  ],
+  "summary_en": {
+    "date": "2026-12-25",
+    "generated_at": "2026-12-25T05:38:34.208116+00:00",
+    "briefing_hash": "908f9b506cc29c6a",
+    "key_headlines": [
+      {
+        "title": "US-China Trade Ceasefire Extended 6 Months, But Semiconductor Export Controls Remain Contentious",
+        "summary": "The United States and China have agreed to extend their trade ceasefire until July 10, 2027, deferring high tariffs and rare earth export restrictions. However, US semiconductor export control legislation has passed unanimously in Congress, with China warning of retaliation and uncertainty over Trump's veto decision remaining a key variable for Korean chip companies."
+      },
+      {
+        "title": "Seoul Apartment Prices Decline Sharply, Housing Price Expectations Fall to 9-Month Low",
+        "summary": "Seoul apartment prices are showing clear downward momentum, causing consumer housing price expectations to plummet by 12 points to 106 in December, the largest decline in 9 months. This marks a significant cooling in real estate sentiment among South Korean consumers."
+      },
+      {
+        "title": "Wealth Inequality Driven 94% by Real Estate, Creating 58-Fold Asset Gap Among Youth",
+        "summary": "Over 94% of South Korea's wealth inequality is attributed to real estate, with the top 20% home ownership rate nearly reaching 47% while youth face severe asset disparities. The generational gap in property ownership is widening significantly, deepening economic deprivation among young people."
+      },
+      {
+        "title": "Semiconductor Boom Reverses Korea's Economic Aging, Becoming Golden Window for Investment",
+        "summary": "Korea's economic rejuvenation through semiconductor export boom is reversing a trend toward aging that would have taken Korea into its economic 'retirement' phase 12 years ahead of the US and Japan. This window enables Korea to shift from trade-based income to overseas investment returns, preparing for long-term fiscal sustainability."
+      },
+      {
+        "title": "US Core Inflation Hits 3-Year High at 3.4%, Raising Prospects for Rate Hikes in 2027",
+        "summary": "US core personal consumption expenditures inflation reached 3.4%, the highest in 3 years, while unemployment remains low and economic growth stays solid. The Federal Reserve is now expected to raise interest rates again in January 2027, with markets reflecting 86% probability of a rate hike at the January FOMC meeting."
+      }
+    ],
+    "sections": {
+      "Hot Economy News": "Korea's semiconductor sector is experiencing an unprecedented boom that is reversing the nation's economic aging trajectory, providing a critical window for securing future prosperity through overseas investments. However, this optimism is tempered by significant domestic challenges, including sharply declining Seoul apartment prices that have dampened housing expectations to their lowest level in nine months. The wealth gap has become starkly apparent, with over 94% of inequality driven by real estate assets, creating a 58-fold wealth disparity between top and bottom income groups among young people. Meanwhile, geopolitical tensions remain elevated as the US-China trade ceasefire extends only 6 months, with semiconductor export controls serving as a new flashpoint of contention.",
+      "Macro & Fiscal Policy": "The US Federal Reserve faces mounting inflation pressures with core PCE reaching 3.4%, its highest level in three years, prompting expectations for further rate hikes beginning January 2027. South Korea's credit rating agency Fitch has maintained Korea's sovereign credit rating at AA- with a stable outlook, projecting economic growth of 3.8% for 2026 and 3.7% for 2027, though slowing to 2.5% by 2028 as semiconductor demand moderates. The Bank of Korea is anticipated to raise its benchmark rate to 3.75% through the first half of 2027 before holding steady through 2028. Japan's Bank of Japan has accelerated monetary tightening to 1.5%, marking the fastest pace since 2013, with policymakers identifying AI boom as a key variable for 2027. Despite robust macroeconomic indicators, actual consumer spending and employment growth remain weak, creating a disconnect between headline numbers and real economic sentiment.",
+      "Financial Markets": "South Korean stock markets showed modest strength with KOSPI rising 0.44% to close at 5,246.43, buoyed by institutional buying of 1.54 trillion won despite foreign investor net selling of 406.7 billion won. Consumer sentiment has deteriorated for three consecutive months, with December's Consumer Sentiment Index dropping 1.1 points to 102.0, marking the longest restaurant card spending decline since the pandemic. Global investment banks are capitalizing on Asian market volatility, with prime brokerage operations generating over 25 trillion won in revenues as AI-driven trading activity by hedge funds surges. Market expectations increasingly point toward US bond yields declining sharply in 2027 following anticipated rate hikes, with 2-year Treasury yields potentially falling over 1 percentage point. AI-powered investment agents are transforming retail trading patterns, with some securities firms reporting AI-using investors executing trades at 50 times the frequency of non-AI users.",
+      "Industry & Technology": "Samsung and Hyundai Motor are exploring a strategic robot alliance combining semiconductor expertise with automotive engineering, positioning themselves against Chinese market dominance in robotics and manufacturing technology. AIBiz, a manufacturing AI specialist, is capturing market share by using deep time-series data analysis to identify semiconductor and battery factory defects, signaling the broader transition from statistical to AI-based quality control systems. The US semiconductor export control law passed unanimously in Congress, with President Trump signaling his intention to sign it, introducing major restrictions on China's access to advanced chip manufacturing equipment and rare earth materials. Korean semiconductor companies are initially relieved by the trade ceasefire extension but remain watchful of US-China semiconductor policy developments that could impact supply chains and equipment availability. The integration of AI technologies across manufacturing, robotics, and advanced materials sectors is creating new competitive dynamics where technological leadership increasingly determines global market positioning.",
+      "Real Estate": "Seoul apartment prices are experiencing pronounced weakness, with the housing price expectations index plummeting 12 points to 106 in December, representing the largest decline in nine months and signaling significantly diminished consumer confidence in the property market. DH Banpo124, a major reconstruction project in Seocho-gu, is offering 1,801 units for general sale with an average price ceiling of 97.68 million won per 3.3 square meters, with 84-square-meter units priced at approximately 3.3 billion won despite market prices reaching 5 billion won, suggesting anticipated speculative demand. Public-led redevelopment projects are encountering increasing conflicts between residents and implementing agencies like LH, contradicting expectations that public oversight would expedite resolution and reduce resident disputes. Seoul Mayor Oh Se-hoon and Yeongdeungpo District Chief Jo Yu-jin have engaged in public debate over previous administration housing policies, with underlying disagreements about redevelopment priorities, regulatory efficiency, and municipal supply targets. The fundamental challenge remains that real estate has become the overwhelming driver of wealth inequality, with home ownership rates among the top 20% approaching 47% while generational property ownership gaps have created structural disadvantages for younger Koreans entering the housing market.",
+      "International Economy": "The US-China trade ceasefire extension to July 2027 reduces immediate uncertainty for global supply chains, though new semiconductor export control legislation introduces potential for escalating technological decoupling and counter-sanctions. President Trump continues emphasizing tariff policies, announcing 100% tariffs on imported anthracite coal while maintaining that US-China relations are excellent, creating contradictory signals about trade openness. Global economic instability stems from multiple sources including Middle Eastern conflict risks, AI technology disruption uncertainties, and divergent monetary policies across major economies as the Federal Reserve tightens while other central banks assess their own positions. The world economy faces a complex 2027 backdrop combining strong US growth and low unemployment with elevated inflation, geopolitical tensions, and significant technology policy uncertainties that could reshape competitive advantages. Korea's economy is particularly exposed to both US-China trade dynamics and global semiconductor demand shifts, making policy predictability in Washington and Beijing critical to sustained economic performance.",
+      "AI & Economy": "Major Korean conglomerates are positioning AI as the central growth engine for 2027, with LG Group Chairman Ku Gwang-mo identifying the AI era as the company's key strategic opportunity, signaling that Korean industrial leaders are transitioning from technology acquisition to commercialization and revenue generation. The government is establishing dedicated organizations to manage AI robotics investments, with Daegu attracting 1.2 trillion won in investment commitments as policymakers recognize robotics and AI as critical growth sectors for future competitiveness. AI-powered investment agents are transforming financial markets, with studies showing AI-utilizing retail investors executing trades at 50 times normal frequency, generating substantial transaction volumes for securities firms but raising questions about whether this benefits retail participants or primarily enriches institutional intermediaries. Financial services firms across the top five Korean financial groups are competing intensely to capture AI, digital assets, and capital markets opportunities, with new organizational structures and specialized leadership positions being created to drive AI-driven financial innovation. Elon Musk and Sam Altman have offered contrasting views on AI's trajectory, with Musk warning 2027 will be strange and Altman emphasizing the need for regulatory frameworks, underscoring continuing uncertainty about AI's economic impacts despite aggressive investment commitments.",
+      "Others": "South Korea is approaching a 40,000 dollar per capita income milestone as the semiconductor boom accelerates exports, yet consumer sentiment has declined to an 8-month low, revealing a fundamental disconnect between macro indicators and household economic confidence. Global investment banks are projecting significantly different trajectories for 2027 AI infrastructure investment, with market participants sharply divided on whether BigTech will accelerate or moderate capital expenditures in response to valuation concerns and regulatory uncertainties. The Planning and Budget Ministry is establishing new divisions for future response fund execution as it approaches its first anniversary, restructuring fiscal management to strengthen performance evaluation and ensure government spending delivers intended economic outcomes. Samsung Biologics received a boost after US Congress passed legislation relaxing biosimilar development and commercialization regulations, with the company's stock rising 16% over one week as market participants anticipate expanded opportunities in the lucrative biologics market. The convergence of elevated consumer prices, low unemployment, and weak spending patterns suggests that Korean households are prioritizing financial security over consumption, reducing multiplier effects from government spending and creating headwinds for small business operators and self-employed workers."
+    }
+  }
 }
