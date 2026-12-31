@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T02:14:29.418506",
+  "updated_at": "2026-12-31T05:38:00.923948",
   "indicators": [
     {
       "id": "sp500",
@@ -91,8 +91,8 @@
     {
       "id": "kospi",
       "name": "KOSPI",
-      "value": "nan",
-      "change": NaN,
+      "value": "5,177.80",
+      "change": -1.16,
       "category": "stock",
       "trend": [
         {
@@ -221,15 +221,15 @@
         },
         {
           "date": "2026-12-30",
-          "value": NaN
+          "value": 5177.8
         }
       ]
     },
     {
       "id": "kosdaq",
       "name": "KOSDAQ",
-      "value": "761.80",
-      "change": 3.27,
+      "value": "779.11",
+      "change": 2.27,
       "category": "stock",
       "trend": [
         {
@@ -357,8 +357,8 @@
           "value": 740.53
         },
         {
-          "date": "2026-12-29",
-          "value": 761.8
+          "date": "2026-12-30",
+          "value": 779.11
         }
       ]
     },
@@ -891,8 +891,8 @@
     {
       "id": "jpy_usd",
       "name": "엔/달러",
-      "value": "162.36",
-      "change": -0.23,
+      "value": "162.43",
+      "change": -0.19,
       "category": "currency",
       "trend": [
         {
@@ -909,7 +909,7 @@
         },
         {
           "date": "2026-12-31",
-          "value": 162.36
+          "value": 162.43
         }
       ]
     },
@@ -917,7 +917,7 @@
       "id": "cny_usd",
       "name": "위안/달러",
       "value": "6.66",
-      "change": -0.61,
+      "change": -0.63,
       "category": "currency",
       "trend": [
         {
@@ -941,14 +941,10 @@
     {
       "id": "dxy",
       "name": "달러 인덱스 (DXY)",
-      "value": "107.01",
-      "change": 0.19,
+      "value": "107.02",
+      "change": 0.02,
       "category": "currency",
       "trend": [
-        {
-          "date": "2026-12-24",
-          "value": 106.06
-        },
         {
           "date": "2026-12-28",
           "value": 106.4
@@ -959,7 +955,11 @@
         },
         {
           "date": "2026-12-30",
-          "value": 107.01
+          "value": 107.0
+        },
+        {
+          "date": "2026-12-31",
+          "value": 107.02
         }
       ]
     },
