@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T02:30:44.741357",
+  "updated_at": "2027-01-01T05:37:21.678524",
   "indicators": [
     {
       "id": "sp500",
@@ -899,8 +899,8 @@
     {
       "id": "jpy_usd",
       "name": "엔/달러",
-      "value": "162.43",
-      "change": -0.19,
+      "value": "162.55",
+      "change": 0.08,
       "category": "currency",
       "trend": [
         {
@@ -918,14 +918,18 @@
         {
           "date": "2026-12-31",
           "value": 162.43
+        },
+        {
+          "date": "2027-01-01",
+          "value": 162.55
         }
       ]
     },
     {
       "id": "cny_usd",
       "name": "위안/달러",
-      "value": "6.71",
-      "change": 0.0,
+      "value": "6.66",
+      "change": -0.6,
       "category": "currency",
       "trend": [
         {
@@ -943,14 +947,18 @@
         {
           "date": "2026-12-31",
           "value": 6.71
+        },
+        {
+          "date": "2027-01-01",
+          "value": 6.66
         }
       ]
     },
     {
       "id": "dxy",
       "name": "달러 인덱스 (DXY)",
-      "value": "107.45",
-      "change": 0.42,
+      "value": "107.44",
+      "change": 0.41,
       "category": "currency",
       "trend": [
         {
@@ -967,7 +975,7 @@
         },
         {
           "date": "2026-12-31",
-          "value": 107.45
+          "value": 107.44
         }
       ]
     },
