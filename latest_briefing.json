@@ -1,20 +1,20 @@
 {
-  "generated_at": "2027-01-02T14:36:19.014106+09:00",
+  "generated_at": "2027-01-02T23:54:26.463547+09:00",
   "date": "2027-01-02",
   "market_tape_label": "D-1 (전일 종가)",
   "stats": {
-    "total_input": 599,
-    "total_used": 567,
-    "dropped_quality": 12,
-    "dropped_negative": 20,
+    "total_input": 581,
+    "total_used": 558,
+    "dropped_quality": 11,
+    "dropped_negative": 12,
     "per_category": {
-      "산업·과학": 51,
-      "기타": 288,
-      "거시경제·재정": 66,
-      "부동산": 60,
+      "기타": 283,
       "금융시장": 51,
-      "국제경제": 46,
-      "AI와 경제": 5
+      "산업·과학": 50,
+      "거시경제·재정": 57,
+      "부동산": 68,
+      "국제경제": 43,
+      "AI와 경제": 6
     }
   },
   "headlines": [
@@ -132,44 +132,20 @@
   "sections": {
     "거시경제·재정": [
       {
-        "title": "물가 3%·실업률 4%에도 베팅…월가, 경제전망도 사고판다",
-        "summary": "미국의 소비자물가 상승률과 신규 고용 규모 등 주요 경제지표 자체에 투자하는 선물시장이 열린다. 경제지표가 시장 예상을 벗어나면서 글로벌 금융시장의 변동성이 커지자 경제지표 발표에 따른 위험을 직접 헤지...",
-        "link": "https://www.edaily.co.kr/News/Read?newsId=03591606645684096&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-        "source": "이데일리",
-        "published": "2026-12-31T18:23:00+09:00",
-        "score": 97
-      },
-      {
-        "title": "\"日 무역수지 6년연속 적자…올해 경상수지 최대 흑자 전망\"",
-        "summary": "일본무역회장 \"해외 수익, 세수 증대로 이어져야…반도체 소부장 집중 한계\" 조성미 특파원 = 일본무역회 회장인 오카후지 마사히로 이토추상사 최고경영자(CEO)가 일본이 상품을 팔아 수익을 내는 나라에서 투자로...",
-        "link": "https://www.yna.co.kr/view/AKR20270102031200073?input=1195m",
-        "source": "연합뉴스",
-        "published": "2027-01-02T10:37:00+09:00",
-        "score": 96
-      },
-      {
-        "title": "지난해 소비자물가 2.7% 상승…3년 만에 최고",
-        "summary": "정부, 새해 2.4%로 둔화 전망2026년 한 해 동안 소비자물가가 2.7% 뛰며 3년 만에 가장 높은 상승률을 기록했다. 중동전쟁 때문에 국제유가가 급등한 여파로 분석된다. 정부는 내년에는 물가 상승률이 2.4%로 둔화할 것으로 전망했다.국가데이터처가 31일 발표한 ‘2026년 12월 및 연간 소비자물가동향’을 보면 지난해 소비자물가지수는 102.74로 ···",
-        "link": "https://www.khan.co.kr/article/202612312055005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-        "source": "경향신문:경제",
-        "published": "2026-12-31T20:55:00+09:00",
+        "title": "“한국은행” 직접 거론한 李대통령, 왜?…세종 이전 5대 쟁점은 [Deep S...",
+        "summary": "한은이 돈을 풀고 거둬들여 단기 시장금리를 기준금리 수준에 맞추면, 그 영향이 채권금리와 예금·대출금리로 번지면서 실물경제에 닿는다. 통화정책의 효과는 금융시장을 거쳐야 비로소 나타나는 셈이다. 시장...",
+        "link": "https://biz.heraldcorp.com/article/10985632?ref=naver",
+        "source": "헤럴드경제",
+        "published": "2027-01-02T08:01:00+09:00",
         "score": 90
       },
       {
-        "title": "재정 분권의 또 다른 과제, 세금의 주소를 아시나요?[박상영의 경제본색...",
-        "summary": "정부는 지난해 12월 23일 한국은행을 세종으로, 농협중앙회를 전북으로 옮기는 내용의 2차 공공기관 지방 이전 계획을 발표했다. 이전은 올해 하반기부터 순차적으로 이뤄진다. 한은의 2025년 손익계산서상 법인세 등은...",
-        "link": "https://weekly.khan.co.kr/article/202701020600061",
-        "source": "경향신문",
-        "published": "2027-01-02T06:00:00+09:00",
-        "score": 80
-      },
-      {
-        "title": "반도체 꺾이면 단숨에 위기…새로운 '알파' 찾아야 [초기술강국 α 알파코리아]",
-        "summary": "최근 한국은행이 반도체 호황에 힘입어 올해 국내총생산(GDP)이 4.1% 성장할 것으로 내다봤다. 주요 선진국들 잠재성장률(물가 상승을 일으키지 않고 달성할 수 있는 성장률)이 하..",
-        "link": "https://www.mk.co.kr/news/economy/12247216",
-        "source": "매일경제 : 경제",
-        "published": "2026-12-31T17:14:44+09:00",
-        "score": 76
+        "title": "[美이란재공습] 국제유가 재급등 우려...100달러 돌파하나",
+        "summary": "국제유가가 95~110달러로 상승하면 연준의 기준금리 인하 기대가 약화하고 주식시장의 PER이 하락할 수 있다는 설명이다. 또 110달러 이상으로 급등하면 스태그플레이션(경기침체 속 물가 상승) 우려 확대, EPS 하향 조정...",
+        "link": "https://www.edaily.co.kr/News/Read?newsId=01466166648593784&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+        "source": "이데일리",
+        "published": "2027-01-02T16:35:00+09:00",
+        "score": 68
       },
       {
         "title": "경제 성적표 '세계 2위'라는데…유독 싸늘한 30대의 속내 [신현보의 딥데...",
@@ -188,14 +164,6 @@
         "score": 64
       },
       {
-        "title": "“한국은행” 직접 거론한 李대통령, 왜?…세종 이전 5대 쟁점은 [Deep S...",
-        "summary": "“한국은행도 국민의 세금으로 국민과 국가를 위해 운영되는 곳입니다. 공공기관 지방이전의 맨 앞장에서 모범을 보여주시기를 당부드립니다.” 이재명 대통령이 지난달 19일부터 27일까지 사회관계망서비스(SNS)에 글을...",
-        "link": "https://biz.heraldcorp.com/article/10985632?ref=naver",
-        "source": "헤럴드경제",
-        "published": "2027-01-02T08:01:00+09:00",
-        "score": 62
-      },
-      {
         "title": "[수출 4강]매달 역대 최대 새로 쓴 韓…지난해 12월 '1413억달러'",
         "summary": "매달 '역대 최대' 실적을 새로 쓴 한국 수출이 지난해 12월에도 사상 최대 규모의 수출을 기록했다. 한 달간 1413억달러를 수출하며 월 기준 전기간 역대 최대 실적을 경신했다. 1일 산업통상부가 발표한 '2026년 12월 수출입 동향'에 따르면 수출은 전년 동월 대비 103.3% 증가한 1413억달러, 수입은 39.0% 증가한 797억2000만달러, 무역수지는 615억8000만달러 흑자를 기록했다.  12월 수출은 103.3% 증가한 1413억달러로 월 기준 전기간 역대 최대 실적을 경신했다. 2025년 6월부터 19개월 연속으",
         "link": "https://view.asiae.co.kr/article/2027010109344995705",
@@ -212,39 +180,55 @@
         "score": 58
       },
       {
-        "title": "작년 수출 1조1931억 달러 ‘세계 4위’…반도체가 끌고갔다",
-        "summary": "<img align=\"left\" hspace=\"10\" src=\"https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/27/135273467.1.jpg\" vspace=\"10\" />반도체 호황에 힘입어 지난해 우리나라 연간 수출액이 1조 1931억 달러를 기록하며 사상 처음으로 1조 달러 시대를 열었다. 세계 수출 순위도 역대 최고인 4위에 오를 것으로 전망된다.산업통상부가 1일 발표한 ‘2026년 12월 및 연간 수출입 동향’에 따르면 지난해 수출은 전년 대비 68.2% 증가한 1조 1931억 달러로 역대 최대 실적을 갈아치웠다. 산업부는 지난해 우리나라가 중국과 미국, 독일에 이어 사상 처음으로 세계 수출 4위에 진입할 것으로 내다봤다. 종전 최고 순위는 2024년 기록한 6위였다.같은 기간 수입은 전년 대비 24.7% 늘어난 7883억 달러로 집계됐다. 이에 따라 무역수지는 전년보다 3274억 달러 증가한 4048억 달러 흑자를 기록하며, 종전 최대치였...",
-        "link": "https://www.donga.com/news/Economy/article/all/20270101/135301828/1",
-        "source": "동아일보 | 경제 뉴스",
-        "published": "2027-01-01T10:44:00+09:00",
-        "score": 58
-      },
-      {
         "title": "국제유가 다시 100달러 넘나…트럼프, 이란 공습 재개",
         "summary": "휘발유와 운송·제조 비용 상승이 소비자물가를 자극하고 인플레이션 재확산 우려가 커지면 글로벌 금리 인상에 속도가 붙을 수 있다. 지난해 말부터 인공지능(AI) 투자 과잉 논란으로 제동이 걸린 증시에도 악재가...",
         "link": "https://www.mt.co.kr/world/2027/01/02/2027010208383376867",
         "source": "머니투데이",
         "published": "2027-01-02T08:50:00+09:00",
         "score": 56
+      },
+      {
+        "title": "김민석 K보너스 또 꺼냈다…“반도체 추가세수, 국민께 돌려드릴것”",
+        "summary": "신년인사회 새해 민생 구상 제시 “자영업 매출·청년 일자리에 온기”김민석 더불어민주당 대표가 새해 첫날 반도체 호황으로 더 걷힌 세금 일부를 국민에게 돌려주겠다고 밝혔다. 지난달부..",
+        "link": "https://www.mk.co.kr/news/politics/12247690",
+        "source": "매일경제 : 경제",
+        "published": "2027-01-01T13:35:13+09:00",
+        "score": 52
+      },
+      {
+        "title": "희망퇴직 줄 잇는데 배당 잔치라니 [취재수첩]",
+        "summary": "반도체 가격과 물가가 명목 GDP를 밀어 올리더라도 실질 생산능력과 가계소득이 그만큼 따라오지 못한다면 호황이 꺾이는 순간 초과세수의 상당 부분도 사라질 수 있다. 공급 과잉 산업의 구조조정을 앞당기고 갈 곳...",
+        "link": "https://www.mk.co.kr/article/12242575",
+        "source": "매일경제",
+        "published": "2027-01-01T13:01:00+09:00",
+        "score": 52
+      },
+      {
+        "title": "가스공사, 물가안정 유공 국무총리 표창 수상",
+        "summary": "한국가스공사가 국제 에너지 가격 변동 속에서 가스요금 인상 요인을 최소화한 공로로 국무총리 표창을 받았다.가스공사는 재정경제부가 주관한 '2026년 물가안정 유공' 정부포상에서 국무총리 표창을 수상했다고 밝혔다....",
+        "link": "https://www.kbsm.net/news/view.php?idx=548387",
+        "source": "KBS",
+        "published": "2027-01-02T21:48:00+09:00",
+        "score": 52
+      },
+      {
+        "title": "S. Korea's chip boom to continue in 2027; 4 pct GDP growth depends on glo...",
+        "summary": "4 pct GDP growth depends on global AI investments: bank chiefs SEOUL, Jan. 1 (Yonhap) -- The... product (GDP) growth rate in 2027 came within the range of 3.1 percent to 4 percent. Lee Jae-keun...",
+        "link": "https://en.yna.co.kr/view/AEN20270101001800320?input=2106m",
+        "source": "연합뉴스",
+        "published": "2027-01-01T12:04:00+09:00",
+        "score": 50
+      },
+      {
+        "title": "반도체가 쏘아올린 수출 1조2천억달러…새해에도 이어지나",
+        "summary": "가격 조정이 있더라도 생산·수출물량이 견조해 실질 국내총생산(GDP)에 미치는 영향은 제한적으로 봤다. 하지만 정부 역시 한국 경제의 반도체 의존도가 커진 것은 위험 요인으로 꼽았다. 산업계는 잠재적 리스크를 더...",
+        "link": "https://www.yna.co.kr/view/AKR20270101032500003?input=1195m",
+        "source": "연합뉴스",
+        "published": "2027-01-01T11:14:00+09:00",
+        "score": 50
       }
     ],
     "금융시장": [
-      {
-        "title": "서학개미, 2026년 마지막달 美 주식보다 채권 더 샀다",
-        "summary": "삼성증권 김은기 글로벌채권팀장은 \"서학개미들의 미국 채권 매수가 크게 늘어난 것은 일단 환율이 1천330원대로 낮아지면서 올해 상반기에 봤던 1천550원 대비 부담이 크지 않은 점과 미국 국채 10년물 금리가 5...",
-        "link": "https://biz.sbs.co.kr/article_hub/20000356293?division=NAVER",
-        "source": "SBS",
-        "published": "2027-01-02T10:59:00+09:00",
-        "score": 122
-      },
-      {
-        "title": "기대 낮춘 증권가...새해 증시 변수는 '금리·AI'",
-        "summary": "지난해 9천 선을 넘었던 코스피가 하반기에 급락하면서, 증권사들이 올해 전망치를 잇따라 낮췄습니다. 새해... [기자] 지난해 6월 종가 기준 사상 최고치인 9,114까지 올랐던 코스피. 이후 세 차례 널을 뛰더니 마지막...",
-        "link": "https://www.ytn.co.kr/_ln/0102_202701020526515947",
-        "source": "YTN",
-        "published": "2027-01-02T05:26:00+09:00",
-        "score": 110
-      },
       {
         "title": "CES 때마다 들썩이는 로봇株…3개년 주가 흐름 보니 [이런국장 저런주식...",
         "summary": "같은 기간 코스피도 24.0% 상승했다는 점에서 증시 전반의 강세 역시 상승 폭을 키운 요인으로 풀이된다. 올해 CES에 대한 기대도 주가에 반영되는 모습이다. KB증권에 따르면 지난해 11월 30일부터 12월 29일까지 로봇...",
@@ -254,20 +238,36 @@
         "score": 106
       },
       {
-        "title": "1억이 5억 됐다…가장 많이 뛴 주식, 반도체 아닌 이것[김근희의 증시랩...",
-        "summary": "여기에 원/달러 환율과 중국 조선사들과의 경쟁심화에 따른 업황 피크아웃 우려가 더해졌고, 3분기 실적마저 시장기대치를 하회하면서 낙폭이 확대됐다. 카카오는 AI 에이전트 수익화 불확실성이 지속되면서 주가가...",
-        "link": "https://www.mt.co.kr/stock/2027/01/02/2026123115492646063",
-        "source": "머니투데이",
-        "published": "2027-01-02T06:00:00+09:00",
-        "score": 102
-      },
-      {
         "title": "새해 벽두부터 이란發 악재…코스피 5000선 지킬까",
-        "summary": "미국 10년물 국채금리는 하루 만에 0.15%포인트 뛴 연 5.21%를 기록했다. 5%를 웃돈 채 한 해를 마친 건 2001년... 95~110달러에선 금리 부담에 주가수익비율(PER)이 낮아질 것으로 봤다. 기업이 같은 이익을 내더라도...",
+        "summary": "미국 10년물 국채금리는 하루 만에 0.15%포인트 뛴 연 5.21%를 기록했다. 5%를 웃돈 채 한 해를 마친 건 2001년... 95~110달러에선 금리 부담에 주가수익비율(PER)이 낮아질 것으로 봤다. 기업이 같은 이익을 내더라도 투자자들이...",
         "link": "https://www.joongang.co.kr/article/25492829",
         "source": "중앙일보",
         "published": "2027-01-02T13:57:00+09:00",
         "score": 102
+      },
+      {
+        "title": "올해 한국 증시를 가를 변수는…반도체 쥐고 코스닥 보라[주末머니]",
+        "summary": "올해 한국 증시는 상반기 미국 연방준비제도(Fed)의 금리 전환(피벗) 여부와 하반기 미·중 무역 휴전 시한이 핵심 분수령으로 꼽힌다. 인공지능(AI) 투자가 메모리 수요를 뒷받침하고 제조 현장으로 확산하는 만큼, 반도체 비중을 유지하되 추가 주문이 이익으로 이어지는 코스닥 산업용 AI 종목도 함께 살피라는 조언이 나온다. 1일 금융투자업계에 따르면 하나증권이 꼽은 올해 상반기 한국 증시의 첫 고비는 Fed의 연방공개시장위원회(FOMC) 회의가 열리는 3월 셋째주다. Fed는 지난해 12월 기준금리를 0.25%포인트 올려 4.00~",
+        "link": "https://view.asiae.co.kr/article/2026123017393009874",
+        "source": "아시아경제 - 증권",
+        "published": "2027-01-01T07:45:00+09:00",
+        "score": 100
+      },
+      {
+        "title": "“누가 뭐래도 주식보단 부동산?”…광교 집주인 vs 증시 투자자 자산 ...",
+        "summary": "2일 임태준 동국대 경제학과 교수가 운영하는 가계·거시연구소가 전국 주요 아파트 29곳의 실거래가와 국내외 주식·상장지수펀드(ETF) 15개 종목의 가격 등을 토대로 7개 유형의 가계 순자산 변화를 시뮬레이션한...",
+        "link": "https://www.mk.co.kr/article/12248063",
+        "source": "매일경제",
+        "published": "2027-01-02T21:16:00+09:00",
+        "score": 94
+      },
+      {
+        "title": "새해부터 중동發 '고유가 복병'…물가·환율·금리까지 흔든다",
+        "summary": "중동 상황 전개 양상에 따라 물가와 환율, 금리까지 연쇄적인 충격이 예상된다. 도널드 트럼프 미국... 물가는 기준금리 결정에도 중요한 변수다. 한국은행은 오는 14일 금융통화위원회를 열고 새해 첫 기준금리를...",
+        "link": "https://www.mt.co.kr/economy/2027/01/02/2027010214295651057",
+        "source": "머니투데이",
+        "published": "2027-01-02T15:04:00+09:00",
+        "score": 90
       }
     ],
     "산업·과학": [
@@ -280,8 +280,16 @@
         "score": 102
       },
       {
+        "title": "전기차 배터리 활용한 이동형 농기계 보급",
+        "summary": "제주테크노파크는 전기차 사용 후 배터리를 활용한 이동형 농기계 100대를 도내 16개 마을과 조합에 무상보급했다고 밝혔습니다. 이번에 보급한 제품은 자율형 이송로봇과 유선추종형 운반차, 고소작업 농기구와...",
+        "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8754625&ref=A",
+        "source": "KBS",
+        "published": "2027-01-02T22:09:00+09:00",
+        "score": 102
+      },
+      {
         "title": "반도체 주도력 굳건…전력·로봇 기대주",
-        "summary": "인공지능(AI) 투자 지속성에 대한 의구심과 고금리 부담이 맞물리며 기업 이익과 주가가 따로 움직였다.... 고금리 환경에서는 기업이 자금을 조달하는 비용이 늘어나는 데다 미래에 벌어들일 이익의 현재 가치가...",
+        "summary": "새해 증시 투자 전략 상반기 국장·하반기 미장…지역 다각화 2026년 코스피는 반도체 호황에 힘입어 사상 처음 9000선을 돌파했지만 하반기 들어 5000선까지 밀렸다. 6월 22일까지 연초 대비 116% 상승한 코스피는 이후 11월...",
         "link": "https://www.mk.co.kr/article/12242071",
         "source": "매일경제",
         "published": "2027-01-02T10:01:00+09:00",
@@ -293,14 +301,6 @@
         "link": "https://view.asiae.co.kr/article/2027010110260854782",
         "source": "아시아경제 - 산업·IT",
         "published": "2027-01-01T10:26:42+09:00",
-        "score": 80
-      },
-      {
-        "title": "[이번주 증시는?]산타랠리 대신 수급 공방…반도체 흔들리자 바이오·2차...",
-        "summary": "압박하면서 코스피가 큰 폭으로 출렁였다. 하루 만에 2% 가까이 반등하는 등 저가 매수세가 유입되기도... 코스피가 반도체주 약세에 발목을 잡힌 반면 코스닥은 바이오와 2차전지 종목의 강세에 힘입어 마지막 거래일...",
-        "link": "https://www.fnnews.com/news/202612311059566199",
-        "source": "파이낸셜뉴스",
-        "published": "2027-01-02T06:01:00+09:00",
         "score": 80
       }
     ],
@@ -314,6 +314,14 @@
         "score": 130
       },
       {
+        "title": "[2027년 대구경북 부동산 전망]대구 아파트 분양시장 회복 기대…공급 ...",
+        "summary": "지역 부동산 전문가들은 금리와 분양가, 실수요 회복 여부 등이 올해 시장 흐름을 좌우할 것으로 보고... 미분양과 금리 등 불확실성이 남아 있어 우수한 입지와 합리적인 분양가를 갖춘 단지 중심의 선별적...",
+        "link": "https://biz.heraldcorp.com/article/10986301?ref=naver",
+        "source": "헤럴드경제",
+        "published": "2027-01-02T18:11:00+09:00",
+        "score": 130
+      },
+      {
         "title": "월세만 1년에 무려 ‘4억8000만원’…서울 최고가 찍은 아파트 어디길래",
         "summary": "한국부동산원의 전국주택가격동향조사에 따르면 지난해 11월 서울 아파트 평균 월세는 170만3000원으로 전년 동월(147만6000원)보다 22만7000원 올랐다. 경기도와 인천도 각각 121만1000원, 104만5000원으로 평균...",
         "link": "https://www.sedaily.com/article/20133493?ref=naver",
@@ -322,31 +330,15 @@
         "score": 116
       },
       {
-        "title": "월세 쌓인다…일부 가격 하락 움직임도",
-        "summary": "지난달 28일 부동산 빅데이터 업체 아실에 따르면 27일 조사 기준 서울 아파트 전월세 물건 수는 총... 부동산 중개업계는 8·3 세제개편으로 고가주택과 다주택자의 보유세 부담이 커지면서 상대적으로 집값이 높은...",
-        "link": "https://biz.sbs.co.kr/article_hub/20000355247?division=NAVER",
-        "source": "SBS",
-        "published": "2027-01-02T08:50:00+09:00",
-        "score": 112
-      },
-      {
-        "title": "“공급 부족해도 집값 떨어진다” 2027년 부동산 전망 [경제한방]",
-        "summary": "2026년, 2027년 부동산 세금 제도도 많이 바뀌고, 대출 금리도 올라가고 있습니다. 이제는 집 두 채를 사는 시대는 아니라는 박원갑 KB국민은행 부동산 수석전문위원. 그렇다면 실수요자는 어떻게 매매 전략을...",
-        "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8754407&ref=A",
-        "source": "KBS",
-        "published": "2027-01-02T09:00:00+09:00",
-        "score": 100
+        "title": "“그런 아파트를 왜 사요?” 196명 중 1명 청약 … 17년 뒤 290억 된 ‘성수 대장’",
+        "summary": "⑦ 아크로서울포레스트2008년 3월 서울 성동구 뚝섬에서 분양한 한 주상복합아파트의 청약자 명단에 낯익은 이름이 셋 있었다. 이준용 대림산업 명예회장과 장남인 이해욱 당시 부사장,..",
+        "link": "https://www.mk.co.kr/news/realestate/12247733",
+        "source": "매일경제 : 부동산",
+        "published": "2027-01-02T04:30:00+09:00",
+        "score": 96
       }
     ],
     "국제경제": [
-      {
-        "title": "트럼프, 車 공장 미국에 지으면 '10% 우대관세'",
-        "summary": "도널드 트럼프 미국 대통령이 자국에 공장을 신설하거나 증설하는 글로벌 자동차 기업에 기존보다 더 낮은 관세율을 적용하겠다고 밝혔다. 1일 블룸버그 통신 등 외신에 따르면 트럼프 대통령은 지난달 31일(현지시간) 발표한 포고문에서 상무장관에게 기업들이 미국 내 연간 생산 능력 순증가분에 해당하는 물량만큼 낮은 관세율로 차량을 수입할 수 있도록 허용하는 권한을 부여한다고 했다.  우대 관세율은 일반적으로 10%이며 미국·멕시코·캐나다무역협정(USMCA)의 조건을 충족하는 차량의 경우는 20%다. 현재 미국이 한국산 자동차에 적용하는 관",
-        "link": "https://view.asiae.co.kr/article/2027010121014548909",
-        "source": "아시아경제 - 국제",
-        "published": "2027-01-01T21:01:45+09:00",
-        "score": 112
-      },
       {
         "title": "또 날뛰는 전쟁·관세에 실종된 연말연시 랠리 [트럼프 스톡커]",
         "summary": "시카고상품거래소(CME) 페드워치에 따르면 연방기금금리선물시장은 연방준비제도(Fed·연준)가 오는 1월 26~27일 연방공개시장위원회(FOMC) 정례회의에서 금리를 0.25%포인트 추가 인상할 확률을 30일 85.0%에서 31일 87.3%로...",
@@ -372,12 +364,20 @@
         "score": 60
       },
       {
-        "title": "미, 캐나다산 자동차에 35% 관세 발표…중국, “적절한 시기에 보복 조...",
-        "summary": "중국이 전기차에 들어가는 희토류 등을 보복 카드로 꺼내들 경우, 미중 무역 갈등이 전 세계 자동차 공급망까지 뒤흔들 수 있다는 분석이 나옵니다. 워싱턴에서 KBS 뉴스 김지숙입니다. 영상편집:이웅/자료조사:김경민",
-        "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8754334&ref=A",
-        "source": "KBS",
-        "published": "2027-01-02T06:13:00+09:00",
-        "score": 60
+        "title": "한은 “1월 물가 3%안팎 상승” 고금리까지 이중고",
+        "summary": "미 연방준비제도(Fed·연준)가 지난달 30일(현지 시간) 공개한 12월 연방공개시장위원회(FOMC) 의사록에 따르면 참석자 대다수는 “물가 상승률을 목표치인 2%로 낮추는 데 진전이 멈췄다”고 평가했다. 고유가와 관세 인상...",
+        "link": "https://www.donga.com/news/Economy/article/all/20261231/135300102/2",
+        "source": "동아일보",
+        "published": "2027-01-01T00:31:00+09:00",
+        "score": 56
+      },
+      {
+        "title": "정용진, 트럼프·머스크 만난다",
+        "summary": "&lt;center&gt; &lt;img src=&quot;https://3f3bm4nnaefgwrtq8izg16625.edge.naverncp.com/data2/content/image/2026/12/31/20261231501645.jpg&quot;&gt; &lt;/center&gt; &lt;figure class=&quot;image&quot;&gt;&lt;img src=&quot;/content/image/2026/12/31/20261231501645.jpg&quot; storyid=&quot;ed8e2f70-04fa-11f2-acfe-b9ad1fec361a&quot;&gt;\n &lt;figcaption&gt;\n  정용진(가운데) 신세계그룹 회장이 30일(현지 시간) 미국 플로리다에서 아소 다로 전 일본 총리 장남인 아소 마사히로(왼쪽) PACM 시니어 파트너, 제리 쉬 대만 킨포전자 회장과 함께 기념사진을 촬영하고 있다. 신세계그룹 제공\n &lt;/figcaption&gt;\n...",
+        "link": "https://www.kmib.co.kr/article/20261231501644",
+        "source": "국민일보 | 경제",
+        "published": "2027-01-01T09:16:57+00:00",
+        "score": 56
       }
     ],
     "AI와 경제": [
@@ -396,6 +396,14 @@
         "source": "아시아경제 - 산업·IT",
         "published": "2027-01-01T09:21:31+09:00",
         "score": 38
+      },
+      {
+        "title": "“日, AI 교육수요 폭발”…팀스파르타, 수주액 ‘껑충’",
+        "summary": "<img align=\"left\" hspace=\"10\" src=\"https://dimg.donga.com/wps/NEWS/IMAGE/2027/01/02/135305373.1.jpg\" vspace=\"10\" />일본 기업의 인공지능 전환(AX) 수요 확대에 따라 국내 AI 교육 기업의 사업모델도 확장되고 있다. 2일 AI 교육기업 팀스파르타에 따르면 작년 3분기 일본 기업 대상 AI 교육 수주액이 전년 동기 대비 약 8.6배 증가했다. 같은 기간 기업 고객사 수는 전년 동기 대비 2.2배 늘었고, 누적 교육생 수는 약 15배 증가했다. NEC, 세븐뱅크, 오므론 등 일본의 주요 IT·금융·제조 기업을 고객사로 확보하며 현지 사업 기반을 강화하고 있다.지난 2024년 일본 시장에 진출한 팀스파르타는 마이크로소프트 코파일럿(Copilot), 클로드 코드(Claude Code) 등을 활용한 업무 자동화 및 AI 에이전트 제작 교육을 제공해 왔다. 올해엔 일본 대기업 대상 AX 교육 및 컨설팅 ...",
+        "link": "https://www.donga.com/news/Economy/article/all/20270102/135305372/1",
+        "source": "동아일보 | 경제 뉴스",
+        "published": "2027-01-02T17:20:20+09:00",
+        "score": 36
       },
       {
         "title": "[신년사]배경훈 부총리 \"韓, 세계적 AI 강국으로 확고히 자리매김하게 할 것\"",
@@ -424,14 +432,6 @@
     ],
     "기타": [
       {
-        "title": "[속보]  미, 새해 첫날 전례없는 이란 공격 재개…여러 목표물 타격",
-        "summary": "도널드 트럼프 미국 대통령이 새해 첫날인 1일(현지시간) 이란에 대한 전례없는 공습을 감행했다. 수도 테헤란을 비롯해 이란의 주요 도시 곳곳이 표적이 된 것으로 관측되는 가운데 이..",
-        "link": "https://www.mk.co.kr/news/world/12247917",
-        "source": "매일경제 : 국제",
-        "published": "2027-01-02T07:49:58+09:00",
-        "score": 24
-      },
-      {
         "title": "[주末머니]올해 태양광 시장 40% 성장 전망…수혜 종목은",
         "summary": "국내 전력망 제약이 완화되면서 태양광 발전 설비 설치가 본격적으로 확대될 것이란 전망이 나왔다. 그동안 전력망 수용 한계로 사업 추진에 어려움을 겪었던 호남 지역의 신규 사업 접수가 재개되고, 대규모 접속 대기 물량도 순차적으로 해소될 예정이어서 국내 태양광 시장에 새로운 성장 기회가 열릴 것이란 분석이다. 기후에너지환경부는 지난달 29일 전력망 혁신대책 후속조치를 발표했다. 조기접속을 신청한 재생에너지 7.9GW 가운데 6.8GW를 기존 계획보다 앞당겨 전력망에 연결하고, 배전망 접속 대기 물량 4.3GW 중 1.4GW는 즉시",
         "link": "https://view.asiae.co.kr/article/2026123010220036441",
@@ -440,27 +440,11 @@
         "score": 24
       },
       {
-        "title": "美, 이란 공습에 초대형 비핵폭탄 투입…군사작전 수위 높였다",
-        "summary": "미군이 이란에 대한 대규모 공습 과정에서 초대형 비핵폭탄을 투하한 것으로 전해졌다. 미국 CNN방송은 1일(현지시간) 미 당국자를 인용해 미국이 이스라엘과 함께 이란을 공습하는 과정에서 전략폭격기를 동원하고 '모든 폭탄의 어머니'로 불리는 초대형 비핵폭탄 등 대형 폭탄을 투하했다고 보도했다. 해당 폭탄은 넓은 범위에 강력한 충격을 가하는 공중폭발형 무기다. 도널드 트럼프 대통령의 첫 임기였던 2017년 아프가니스탄에서 극단주의 무장조직 이슬람국가(IS)의 거점을 공격할 당시 처음 사용됐다. CNN은 지난해 10월에도 미군이 이란 공",
-        "link": "https://view.asiae.co.kr/article/2027010211165344320",
-        "source": "아시아경제 - 국제",
-        "published": "2027-01-02T11:16:53+09:00",
-        "score": 24
-      },
-      {
-        "title": "\"이스라엘, 이란 최고 지도자 암살 시도\" 악시오스",
-        "summary": "미국과 이스라엘이 새해 첫날인 1일(현지시간) 이란 내 여러 목표물을 타격했다고 미 인터넷 매체 악시오스가 보도했다.  이란 국영 TV와 AFP 통신 등은 이란 수도 테헤란과 제2 도시 마슈하드, 중부 이스파한 등에서 폭발음이 들렸다고 보도했다. 이 매체는 양국 당국자들을 인용해 도널드 트럼프 미국 대통령이 전날 저녁 공격 재개를 결정했다고 전했다. 트럼프 대통령은 이날 외교·안보 고위 참모들과 안보 회의를 가졌다. 악시오스는 이번 공격이 민주당이 상·하원 주도권을 쥐는 새 의회 출범을 이틀도 채 남기지 않은 시점에 이뤄졌다는",
-        "link": "https://view.asiae.co.kr/article/2027010208154577476",
-        "source": "아시아경제 - 국제",
-        "published": "2027-01-02T08:15:45+09:00",
-        "score": 24
-      },
-      {
-        "title": "알래스카 LNG 청구서 온다?…한국 대미흑자 3배 급증 ‘1444억 달러’",
-        "summary": "미국 빅테크들이 인공지능(AI) 설비에 천문학적인 돈을 쏟아부으면서 여기에 들어갈 메모리 반도체를 우리나라에서 수입했기 때문이다. 그러나 도널드 트럼프 미국 대통령은 중간선거 패배로 정치적 입지가...",
-        "link": "https://biz.heraldcorp.com/article/10986227?ref=naver",
-        "source": "헤럴드경제",
-        "published": "2027-01-02T13:03:00+09:00",
+        "title": "이철우 경북도지사 “AI·세계화로 성장 이끌고 민생 챙길 것”",
+        "summary": "(사진=경북도) 이 지사는 “AI로 인해 수출과 대기업 경기는 좋아졌지만, 자영업을 비롯한 민생은 매우 어려운 실정”이라며 “경북도는 AI·세계화에 주력하면서도 민생 또한 살뜰히 챙기겠다”고 말했다. 이를 위해...",
+        "link": "https://www.edaily.co.kr/News/Read?newsId=01518646648593784&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+        "source": "이데일리",
+        "published": "2027-01-02T18:28:00+09:00",
         "score": 24
       },
       {
@@ -469,22 +453,6 @@
         "link": "https://www.donga.com/news/Economy/article/all/20270101/135304305/2",
         "source": "동아일보 | 경제 뉴스",
         "published": "2027-01-02T01:40:00+09:00",
-        "score": 24
-      },
-      {
-        "title": "축구공 놓고 몸싸움에 드리블…테슬라봇, 사람 명령 없이 했다",
-        "summary": "<img align=\"left\" hspace=\"10\" src=\"https://dimg.donga.com/wps/NEWS/IMAGE/2027/01/01/135302088.1.jpg\" vspace=\"10\" />금색과 은색으로 상체를 감싸고 검은색 바지를 입은 듯한 두 대의 휴머노이드가 축구공을 향해 달려든다. 한 로봇이 드리블하며 상대를 제치려 하자 다른 로봇이 어깨를 들이밀며 진로를 막아선다. 공을 차지한 로봇은 상대를 등진 채 몸으로 공을 지킨다. 몸싸움을 벌이면서도 좀처럼 넘어지지 않는다. 상대방의 다리 사이로 공을 빼내는 이른바 ‘알까기’ 기술까지 선보인다. 실내 축구장에서는 사람과 뒤섞여 축구를 하기도 한다.미국 전기자동차 업체 테슬라가 1일(한국 시간) 소셜네트워크서비스(SNS)를 통해 공개한 3세대 휴머노이드 ‘옵티머스’ 영상에 담긴 모습이다. 2021년 8월 테슬라가 휴머노이드 개발 계획을 처음 발표했을 당시만 해도 로봇 복장을 한 사람이 무대에 올라 로봇 흉내를 냈다. ...",
-        "link": "https://www.donga.com/news/Economy/article/all/20270101/135302032/1",
-        "source": "동아일보 | 경제 뉴스",
-        "published": "2027-01-01T14:00:00+09:00",
-        "score": 24
-      },
-      {
-        "title": "중동확전·유가 100달러·미 의회 변수…이란 보복에 요동치는 새해 [GM...",
-        "summary": "그런데 공교롭게도 유럽연합(EU)은 올해 1월 1일부터 기존 장기계약 물량까지 러시아산 LNG 수입을 금지했습니다. 지난해 이란 전쟁 발발 전까지 세계 2위 LNG 수출국이었던 카타르 등 중동 국가들의 공급이 더욱 중요해진...",
-        "link": "https://www.joongang.co.kr/article/25492826",
-        "source": "중앙일보",
-        "published": "2027-01-02T12:59:00+09:00",
         "score": 24
       },
       {
@@ -502,6 +470,46 @@
         "source": "경향신문:경제",
         "published": "2027-01-01T06:00:00+09:00",
         "score": 24
+      },
+      {
+        "title": "박정원 두산 회장 “AI 시대 성장 기반 공고히 하자”",
+        "summary": "&lt;center&gt; &lt;img src=&quot;https://3f3bm4nnaefgwrtq8izg16625.edge.naverncp.com/data2/content/image/2027/01/01/20270101500247.jpg&quot;&gt; &lt;/center&gt; &lt;figure class=&quot;image&quot;&gt;&lt;img storyid=&quot;0a0a3e07-a27c-133b-81a2-d00dd1e15602&quot; src=&quot;/content/image/2027/01/01/20270101500247.jpg&quot;&gt;\n &lt;figcaption&gt;\n  박정원 두산그룹 회장. 두산 제공\n &lt;/figcaption&gt;\n&lt;/figure&gt;\n&lt;p&gt;박정원 두산그룹 회장이 새해를 맞아 인공지능(AI) 시대 성장 기반을 다지자고 주문했다.&lt;/p&gt;\n&lt;p&gt;박 회장은 1일 신년사를 통...",
+        "link": "https://www.kmib.co.kr/article/20270101500249",
+        "source": "국민일보 | 경제",
+        "published": "2027-01-01T07:06:09+00:00",
+        "score": 24
+      },
+      {
+        "title": "커지는 재생 플라스틱 시장⋯ 불황에 투자 접는 K-석화",
+        "summary": "&lt;center&gt; &lt;img src=&quot;https://3f3bm4nnaefgwrtq8izg16625.edge.naverncp.com/data2/content/image/2026/12/31/20261231501664.jpg&quot;&gt; &lt;/center&gt; &lt;figure class=&quot;image&quot;&gt;&lt;img src=&quot;/content/image/2026/12/31/20261231501664.jpg&quot; storyid=&quot;7e686596-04fb-11f2-acfe-07d077f16516&quot;&gt;\n&lt;/figure&gt;\n&lt;p&gt;새해 유럽의 재생 플라스틱 관련 환경규제와 세제 개편이 본격화하면서 폐플라스틱 재활용 시장 선점 경쟁이 한층 치열해질 전망이다. 글로벌 석유화학 기업들은 중장기 수요 확대에 대비해 잇따라 투자에 나서고 있지만, 국내 기업들은 장기 불황과 구조조정에 발이 묶여 친...",
+        "link": "https://www.kmib.co.kr/article/20261231501663",
+        "source": "국민일보 | 경제",
+        "published": "2027-01-01T09:21:00+00:00",
+        "score": 24
+      },
+      {
+        "title": "“이게 다 충전 기다리는 차?”…영하 16도 한파에 난리 난 평창휴게소",
+        "summary": "새해 연휴 매서운 한파가 몰아친 가운데 강원도 평창의 한 고속도로 휴게소에서 전기차 충전을 기다리는... 게시물 작성자는 추운 날씨에 전기차 배터리 소모가 빨라지면서 충전소에 차량이 몰린 것이라고...",
+        "link": "https://www.edaily.co.kr/News/Read?newsId=01443206648593784&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+        "source": "이데일리",
+        "published": "2027-01-02T15:46:00+09:00",
+        "score": 21
+      },
+      {
+        "title": "[연합뉴스 이 시각 헤드라인] - 15:00",
+        "summary": "■ 반도체가 쏘아올린 수출 1조2천억달러…새해에도 이어지나",
+        "link": "https://www.yna.co.kr/view/AKR20270101046000011",
+        "source": "연합뉴스 경제 최신기사",
+        "published": "2027-01-01T15:00:00+09:00",
+        "score": 20
+      },
+      {
+        "title": "[美 이란공격 재개] 정부, 24시간 점검체계 가동…\"시장 급변시 신속 조...",
+        "summary": "회의는 권대영 재경부 1차관이 주재했으며 박동일 산업통상부 차관, 신진창 금융위원회 부위원장, 권민수 한국은행 부총재, 안창국 금융감독원 수석부원장, 외교부·국제금융센터 관계자 등이 참석했다. 이들은 연휴...",
+        "link": "https://www.yna.co.kr/view/AKR20270102067100002?input=1195m",
+        "source": "연합뉴스",
+        "published": "2027-01-02T19:03:00+09:00",
+        "score": 20
       }
     ]
   },
@@ -563,39 +571,39 @@
   ],
   "summary_en": {
     "date": "2027-01-02",
-    "generated_at": "2027-01-02T05:37:38.230451+00:00",
-    "briefing_hash": "0964715b492a86e5",
+    "generated_at": "2027-01-02T14:55:41.598960+00:00",
+    "briefing_hash": "70214afaf055d817",
     "key_headlines": [
       {
-        "title": "Seoul Apartment Prices Expected to Decline This Year for First Time in 3 Years",
-        "summary": "A survey of 100 real estate experts shows 41% expect Seoul apartment prices to fall in 2027, reversing last year's consensus of 95% expecting gains. Tax reforms, lending restrictions, and rising interest rates are expected to weigh on prices with declines estimated at 1-2%."
+        "title": "South Korea's 2026 Exports Hit Record $1.19 Trillion, Joining World's $1 Trillion Export Club",
+        "summary": "South Korea recorded its highest annual export of approximately $1.19 trillion in 2026, marking the first time the nation entered the $1 trillion export club. This achievement, driven by strong semiconductor and biotech performance, positions Korea as the world's fourth-largest exporter behind China, USA, and Germany."
       },
       {
-        "title": "South Korea Achieves Record $1.19 Trillion in Annual Exports, Enters Global $1 Trillion Club",
-        "summary": "South Korea reached an unprecedented $1.19 trillion in exports in 2026, driven by semiconductors and biotech, making it the fourth country globally to enter the $1 trillion export club after China, US, and Germany. This represents a 68.2% increase from 2025."
+        "title": "Seoul Housing Prices Expected to Decline for First Time in 3 Years",
+        "summary": "A survey of 100 real estate experts shows 41% expect Seoul apartment prices to fall this year, exceeding the 37% predicting increases. The decline is attributed to increased property supply from tax reforms, stricter lending regulations, and rising interest rates."
       },
       {
-        "title": "EV Tax Benefits Cut by Up to 1.93 Million Won Starting This Year",
-        "summary": "Electric vehicle purchase tax incentives have been reduced from 5.69 million won to 3.76 million won, while hybrid vehicle tax deductions of up to 1 million won have been eliminated. This represents a significant reduction in eco-friendly vehicle incentives."
+        "title": "EV Tax Incentives Slashed by Up to $193,000; Hybrid Benefits Eliminated",
+        "summary": "Starting in 2027, electric vehicle purchase tax credits decrease from $569,000 to $376,000, while hybrid vehicle tax incentives of up to $100,000 are completely eliminated as part of fiscal policy adjustments."
       },
       {
-        "title": "Trump Imposes 35% Tariff on Canadian Vehicles, Targets High-Surplus Countries Including South Korea",
-        "summary": "President Trump signed an executive order raising tariffs on Canadian automobiles from 25% to 35% and mentioned South Korea among trade surplus nations requiring trade corrections. Trump also offered a preferential 10% tariff rate for automakers building factories in the US."
+        "title": "Won Exchange Rate Expected to Range from 1,200 to 1,500 Per Dollar in 2027",
+        "summary": "Currency experts forecast wide fluctuations in the won-dollar exchange rate, with the upper half of the year anticipated at 1,300-1,350 range. The rate depends on semiconductor market conditions, US-Korea interest rate differentials, and export performance."
       },
       {
-        "title": "Labor Minister Emphasizes Mandatory Retirement Age Extension and AI-Era Job Transition Programs",
-        "summary": "Minister of Employment and Labor Kim Young-hoon announced that extending retirement age is no longer deferrable and proposed redesigning wage systems and work hours to enable intergenerational coexistence. The government will also address job transitions in the AI era and labor market polarization."
+        "title": "Labor Minister Kim Young-hoon Targets Mandatory Retirement Age Extension and AI-Era Job Transition",
+        "summary": "The Ministry of Employment and Labor identifies extending mandatory retirement and managing AI-era workforce transitions as critical 2027 priorities. Plans include redesigning wage systems and work hours to enable intergenerational employment cooperation."
       }
     ],
     "sections": {
-      "Hot Economy News": "South Korea achieved a historic milestone by reaching $1.19 trillion in annual exports, becoming the fourth country globally to enter the $1 trillion export club. The economy was driven primarily by semiconductor exports valued at $534.2 billion, buoyed by sustained AI demand. However, concerns persist about semiconductor sector concentration risk, and major industries like automotive and shipbuilding face intensified competition. Seoul apartment prices are expected to decline for the first time in three years, with experts projecting 1-2% drops due to tax reforms, lending curbs, and rising interest rates. Meanwhile, EV purchase tax incentives have been significantly reduced, with benefits falling from 5.69 million won to 3.76 million won.",
-      "Macro & Fiscal Policy": "South Korea's consumer price inflation rose 2.7% in 2026, the highest in three years, driven by surging international oil prices due to Middle East tensions. The government forecasts inflation will moderate to 2.4% in 2027. The Bank of Korea projects 4.1% GDP growth for 2027, heavily dependent on semiconductor sector performance. Japan's trade ministry expects Japan to achieve record current account surpluses while dealing with six consecutive years of trade deficits. New tariff policies from the US Trump administration are expected to impact global inflation and interest rate trajectories significantly.",
-      "Financial Markets": "South Korean stock market sentiment turned cautious as securities firms lowered 2027 forecasts following the KOSPI's sharp decline in the second half of 2026 from its all-time high of 9,114 in June. Interest rates and AI sector volatility remain key variables affecting market performance. Individual investors shifted focus from US stocks to US bonds in December, attracted by lower won-dollar exchange rates and US Treasury yields above 5%. Semiconductor stocks remain dominant but face headwinds from AI adoption uncertainty and high interest rate burdens. Robot-related stocks and secondary battery companies showed strength despite overall market weakness.",
-      "Industry & Technology": "South Korea's semiconductor sector maintained leadership with $534.2 billion in exports, leveraging persistent AI investment demand. SK Group Chairman Choi Tai-won announced an AI full-stack strategy encompassing semiconductors, infrastructure, energy, and services to create an AI flywheel effect. Doosan Group emphasized timely investments in AI transformation across clean energy, smart machines, semiconductors, and advanced materials. SK Hynix executives stressed the need to change faster than AI itself, focusing on memory chip competitiveness and global expansion. Concerns remain about semiconductor sector concentration and the need to strengthen automotive and shipbuilding industries.",
-      "Real Estate": "Seoul real estate market faces headwinds with 41% of experts predicting apartment price declines for 2027, the first decline in three years. Average monthly rent in Seoul rose sharply by 227,000 won year-over-year to 1.703 million won in November, while Gyeonggi and Incheon also experienced significant rent increases. New lending restrictions tighten whole-loan mortgage regulations for non-owner-occupied single-home owners in the Seoul metropolitan area, limiting loan extensions. Tax system reforms implemented in August 2023 increased holding taxes for high-value properties and multi-home owners, forcing asset sales. Despite supply constraints, price pressures persist due to lending tightening and increased debt service costs.",
-      "International Economy": "President Trump announced preferential 10% tariffs for automakers establishing US factories and raised Canadian vehicle tariffs from 25% to 35%, specifically mentioning South Korea's massive trade surplus as a concern. The Trump administration intensified geopolitical tensions by launching unprecedented airstrikes on Iran on New Year's Day, employing strategic bombers and massive non-nuclear weapons. US Treasury 10-year yields surged to 5.21%, the highest since 2001, driven by expectations of additional Federal Reserve rate hikes. Global inflation risks have increased due to rising oil and commodity prices amid ongoing Middle East tensions. China indicated potential retaliatory measures involving rare earth elements and critical materials used in EVs if trade conflicts escalate.",
-      "AI & Economy": "South Korea announced comprehensive AI strategies to establish itself as a global AI powerhouse, with plans to develop frontier AI models competing with global leaders and establish AI data center infrastructure through special legislation. Major Korean conglomerates including SK, Doosan, and SK Hynix prioritized AI commercialization and investment over mere AI adoption, shifting focus to manufacturing AI-essential components and infrastructure. The government emphasized strengthening independent AI model competitiveness while promoting private sector investment in AI infrastructure. Labor minister Kim Young-hoon highlighted the need for AI-era job transition programs and intergenerational employment coexistence strategies, noting retirement age extension as essential. Companies are transitioning from AI adoption (AI Transformation) to AI provision strategies, positioning themselves to supply AI-critical inputs rather than just utilizing AI.",
-      "Others": "The US conducted unprecedented military operations against Iran on New Year's Day, employing strategic bombers and massive non-nuclear ordnance, escalating regional tensions at the start of 2027. Military analysts report potential assassination attempts on Iranian leadership, with explosions reported across multiple Iranian cities including Tehran, Mashhad, and Isfahan. South Korea's trade surplus with the US tripled to approximately $144.4 billion, raising concerns about additional US trade pressure and potential demands for increased LNG purchases. The domestic solar power market is projected to grow 40% in 2027 as grid constraints ease, with previous bottlenecks in Honam region and grid connection backlogs beginning to clear. Private solar energy investments are expected to accelerate following government announcements of power grid innovation measures and expedited connection approvals."
+      "Hot Economy News": "South Korea achieved a historic milestone by reaching $1.19 trillion in annual exports for 2026, becoming the fourth nation to enter the $1 trillion export club. December alone set a monthly record with $141.3 billion in exports, demonstrating consistent growth momentum. The semiconductor sector was the primary driver, generating $534.2 billion in exports, while the economy shows overall strength despite sectoral concentration risks. However, experts warn that overreliance on semiconductors poses challenges for sustained growth, and diversification into automotive and shipbuilding sectors is essential for 2027. Internal demand weakening and potential headwinds from geopolitical tensions remain concerns for the year ahead.",
+      "Macro & Fiscal Policy": "South Korea's economy received a global ranking of second place based on combined metrics including growth rate, stock market returns, inflation, and unemployment. However, younger demographics report dissatisfaction despite strong macro indicators, creating a disconnect between headline economic performance and household sentiment. Tax policy shifts include reduction of electric vehicle incentives and elimination of hybrid vehicle benefits, signaling fiscal consolidation measures. The Bank of Korea faces pressure to manage inflation expectations, with January inflation forecasted near 3%, while American Federal Reserve uncertainty regarding rate hikes adds external pressure. International commodity prices, particularly oil reaching potential $110+ per barrel levels, pose inflationary risks to the Korean economy.",
+      "Financial Markets": "The Korean stock market faces a pivotal year with key decision points in March when the Federal Reserve meets and later regarding US-China trade relations. Semiconductor stocks remain dominant market drivers, but investors are advised to monitor mid-cap industrial AI companies for additional gains. The Kospi index must defend the 5,000 level amid Middle Eastern geopolitical tensions and rising US Treasury yields above 5%. Real estate assets showed more stability than equities in 2026, with some property holders outperforming stock market investors despite market volatility. Currency volatility is expected throughout 2027, with the won potentially ranging from 1,200 to 1,500 per dollar depending on export performance and interest rate differentials.",
+      "Industry & Technology": "South Korea's semiconductor industry achieved record performance, generating $534.2 billion in exports and driving the nation's export milestone. SK Group Chairman Chey Tae-won emphasizes building an 'AI Flywheel' integrating semiconductors, infrastructure, energy, and services to capitalize on AI infrastructure investment trends. Doosan Group Chairman Park Jeong-won calls for timely AI transformation investments, focusing on clean energy, smart machinery, and advanced semiconductors as three key pillars. Industry leaders focus on transitioning from AI consumption to AI solution provision, with major corporations emphasizing practical AI implementation over theoretical exploration. Recycled EV batteries are being deployed for mobile agricultural equipment, demonstrating sustainable technology integration.",
+      "Real Estate": "Seoul apartment prices are forecast to decline 1-2% in 2027, marking the first decline in three years based on expert surveys. New lending restrictions target multi-property investors in Seoul and regulated zones, with down payments and loan-to-value ratios tightened. Monthly rent in Seoul averaged 1.703 million won in November 2026, up 227,000 won year-over-year, reflecting continued rental market pressure. Tax policy changes and increased supply from fiscal reforms are expected to suppress price growth across major markets. Regional markets like Daegu show selective recovery expectations focused on quality developments at reasonable prices, with affordability and location as key selection criteria.",
+      "International Economy": "US inflation pressures threaten to spill into Korean markets, with Trump administration tariff policies raising commodity prices and triggering Fed rate hike expectations. The Federal Reserve signaled in December meeting minutes that most officials support additional rate increases to combat persistent inflation. Trump escalated tariffs on Canadian vehicles from 25% to 35% and explicitly mentioned Korea's trade surplus as a concern, suggesting potential future protectionist measures against Korean exports. Oil prices surging toward $100+ per barrel threaten global supply chains and add inflationary pressure, potentially forcing the Fed into a policy dilemma. Currency markets face headwinds from US-Korea interest rate differentials, while yen weakness presents competitive challenges for Korean exporters in regional markets.",
+      "AI & Economy": "Government leadership prioritizes AI as a strategic national asset, with the Deputy Prime Minister announcing plans to establish Korea as a global AI powerhouse through indigenous AI model development and frontier AI research. The Ministry of Employment and Labor integrates AI workforce transition planning with mandatory retirement age extension, redesigning compensation and working hours for intergenerational cooperation. Major conglomerates including SK and Doosan emphasize transitioning from AI consumption to AI provision strategies, with infrastructure and semiconductor investments as foundational pillars. Korean AI education company Teamsparta experienced explosive growth in Japanese markets, with contract values increasing 8.6x year-over-year, demonstrating regional AI expertise export opportunities. Corporate leaders stress practical AI transformation (AX) implementation over theoretical discussions, signaling a shift toward monetizable AI applications.",
+      "Others": "Tesla's third-generation humanoid robot Optimus demonstrates advanced physical coordination through AI-powered soccer gameplay, intensifying global robotics competition that accelerated at year-end 2026. Solar energy market expansion is forecast at 40% growth as power grid constraints ease and backlog projects begin implementation following government grid innovation measures. Renewable energy connection delays totaling 4.3GW face partial resolution, with 1.4GW granted immediate grid access, creating new market opportunities. Regional economic officials emphasize balancing AI-driven export and large enterprise performance with small business and retail sector recovery to address widespread livelihood concerns. World-renowned AI scholar Stuart Russell warns that massive corporate investments in large language model development represent a '$10 trillion mistake,' calling for more balanced AI development approaches."
     }
   }
 }
